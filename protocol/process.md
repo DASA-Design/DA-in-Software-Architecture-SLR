@@ -82,9 +82,9 @@ In the Plan stage we define the research questions, the search strategy, the sea
 
 ## 3. Data sources and strategy
 
-We searched five academic archives in December 2026 for studies published from 2010 to 2026. The raw exports are in [../data/raw](../data/raw).
+We searched five academic archives in December 2026 for studies published from 2010 to 2026. The raw exports are in [../data/raw](../data/raw). The table gives the number of records each archive reported for the query and the number with full text available. The raw exports hold fewer records than the first count (see the [data profile](../data/profile.md#3-records-per-archive-and-stage)).
 
-| ID | Archive | Raw records | Full text available |
+| ID | Archive | Records found | Full text available |
 |---|---|---|---|
 | DS-01 | ACM Digital Library | 5546 | 1574 |
 | DS-01 | ASME Digital Collection | 1003 | 484 |

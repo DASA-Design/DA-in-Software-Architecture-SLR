@@ -1,269 +1,82 @@
-﻿# DATA PROFILE
+# Data profile
 
-Comprehensive profile of the data collected, processed, and analyzed during the Systematic Literature Review (SLR) on Dimensional Analysis (DA) in Software Architecture. The data is organized across multiple stages of the review process, from initial bibliographic searches to final corpus analysis and visualization.
+This folder holds the bibliographic data of the systematic literature review on Dimensional Analysis in software architecture. The data moves through three stages. Each stage has its own folder, and the next stages (screening, analysis and results) are in [../report](../report).
 
-[Back to top](#data-profile)
+## Contents
 
----
+1. [Overview](#1-overview)
+2. [Stages and files](#2-stages-and-files)
+3. [Records per archive and stage](#3-records-per-archive-and-stage)
+4. [Naming and formats](#4-naming-and-formats)
+5. [How the stages connect](#5-how-the-stages-connect)
+6. [Handling and reuse](#6-handling-and-reuse)
 
-## Overview
+## 1. Overview
 
-The [data/](.) folder contains all raw data, intermediate processing outputs, and analytical results generated throughout the SLR process. The data is organized into four main categories:
+| Folder | Stage | What it holds | Formats |
+|---|---|---|---|
+| [raw/](raw) | 1. Raw | The search results as downloaded from each archive, one export per search run or page. | BibTeX, CSV, RIS |
+| [prep/](prep) | 2. Prep | One RIS file per archive, ready to import into Zotero. | RIS |
+| [consolidated/](consolidated) | 3. Consolidated | The records after import into Zotero, per archive and for all archives together. | CSV, RIS |
 
-1. **[Bibliography](bibliography/):** Raw search results from academic databases.
-2. **[Zotero](zotero/):** Curated primary studies and metadata.
-3. **[Voyant](voyant/):** Text analytics and visualization outputs.
-4. **[Scripts](scripts/):** Data processing utilities and stopword analysis.
+The search ran in December 2026 over five archives for the period 2010 to 2026. The queries are in [../protocol/process.md](../protocol/process.md#4-search-strings). The archives are the ACM Digital Library, the ASME Digital Collection, IEEE Xplore, Science Direct and Springer Nature/Link. The files do not contain the full texts of the documents.
 
-[Back to top](#data-profile)
+## 2. Stages and files
 
----
+### 2.1 Raw ([raw/](raw))
 
-## Directory Structure
+| Archive | Files | Format | Entries |
+|---|---|---|---|
+| ACM Digital Library | `01 - ... -pg2010-2022.bib`, `01 - ... -pg2022-2026.bib` | BibTeX | 731 and 937 (two pages that overlap in 2022) |
+| ASME Digital Collection | `03 - ASME ... -all.csv` | CSV | 484 |
+| IEEE Xplore | `03 - IEEE ... -all.csv`, `-open.csv`, `-subscribed.csv` | CSV | 482, 21 and 22 |
+| Science Direct | `04 - ... -pg1.ris` to `-pg7.ris` | RIS | 654 in 7 pages |
+| Springer Nature/Link | `05 - ... .csv` | CSV | 930 |
 
-### 1. Bibliography ([`bibliography/`](bibliography/))
+The exports are kept as the archives delivered them. The archives limit how many records one export can hold, so ACM and Science Direct come in pages.
 
-Contains the original search results from five academic sources, organized into two time windows (2010-2020 and 2010-2024).
+### 2.2 Prep ([prep/](prep))
 
-#### 1.1 Export Folder ([`bibliography/export/`](bibliography/export/))
+One RIS file per archive, built from the raw exports so that Zotero can import all five sources in the same format. The IEEE file combines the open and subscribed exports. The Springer file adds abstracts that the raw CSV lacks.
 
-CSV exports from database searches, used for initial screening and quantitative analysis:
+### 2.3 Consolidated ([consolidated/](consolidated))
 
-| Database | File Pattern | Format |
-|----------|-------------|--------|
-| **ACM Digital Library** | `01 - ACM DLib - SLR DA Results 2010-{year}.csv` | CSV |
-| **ASME** | `02 - ASME - SLR DA Results 2010-{year}.csv` | CSV |
-| **IEEE Xplore** | `03 - IEEE Xplore - SLR DA Results 2010-{year}.csv` | CSV |
-| **ScienceDirect** | `04 - ScienceDirect - SLR DA Results 2010-{year}.csv` | CSV |
-| **SpringerLink** | `05 - SpringerLink - SLR DA Results 2010-{year}.csv` | CSV |
+The Zotero library after the import, exported per archive and for all archives together (files `01` to `05` and `06 - Full Academic Sources`). Each archive has a CSV with the Zotero metadata fields and a RIS file.
 
-**Purpose:** Initial data extraction for search result quantitative analysis, including metadata fields such as title, authors, publication year, venue, abstract, and DOI.
+## 3. Records per archive and stage
 
-#### 1.2 Query Folder ([`bibliography/query/`](bibliography/query/))
+| Archive | Found by the query | Raw | Prep | Consolidated | Full text available |
+|---|---|---|---|---|---|
+| ACM Digital Library | 5546 | 1668 | 1574 | 1574 | 1574 |
+| ASME Digital Collection | 1003 | 484 | 484 | 484 | 484 |
+| IEEE Xplore | 482 | 482 | 22 | 22 | 22 |
+| Science Direct | 676 | 654 | 643 | 643 | 643 |
+| Springer Nature/Link | 931 | 930 | 931 | 931 | 931 |
+| **All archives** | **8638** | | | **3649** (RIS) | **3654** |
 
-Raw bibliographic data in original formats from each academic database:
+- "Found by the query" is the count the archives reported in December 2026. "Full text available" is the number of records in the screening workbook that passed criterion IC-02. Both are the numbers of the paper.
+- The raw ACM and Science Direct pages overlap, and repeated records disappear when Zotero imports them.
+- The full-sources RIS file `06 - Full Academic Sources - DA in Archisoft.ris` holds 3649 records. The full-sources CSV file holds 3166, because it does not include the ASME records. The screening workbook `01A` (sheet `02F - All Sources`) holds 3654 records. It has 5 records more than the RIS because Zotero had merged them as duplicates of records from another archive. Use the workbook as the reference list of the 3654 records.
 
-| Database | File Pattern | Format | Description |
-|----------|-------------|--------|-------------|
-| **ACM Digital Library** | `01 - ACM DLib - SLR DA Results 2010-{year}.bib` | BibTeX | Native ACM export format |
-| **ASME** | `02 - ASME - SLR DA Results 2010-{year}.ris` | RIS | Research Information Systems format |
-| **IEEE Xplore** | `03 - IEEE Xplore - SLR DA Results 2010-{year}.ris` | RIS | Research Information Systems format |
-| **ScienceDirect** | `04 - ScienceDirect - SLR DA Results 2010-{year}.ris` | RIS | Research Information Systems format |
-| **SpringerLink** | `05 - SpringerLink - SLR DA Results 2010-{year}.csv` | CSV | Tabular export format |
+## 4. Naming and formats
 
-**Purpose:** Preserve original search results for reproducibility and import into reference management systems (Zotero, Mendeley, EndNote).
+- File names follow `NN - Archive - DA in Archisoft` with the search date `@2026-12-07` in the raw and prep files. `NN` is 01 for ACM, 02 or 03 for ASME and IEEE, 04 for Science Direct, 05 for Springer and 06 for all archives.
+- The CSV files use UTF-8 and the Zotero export columns (for example `Key`, `Item Type`, `Publication Year`, `Author`, `Title`, `Publication Title`, `DOI`, `Url`, `Abstract Note`, `Manual Tags`).
+- The RIS files follow the standard tags (`TY`, `TI`, `AU`, `PY`, `DO`, `AB` and others).
 
-**Time Windows:**
-- **2010-2020**: Initial systematic review phase.
-- **2010-2024**: Updated search to include recent publications.
+## 5. How the stages connect
 
-[Back to top](#data-profile)
+| From | To | Where to look |
+|---|---|---|
+| Raw exports | Prep RIS files | [raw/](raw), [prep/](prep) |
+| Prep RIS files | Zotero library and consolidated files | [consolidated/](consolidated) |
+| Consolidated records | Screening workbook `01A` (17 steps, 8638 to 5 records) | [../report/notebooks](../report/notebooks) |
+| Screened records and snowballing | Primary Studies and quality scores, workbook `01B` | [../report/notebooks](../report/notebooks) |
+| The 8 Primary Studies | Zotero export | [../report/zotero](../report/zotero) |
+| The 8 Primary Studies | Text analysis with Voyant | [../report/voyant](../report/voyant) |
 
----
+## 6. Handling and reuse
 
-### 2. Zotero ([`zotero/`](zotero/))
-
-Contains the curated primary studies after applying inclusion and exclusion screening criteria.
-
-#### 2.1 Files
-
-- **[`primary-studies.csv`](zotero/primary-studies.csv):** Zotero complete metadata export of the final primary studies.
-  - **Fields include:** Key, Item Type, Publication Year, Author, Title, Publication Title, DOI, URL, Abstract, Tags, File Attachments, and custom fields.
-  - **Records:** 6 primary studies (based on corpus analysis).
-  - **Purpose:** Master record of included studies with full bibliographic details for citation and analysis.
-
-- **[`report.htm`](zotero/report.htm):** HTML report generated by Zotero
-  - **Purpose:** Human-readable formatted bibliography of primary studies
-
-**Usage:** These files are the final corpus after applying inclusion/exclusion criteria and quality assessment. They serve as the authoritative sources for synthesis and analysis.
-
-[Back to top](#data-profile)
-
----
-
-### 3. Voyant Tools Analysis ([`voyant/`](voyant/))
-
-Text analytics outputs from Voyant Tools, providing quantitative and visual insights into the primary studies.
-
-#### 3.1 Data Subfolder ([`voyant/data/`](voyant/data/))
-
-Plain-text exports of analytical metrics:
-
-| File | Description | Content Summary |
-|------|-------------|-----------------|
-| **[`corpus-docs.txt`](voyant/data/corpus-docs.txt)** | Document-level statistics | Individual document lengths, vocabulary density, readability indices |
-| **[`corpus-summary.txt`](voyant/data/corpus-summary.txt)** | Corpus-level overview | 6 documents, 56,296 total words, 7,322 unique forms |
-| **[`corpus-token-cnt.txt`](voyant/data/corpus-token-cnt.txt)** | Word frequency counts | Token frequencies across entire corpus |
-| **[`corpus-topics.txt`](voyant/data/corpus-topics.txt)** | Topic modeling results | Identified topics and term associations |
-| **[`custom-word-trends-1.txt`](voyant/data/custom-word-trends-1.txt)** | Custom term trends | Frequency trends for researcher-selected terms |
-| **[`default-word-trends-1.txt`](voyant/data/default-word-trends-1.txt)** | Default trends (set 1) | Frequency trends for automatically identified significant terms |
-| **[`default-word-trends-2.txt`](voyant/data/default-word-trends-2.txt)** | Default trends (set 2) | Additional frequency trends |
-
-**Key Statistics from Corpus Summary:**
-- **Total documents:** 6
-- **Total words:** 56,296
-- **Unique word forms:** 7,322
-- **Top 5 frequent terms:** analysis (221), dimensional (159), machines (152), machine (147), efficiency (145).
-
-#### 3.2 Images Subfolder ([`voyant/img/`](voyant/img/))
-
-Visual representations of text analytics in both PNG and SVG formats.
-
-**PNG Subfolder ([`voyant/img/png/`](voyant/img/png/)):**
-
-PNG images for presentations and reports:
-- [`corpus-bubblelines-compact.png`](voyant/img/png/corpus-bubblelines-compact.png): Compact bubble line visualization
-- [`corpus-bubblelines-per-term.png`](voyant/img/png/corpus-bubblelines-per-term.png): Per-term bubble lines
-- [`corpus-bubblelines-summary.png`](voyant/img/png/corpus-bubblelines-summary.png): Summary bubble lines
-- [`corpus-termlinks-1.png`](voyant/img/png/corpus-termlinks-1.png) / [`corpus-termlinks-2.png`](voyant/img/png/corpus-termlinks-2.png): Term relationship networks
-- [`corpus-top50-words.png`](voyant/img/png/corpus-top50-words.png): Top 50 most frequent words visualization
-- [`custom-word-trends-1.png`](voyant/img/png/custom-word-trends-1.png) / [`custom-word-trends-2.png`](voyant/img/png/custom-word-trends-2.png): Custom term trends (2 parts)
-- [`default-word-trends-1.png`](voyant/img/png/default-word-trends-1.png) / [`default-word-trends-2.png`](voyant/img/png/default-word-trends-2.png): Default trends (2 parts)
-- [`default1-word-trends-1.png`](voyant/img/png/default1-word-trends-1.png) / [`default1-word-trends-2.png`](voyant/img/png/default1-word-trends-2.png): Alternative default trends
-- [`document-topics-diagnostics.png`](voyant/img/png/document-topics-diagnostics.png): Topic modeling diagnostics
-- [`document-topics-digest.png`](voyant/img/png/document-topics-digest.png): Topic distribution digest
-
-**SVG Subfolder ([`voyant/img/svg/`](voyant/img/svg/)):**
-
-Scalable vector graphics for publication-quality visualizations:
-- [`corpus-termlinks-1.svg`](voyant/img/svg/corpus-termlinks-1.svg) / [`corpus-termlinks-2.svg`](voyant/img/svg/corpus-termlinks-2.svg): Term relationship networks
-- [`corpus-top50-words.svg`](voyant/img/svg/corpus-top50-words.svg): Top 50 words visualization
-
-#### 3.3 Markdown Subfolder ([`voyant/md/`](voyant/md/))
-
-Formatted markdown tables and summaries for easy integration into reports:
-- [`corpus-docs-summary.md`](voyant/md/corpus-docs-summary.md): Summary statistics per document
-- [`corpus-docs-table.md`](voyant/md/corpus-docs-table.md): Tabular document statistics
-- [`corpus-summary-table.md`](voyant/md/corpus-summary-table.md): Corpus-level summary table
-- [`corpus-topics-digest.md`](voyant/md/corpus-topics-digest.md): Topic modeling results digest
-- [`custom-word-trends-table-1.md`](voyant/md/custom-word-trends-table-1.md): Custom term trends in table format
-- [`default-word-trends-table-1.md`](voyant/md/default-word-trends-table-1.md): Default trends table (set 1)
-- [`default-word-trends-table-2.md`](voyant/md/default-word-trends-table-2.md): Default trends table (set 2)
-- [`document-classification.md`](voyant/md/document-classification.md): Document classification results
-
-**Purpose:** Voyant Tools analysis provides evidence-based insights into the thematic structure, terminology patterns, and conceptual relationships within the primary studies corpus. These outputs support:
-- Research Question 1: Current state of DA in software architecture.
-- Research Question 2: Common applications and use cases.
-- Research Question 3: Tools and methodologies employed.
-
-[Back to top](#data-profile)
-
----
-
-### 4. Scripts ([`scripts/`](scripts/))
-
-Data processing utilities and analytical scripts.
-
-#### 4.1 Files
-
-- **[`requirements.txt`](scripts/requirements.txt):** Python package dependencies for data processing scripts
-- **[`stopword-analitics.py`](scripts/stopword-analitics.py):** Python script for stopword analysis and filtering
-
-#### 4.2 Resources Subfolder ([`scripts/res/`](scripts/res/))
-
-Stopword lists generated from corpus analysis:
-- **[`combi_stopwords.txt`](scripts/res/combi_stopwords.txt):** Combined stopword list (high + low frequency)
-- **[`high_freq_stopwords.txt`](scripts/res/high_freq_stopwords.txt):** High-frequency terms filtered as stopwords
-- **[`low_freq_stopwords.txt`](scripts/res/low_freq_stopwords.txt):** Low-frequency terms filtered as stopwords
-
-**Purpose:** Custom stopword lists to improve text analytics quality by filtering domain-specific common terms that don't contribute to meaningful analysis. The script enables reproducible stopword identification based on frequency thresholds.
-
-[Back to top](#data-profile)
-
----
-
-## Data Flow Summary
-
-The data flows through the SLR process as follows:
-
-```
-1. SEARCH PHASE
-   └─> bibliography/query/ (Raw BibTeX/RIS exports)
-   └─> bibliography/export/ (CSV conversions)
-
-2. SCREENING PHASE
-   └─> Import into Zotero
-   └─> Apply inclusion/exclusion criteria
-   └─> Quality assessment
-
-3. CURATION PHASE
-   └─> zotero/primary-studies.csv (Final corpus)
-
-4. ANALYSIS PHASE
-   └─> Extract full-text from primary studies
-   └─> Import into Voyant Tools
-   └─> Generate analytics: voyant/data/
-   └─> Generate visualizations: voyant/img/
-   └─> Export formatted results: voyant/md/
-
-5. SYNTHESIS PHASE
-   └─> Use stopword analysis: scripts/
-   └─> Refine term extraction
-   └─> Answer research questions
-```
-
-[Back to top](#data-profile)
-
----
-
-## Data Quality & Reproducibility
-
-### Completeness
-- ✅ All five academic sources included
-- ✅ Dual time windows (2010-2020, 2010-2024)
-- ✅ Original formats preserved (BibTeX, RIS, CSV)
-- ✅ Export formats standardized (CSV)
-
-### Traceability
-- Each file follows a consistent naming convention: `{number} - {source} - SLR DA Results {timeframe}.{format}`
-- Zotero Key field links primary studies to original database records
-- DOIs and URLs enable direct access to original publications
-
-### Validation
-- Corpus statistics verified: 6 documents, 56,296 words, 7,322 unique forms
-- Cross-reference between Zotero exports and Voyant analysis confirms data integrity
-
-### Reproducibility
-To reproduce the data collection and analysis:
-1. Execute search strings (see [`protocol/md/search_string.md`](../protocol/md/search_string.md)) in each database
-2. Export results using specified formats to [`bibliography/query/`](bibliography/query/)
-3. Convert to CSV and save to [`bibliography/export/`](bibliography/export/)
-4. Import into Zotero and apply screening criteria
-5. Export selected studies to [`zotero/primary-studies.csv`](zotero/primary-studies.csv)
-6. Upload full-text PDFs to Voyant Tools
-7. Run stopword analysis: `python scripts/stopword-analitics.py`
-8. Generate Voyant visualizations and export to [`voyant/`](voyant/) subfolders
-
-[Back to top](#data-profile)
-
----
-
-## File Formats Reference
-
-| Format | Extension | Purpose | Tools |
-|--------|-----------|---------|-------|
-| BibTeX | `.bib` | Bibliographic data (ACM) | Zotero, LaTeX, Mendeley |
-| RIS | `.ris` | Bibliographic data (ASME, IEEE, ScienceDirect) | Zotero, EndNote, RefWorks |
-| CSV | `.csv` | Tabular data | Excel, Python pandas, R |
-| TXT | `.txt` | Plain text analytics | Any text editor |
-| PNG | `.png` | Raster graphics | Any image viewer |
-| SVG | `.svg` | Vector graphics | Web browsers, Inkscape, Illustrator |
-| Markdown | `.md` | Formatted text | GitHub, VS Code, any text editor |
-| HTML | `.htm` | Web report | Any web browser |
-
-[Back to top](#data-profile)
-
----
-
-## Notes
-
-- **Primary Studies Count:** The corpus contains 6 primary studies that passed all screening and quality criteria
-- **Corpus Creation Date:** Approximately December 28, 2025 (based on "about 17 hours ago" timestamp in corpus-summary.txt)
-- **Search Update:** The 2010-2024 files represent an updated search to capture recent publications since the initial 2010-2020 review
-- **Multi-format Preservation:** Both native exports (BibTeX/RIS) and standardized formats (CSV) are maintained for maximum compatibility
-
-[Back to top](#data-profile)
-
----
-
-*Last Updated: December 29, 2025*
+- The files contain bibliographic metadata and abstracts as the archives provide them. They remain subject to the terms of the archives.
+- We removed local file paths and institutional proxy links from the attachment, URL and link fields of the exports. We changed no other field.
+- This repository is licensed under CC BY 4.0 (see [../LICENSE](../LICENSE)).
