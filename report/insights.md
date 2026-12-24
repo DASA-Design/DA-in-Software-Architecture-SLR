@@ -29,6 +29,8 @@ The last column lists the research questions that each insight helps to answer. 
 | [voyant/md/](voyant/md) | The Voyant results as notes (below). |
 | [voyant/img/](voyant/img) | The Voyant figures, in `png/` and `svg/` with the same names (below). |
 
+Note on years. The Voyant document names show the year of the journal issue for two studies (PS-03 is 2014 and PS-04 is 2009), and the Zotero export does the same for PS-04 (2009). The README and the paper give 2010 and 2008. The DOI identifies each study.
+
 ### Voyant notes
 
 | File | Content |
