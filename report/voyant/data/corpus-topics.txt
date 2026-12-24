@@ -1,0 +1,23 @@
+﻿PART 1
+
+Topic	Term 0	Term 1	Term 2	Term 3	Term 4	Term 5	Term 6	Term 7	Term 8	Term 9
+Topic 0	units	parameters	machines	processor	processors	matrix	latency	numrich	power	point
+Topic 1	computational	forces	parallel	formula	unit	algorithm	hardware	relationship	self	performance
+Topic 2	surface	force	efficiency	machine	software	dimensional	table	values	large	quantity
+Topic 3	variables	dimensionless	repeating	data	groups	physical	used	using	variable	function
+Topic 4	dimensional	dimensions	terms	set	pi	example	similarity	fundamental	problems	quantities
+
+
+
+
+PART 2
+
+Document Title	Topic 0 Weight	Topic 1 Weight	Topic 2 Weight	Topic 3 Weight	Topic 4 Weight
+Implementation of Buckingham's Pi theorem using Python	3.809524	4.095238	7.142857	47.238097	37.714285
+LabDA: A Python GUI application for generating scalings with dimensional analysis	5.619048	2	14	49.333334	29.04762
+PS-03 - Numrich - 2014 - Computer performance analysis and the Pi Theorem	25.238097	27.52381	10.190476	6.666667	30.380952
+PS-04 - Numrich - 2009 - Computational forces in the SAGE benchmark	39.142856	26.380953	24.380952	2.095238	8
+PS-07 - Karam and Saad - 2021 - BuckinghamPy A Python software for dimensional an	12.857144	2.190476	6.476191	54.285717	24.190477
+Self-similarity of parallel machines	39.142856	30.952382	14.380953	6.285714	9.238096
+Title	18.380952	31.904763	42.285714	2.571429	4.857143
+doi:10.1016/j.jpdc.2008.02.008	13.904762	47.047618	32.47619	1.904762	4.666667

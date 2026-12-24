@@ -1,0 +1,30 @@
+﻿This corpus has 8 documents with 70,335 total words and 8,583 unique word forms. Created about 2 hours ago.
+
+Document Length: 
+Longest:	  PS-03 - Numrich - 2014… (21530)	 Self-similarity of parall… (11553)	 PS-04 - Numrich - 2009… (9348)	 j.jpdc.2008.02.008 (9207)	 Implementation of Bucking… (5757)
+Shortest:	  Title (3246)	 LabDA: A Python GUI appli… (4396)	 PS-07 - Karam and Saad… (5298)	 Implementation of Bucking… (5757)	 j.jpdc.2008.02.008 (9207)
+
+Vocabulary Density: 
+Highest:	  Title (0.314)	 PS-07 - Karam and Saad… (0.285)	 LabDA: A Python GUI appli… (0.280)	 Implementation of Bucking… (0.233)	 PS-04 - Numrich - 2009… (0.225)
+Lowest:	  PS-03 - Numrich - 2014… (0.187)	 j.jpdc.2008.02.008 (0.189)	 Self-similarity of parall… (0.197)	 PS-04 - Numrich - 2009… (0.225)	 Implementation of Bucking… (0.233)
+
+Average Words Per Sentence:
+Highest:	  LabDA: A Python GUI appli… (29.3)	 Title (29.2)	 PS-07 - Karam and Saad… (28.3)	 PS-03 - Numrich - 2014… (26.9)	 PS-04 - Numrich - 2009… (26.4)
+Lowest:	  Self-similarity of parall… (21.7)	 j.jpdc.2008.02.008 (25.0)	 Implementation of Bucking… (25.4)	 PS-04 - Numrich - 2009… (26.4)	 PS-03 - Numrich - 2014… (26.9)
+
+Readability Index:
+Highest:	  Implementation of Bucking… (23.052)	 LabDA: A Python GUI appli… (21.756)	 PS-07 - Karam and Saad… (19.227)	 PS-03 - Numrich - 2014… (15.288)	 Title (14.256)
+Lowest:	  j.jpdc.2008.02.008 (11.139)	 Self-similarity of parall… (12.037)	 PS-04 - Numrich - 2009… (12.651)	 Title (14.256)	 PS-03 - Numrich - 2014… (15.288)
+
+Most frequent words in the corpus: 
+dimensional (217)	 efficiency (182)	 machines (167)	 parallel (164)	 machine (162)
+
+Distinctive words (compared to the rest of the corpus): 
+Implementation of Bucking…:	  dumka (17)	 repeating (36)	 python (34)	 bupi (14)	 nrv (11).
+LabDA: A Python GUI appli…:	  00288 (49)	 scalings (10)	 gui (14)	 file (9)	 droplet (9).
+PS-03 - Numrich - 2014…:	  cache (93)	 false (39)	 misses (21)	 byte (61)	 miss (19).
+PS-04 - Numrich - 2009…:	  cells (18)	 es45 (12)	 latency (34)	 efficiency (47)	 processor (37).
+PS-07 - Karam and Saad…:	  buckinghampy (32)	 buckinghampi (13)	 00129 (13)	 repeating (23)	 groups (29).
+Self-similarity of parall…:	  mixing (27)	 sgi (20)	 cache (40)	 m.a (17)	 node (25).
+Title:	  false (20)	 true (31)	 henry (10)	 word (13)	 0.00000 (8).
+j.jpdc.2008.02.008:	  box (29)	 csg (17)	 hardware (58)	 red (26)	 forces (49).

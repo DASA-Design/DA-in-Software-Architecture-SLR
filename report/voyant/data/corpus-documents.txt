@@ -1,0 +1,9 @@
+﻿Title	Words	Types	Ratio	Words/Sentence
+Implementation of Buckingham's Pi theorem using Python	5757	1341	0.23293381969775925	25.36123348017621
+LabDA: A Python GUI application for generating scalings with dimensional analysis	4396	1231	0.2800272975432211	29.30666666666667
+PS-03 - Numrich - 2014 - Computer performance analysis and the Pi Theorem	21530	4026	0.18699489084997678	26.946182728410513
+PS-04 - Numrich - 2009 - Computational forces in the SAGE benchmark	9348	2106	0.22528883183568676	26.406779661016948
+PS-07 - Karam and Saad - 2021 - BuckinghamPy A Python software for dimensional an	5298	1511	0.2852019630049075	28.331550802139038
+Self-similarity of parallel machines	11553	2279	0.1972647797108976	21.716165413533833
+Title	3246	1020	0.3142329020332717	29.243243243243242
+doi:10.1016/j.jpdc.2008.02.008	9207	1741	0.18909525361138263	24.951219512195124
