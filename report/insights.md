@@ -21,6 +21,36 @@ The last column lists the research questions that each insight helps to answer. 
 
 ## Where the evidence is
 
-- The screening workbook and the Primary Studies workbook are in [notebooks/](notebooks).
-- The bibliographic export of the 8 Primary Studies is in [zotero/](zotero).
-- The text analysis of the Primary Studies is in [voyant/](voyant).
+| Folder | What it holds |
+|---|---|
+| [notebooks/](notebooks) | The screening workbook `01A` (17 steps, 8638 records to 8 Primary Studies) and the Primary Studies workbook `01B` (quality scores, summaries, Voyant statistics and category map). |
+| [zotero/](zotero) | The bibliographic export of the 8 Primary Studies as CSV and RIS, and the Zotero report. |
+| [voyant/data/](voyant/data) | The Voyant exports, the stopword lists and the corpus workbook that the script [voyant/scripts/stopword-analitics.py](voyant/scripts/stopword-analitics.py) reads. |
+| [voyant/md/](voyant/md) | The Voyant results as notes (below). |
+| [voyant/img/](voyant/img) | The Voyant figures, in `png/` and `svg/` with the same names (below). |
+
+### Voyant notes
+
+| File | Content |
+|---|---|
+| [voy_documents_table.md](voyant/md/voy_documents_table.md) | Statistics of each Primary Study (tokens, unique forms, readability). |
+| [voy_documents_summary.md](voyant/md/voy_documents_summary.md) | Overview of the corpus and its documents. |
+| [voy_summary_table.md](voyant/md/voy_summary_table.md) | Corpus summary analysis. |
+| [voy_topics_digest.md](voyant/md/voy_topics_digest.md) | The 5 topics and their distribution across the Primary Studies. |
+| [voy_word_trends_default.md](voyant/md/voy_word_trends_default.md) | Relative frequency of the 5 most frequent terms. |
+| [voy_word_trends_custom.md](voyant/md/voy_word_trends_custom.md) | Relative frequency of the 10 custom terms. |
+| [voy_docs_classification.md](voyant/md/voy_docs_classification.md) | Classification of the Primary Studies by mapping category (CAT-01 to CAT-04). |
+
+### Voyant figures
+
+| File | Content |
+|---|---|
+| `voy_top50_words` | The 50 most frequent terms of the corpus. |
+| `voy_term_links_1`, `voy_term_links_2` | Links between the most frequent terms and the words around them (two views). |
+| `voy_topics_map` | Topic weights per Primary Study. |
+| `voy_topics_diagnostics` | The Voyant Topics tool with the 5 topics and their share of each document. |
+| `voy_cats_count` | Number of Primary Studies in each mapping category. |
+| `voy_ps_analytics` | Text statistics of each Primary Study. |
+| `voy_trends_top5` | Relative frequency of the 5 most frequent terms. |
+| `voy_trends_custom10` | Relative frequency of the 10 custom terms. |
+| `voy_word_trends_custom` | The Voyant trends view of the custom terms. |

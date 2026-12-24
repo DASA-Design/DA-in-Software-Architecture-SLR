@@ -30,9 +30,9 @@
 ## Classification Methodology
 
 The classification was based on
-1. Topic distribution percentages from corpus-topics-digest.md
+1. Topic distribution percentages from voy_topics_digest.md
 2. Word frequency analysis from the word-trends tables
-3. Document characteristics from corpus-documents-and-summary.md
+3. Document characteristics from voy_documents_summary.md
 4. Key terms and focus areas of each document
 
 The text matches `04B - PS Classification` in `01B`.
