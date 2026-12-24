@@ -1,0 +1,1278 @@
+TY  - JOUR
+T1  - Content List
+JO  - IFAC Proceedings Volumes
+VL  - 47
+IS  - 3
+SP  - i
+EP  - ccclii
+PY  - 2014
+DA  - 2014/01/01/
+T2  - 19th IFAC World Congress
+SN  - 1474-6670
+DO  - https://doi.org/10.3182/20140824-6-ZA-1003.90001
+UR  - https://www.sciencedirect.com/science/article/pii/S147466701641582X
+ER  - 
+
+TY  - CHAP
+T1  - 22 - Good practices in V&V for system thermal-hydraulic codes
+AU  - D'Auria, Francesco
+AU  - Bestion, Dominique
+AU  - Jeong, Jae Jun
+A2  - D'Auria, Francesco
+A2  - Hassan, Yassin A.
+BT  - Handbook on Thermal Hydraulics in Water-Cooled Nuclear Reactors (Second Edition)
+PB  - Woodhead Publishing
+SP  - 273
+EP  - 378
+PY  - 2024
+DA  - 2024/01/01/
+T2  - Woodhead Publishing Series in Energy
+SN  - 978-0-323-85608-9
+DO  - https://doi.org/10.1016/B978-0-323-85608-9.00010-2
+UR  - https://www.sciencedirect.com/science/article/pii/B9780323856089000102
+KW  - Attributes of consistency
+KW  - Code development process
+KW  - Independent assessment
+KW  - Sensitivity studies and validation
+KW  - User qualification and training
+KW  - V&V&C
+KW  - Validation and uncertainty
+KW  - Validation in system thermal hydraulics
+KW  - Validation of nodalization
+KW  - Verification and validation
+AB  - The chapter deals with verification and validation (V&V) in nuclear thermal hydraulics. The content of the chapter constitutes: (a) a follow-up of Chapter 13 concerned with motivations and features for current V&V; (b) a synthesis of advancements in the area of validation and validation procedures, primarily; and (c) a proposal to promote the role of validation for the improvement of the nuclear thermal-hydraulic codes. The chapter includes seven sections in addition to the Introduction and Conclusions (i.e., Sections 22.1 and 22.9). Sections 22.2 and 22.3 deal with the connections between requirements/targets for codes (e.g., nuclear reactors safety) and development processes of codes. Noticeably, precision objectives and life cycles of codes are concerned. Best practices for verification and validation constitute the topic of Sections 22.4 and 22.5, respectively; and nodalization qualification is an important aspect discussed in Section 22.4.3. Independent assessment, assessment of validation (or assessment of assessment) together with V&V&C (or V&V plus C = Consistency) constitute key innovative aspects discussed in Sections 22.6 and 22.8. In between those two sections, there is Section 22.7 dealing with code applications; the connection of code applications and code-user effect (Section 22.5.8) is stressed together with the need to set up a code-user group to perform a qualified code application, namely for nuclear reactor safety and design. The technology consistent independent assessment matrix is introduced in Section 22.7.1.2.
+ER  - 
+
+TY  - CHAP
+T1  - Appendices
+AU  - Kennedy, Peter
+AU  - Zheng, Rong
+BT  - Flow Analysis (Second Edition)
+PB  - Hanser
+SP  - 203
+EP  - 349
+PY  - 2013
+DA  - 2013/01/01/
+SN  - 978-1-56990-512-8
+DO  - https://doi.org/10.3139/9781569905227.bm
+UR  - https://www.sciencedirect.com/science/article/pii/B9781569905128500176
+ER  - 
+
+TY  - CHAP
+T1  - Chapter 1 - Complex ecological data sets
+AU  - Legendre, Pierre
+AU  - Legendre, Louis
+A2  - Legendre, Pierre
+A2  - Legendre, Louis
+BT  - Developments in Environmental Modelling
+PB  - Elsevier
+VL  - 24
+SP  - 1
+EP  - 57
+PY  - 2012
+DA  - 2012/01/01/
+T2  - Numerical Ecology
+SN  - 0167-8892
+DO  - https://doi.org/10.1016/B978-0-444-53868-0.50001-0
+UR  - https://www.sciencedirect.com/science/article/pii/B9780444538680500010
+KW  - Numerical ecology
+KW  - ecological data sets
+KW  - random variables
+KW  - spatial structure
+KW  - spatial dependence
+KW  - spatial correlation
+KW  - statistical testing
+KW  - permutation
+KW  - ecological descriptors
+KW  - descriptor coding
+KW  - missing data
+AB  - The chapter introduces the idea that the relationships between natural conditions and the outcome of an observation may be deterministic, random, strategic or chaotic, and that numerical ecology addresses the second type of data; it describes the role of numerical ecology among the various phases of an ecological research. The chapter includes discussion of the following topics: spatial structure, spatial dependence, and spatial correlation (independent observations, independent descriptors, linear independence, independent variable of a model, independent samples, origin of spatial structures, tests of significance in the presence of spatial correlation, and classical sampling and spatial structure), statistical testing by permutation (classical tests of significance, permutation tests, alternative types of permutation tests), computer programs and packages, ecological descriptors (i.e. variables: mathematical types of descriptors, and intensive, extensive, additive, and non-additive descriptors), descriptor coding (linear transformation, nonlinear transformations, combining descriptors, ranging and standardization, implicit transformation in association coefficients, normalization, dummy variable coding, and treatment of missing data (delete rows or columns, accommodate algorithms to missing data, estimate missing values). The chapter ends on a description of relevant software implemented in the R language.
+ER  - 
+
+TY  - JOUR
+T1  - Intelligent conversation system using multiple classification ripple down rules and conversational context
+AU  - Herbert, David
+AU  - Kang, Byeong Ho
+JO  - Expert Systems with Applications
+VL  - 112
+SP  - 342
+EP  - 352
+PY  - 2018
+DA  - 2018/12/01/
+SN  - 0957-4174
+DO  - https://doi.org/10.1016/j.eswa.2018.06.049
+UR  - https://www.sciencedirect.com/science/article/pii/S095741741830407X
+KW  - Knowledgebase systems
+KW  - Textual question answering
+KW  - MCRDR
+KW  - Case based reasoning
+KW  - Pattern matching
+AB  - We introduce an extension to Multiple Classification Ripple Down Rules (MCRDR), called Contextual MCRDR (C-MCRDR). We apply C-MCRDR knowledge-base systems (KBS) to the Textual Question Answering (TQA) and Natural Language Interface to Databases (NLIDB) paradigms in restricted domains as a type of spoken dialog system (SDS) or conversational agent (CA). C-MCRDR implicitly maintains topical conversational context, and intra-dialog context is retained allowing explicit referencing in KB rule conditions and classifications. To facilitate NLIDB, post-inference C-MCRDR classifications can include generic query referencing – query specificity is achieved by the binding of pre-identified context. In contrast to other scripted, or syntactically complex systems, the KB of the live system can easily be maintained courtesy of the RDR knowledge engineering approach. For evaluation, we applied this system to a pedagogical domain that uses a production database for the generation of offline course-related documents. Our system complemented the domain by providing a spoken or textual question-answering alternative for undergraduates based on the same production database. The developed system incorporates a speech-enabled chatbot interface via Automatic Speech Recognition (ASR) and experimental results from a live, integrated feedback rating system showed significant user acceptance, indicating the approach is promising, feasible and further work is warranted. Evaluation of the prototype’s viability found the system responded appropriately for 80.3% of participant requests in the tested domain, and it responded inappropriately for 19.7% of requests due to incorrect dialog classifications (4.4%) or out of scope requests (15.3%). Although the semantic range of the evaluated domain was relatively shallow, we conjecture that the developed system is readily adoptable as a CA NLIDB tool in other more semantically-rich domains and it shows promise in single or multi-domain environments.
+ER  - 
+
+TY  - JOUR
+T1  - Modeling and evaluation of sintered microstructure and its properties for rSOFC fuel electrodes by coarse-grained molecular dynamics
+AU  - Yang, Chao
+AU  - Li, Ping
+AU  - Guo, Ran
+AU  - Miao, He
+AU  - Yang, Xiaoying
+AU  - Wu, Yu
+AU  - Wang, Fang
+AU  - Zhang, Zhonggang
+AU  - Yuan, Jinliang
+JO  - Journal of Alloys and Compounds
+VL  - 891
+SP  - 161977
+PY  - 2022
+DA  - 2022/01/25/
+SN  - 0925-8388
+DO  - https://doi.org/10.1016/j.jallcom.2021.161977
+UR  - https://www.sciencedirect.com/science/article/pii/S0925838821033867
+KW  - RSOFC
+KW  - CG-MD
+KW  - Particle stress
+KW  - Microstructure
+KW  - Sintering process
+AB  - Degradation is one of the major issues affecting rSOFC (reversible solid oxide fuel cell) performance in both fuel cell and electrolysis mode operation. Defect and even damage appeared on electrode microstructure may be associated with thermal stress and strain distribution appearing in the electrode sintering process. It is necessary to investigate interactions and sintering process between material particles/clusters. A bottom-up modeling approach employing CG-MD (coarse-graining molecular dynamics) method is developed to model the sintering process for the material particles in rSOFC fuel electrodes. Based on the reconstructed porous electrode, various microstructural and thermal-mechanical properties are further evaluated for, e.g., porosity, triple-phase boundary length, and stress distribution. The effects of the material composition, sintered temperature, pressure and nanoparticle size are also investigated and discussed.
+ER  - 
+
+TY  - JOUR
+T1  - Fast mapping of finite element field variables between meshes with different densities and element types
+AU  - Scrimieri, Daniele
+AU  - Afazov, Shukri M.
+AU  - Becker, Adib A.
+AU  - Ratchev, Svetan M.
+JO  - Advances in Engineering Software
+VL  - 67
+SP  - 90
+EP  - 98
+PY  - 2014
+DA  - 2014/01/01/
+SN  - 0965-9978
+DO  - https://doi.org/10.1016/j.advengsoft.2013.08.003
+UR  - https://www.sciencedirect.com/science/article/pii/S096599781300152X
+KW  - Finite element analysis
+KW  - FEA data transfer
+KW  - Manufacturing chain simulation
+KW  - Spatial indexing
+KW  - Equal-sized cells
+KW  - Meshing
+AB  - In the simulation of a chain of manufacturing processes, several finite element packages can be employed and for each process or package a different mesh density or element type may be the most suitable. Therefore, there is a need for transferring finite element analysis (FEA) data among packages and mapping it between meshes. This paper presents efficient algorithms for mapping FEA data between meshes with different densities and element types. An in-core spatial index is created on the mesh from which FEA data is transferred. The index is represented by a dynamic grid partitioning the underlying space from which nodes and elements are drawn into equal-sized cells. Buckets containing references to the nodes indexed are associated with the cells in a many-to-one correspondence. Such an index makes nearest neighbour searches of nodes and elements much faster than sequential scans. An experimental evaluation of the mapping techniques using the index is conducted. The algorithms have been implemented in the open source finite element data exchange system FEDES.
+ER  - 
+
+TY  - CHAP
+T1  - 11 - The structure of system thermal-hydraulic (SYS-TH) code for nuclear energy applications
+AU  - Bestion, D.
+A2  - D'Auria, Francesco
+BT  - Thermal-Hydraulics of Water Cooled Nuclear Reactors
+PB  - Woodhead Publishing
+SP  - 639
+EP  - 727
+PY  - 2017
+DA  - 2017/01/01/
+SN  - 978-0-08-100662-7
+DO  - https://doi.org/10.1016/B978-0-08-100662-7.00011-7
+UR  - https://www.sciencedirect.com/science/article/pii/B9780081006627000117
+KW  - System thermal-hydraulic code
+KW  - Nodalization
+KW  - Averaging
+KW  - Modeling options
+KW  - Numerical scheme
+KW  - Upscaling
+AB  - The system thermal-hydraulic (SYS-TH) codes have played and will play a major role for investigating thermalhydraulics of complex systems in various situations and particularly in safety analysis. They have integrated the available knowledge which was produced during decades from the analysis of a large number of experiments. SYS-TH codes include an interface to build a nodalization of a reactor, thermal-hydraulic balance equations, models for conduction, radiation, neutron physics, fuel thermomechanics, chemical reactions, and instrumentation and control (I&C) systems. They are used to simulate reactor thermalhydraulics in normal operation and during design basis accidents. They have proven their capability to predict with sufficient confidence many accidental transients. The main characteristics of the modeling in SYS-TH codes are presented and a state-of-the-art on the predictive capabilities identifies the main sources of uncertainty of predictions.
+ER  - 
+
+TY  - CHAP
+T1  - Chapter 4 - The Ten Steps Process
+AU  - McGilvray, Danette
+BT  - Executing Data Quality Projects (Second Edition)
+PB  - Academic Press
+SP  - 73
+EP  - 252
+PY  - 2021
+DA  - 2021/01/01/
+SN  - 978-0-12-818015-0
+DO  - https://doi.org/10.1016/B978-0-12-818015-0.00006-2
+UR  - https://www.sciencedirect.com/science/article/pii/B9780128180150000062
+KW  - business needs
+KW  - information environment
+KW  - information life cycle
+KW  - data quality dimensions
+KW  - business impact techniques
+KW  - root causes
+KW  - improvement
+KW  - correction
+KW  - prevention
+KW  - controls
+KW  - monitor
+KW  - communicate
+KW  - ethics
+KW  - change management
+AB  - This chapter contains the step-by-step guide for creating, assessing, improving, sustaining, and managing information and data quality. Concrete instructions, sample output and templates, and practical advice for executing every step of the Ten Steps Process are provided. A step summary table gives an at-a-glance overview of objectives, purpose, inputs and outputs, techniques and tools, communication, and checkpoints for each step. The Ten Steps Process was designed to be flexible. Suggestions are given to help the reader select and adjust the Ten Steps to various situations, business needs, and data quality issues. The layout allows for quick reference with an easy-to-use format highlighting key concepts and definitions, important checkpoints, communication activities, best practices, and warnings. The experience of actual clients and users of the Ten Steps are highlighted in callout boxes called Ten Steps in Action.
+ER  - 
+
+TY  - JOUR
+T1  - 6G Wireless Communication Networks:
+AU  - Haque, Md. Alimul
+AU  - Ahmad, Sultan
+AU  - Abboud, Ali J.
+AU  - Hossain, Md. Alamgir
+AU  - Kumar, Kailash
+AU  - Haque, Shameemul
+AU  - Sonal, Deepa
+AU  - Rahman, Moidur
+AU  - Marisennayya, Senapathy
+JO  - International Journal of Business Data Communications and Networking
+VL  - 19
+IS  - 1
+PY  - 2024
+DA  - 2024/01/01/
+SN  - 1548-0631
+DO  - https://doi.org/10.4018/IJBDCN.339889
+UR  - https://www.sciencedirect.com/science/article/pii/S1548063124000014
+KW  - 5G
+KW  - 6G
+KW  - Artificial Intelligence
+KW  - Blockchain
+KW  - Massive Connectivity
+KW  - Security Issues
+AB  - ABSTRACT
+This paper presents a comprehensive survey of security needs, applications, and current challenges and threats for 6G wireless communication networks. 6G technology has brought much attention to business entities and academia recently. The development of a relevant 6G wireless technology to meet the security issues and technical challenges of 5G networks as well as major system upgrades over previous wireless technologies are discussed. The importance of the comparative study is estimated for security issues and communication of devices like wireless devices and focuses on creative innovations that would offer the progression changes required for empowering 6G. First, the authors present the evolution and security threats landscape of wireless communication networks. Then they explore the potential applications of 6G networking technologies. Finally, this paper concludes with a detailed discussion of security issues, research challenges, and possible solutions in 6G that enable critical technologies.
+ER  - 
+
+TY  - CHAP
+T1  - Case Study 2 - A User Interface: Police Command and Control System
+AU  - Oshana, Robert
+A2  - Oshana, Robert
+A2  - Kraeling, Mark
+BT  - Software Engineering for Embedded Systems
+PB  - Newnes
+CY  - Oxford
+SP  - 1043
+EP  - 1087
+PY  - 2013
+DA  - 2013/01/01/
+SN  - 978-0-12-415917-4
+DO  - https://doi.org/10.1016/B978-0-12-415917-4.00031-1
+UR  - https://www.sciencedirect.com/science/article/pii/B9780124159174000311
+ER  - 
+
+TY  - CHAP
+T1  - 1.2 Modeling and Simulation of Membrane Structure and Transport Properties
+AU  - Burganos, V.N.
+A2  - Drioli, Enrico
+A2  - Giorno, Lidietta
+A2  - Fontananova, Enrica
+BT  - Comprehensive Membrane Science and Engineering (Second Edition)
+PB  - Elsevier
+CY  - Oxford
+SP  - 17
+EP  - 56
+PY  - 2017
+DA  - 2017/01/01/
+SN  - 978-0-444-63796-3
+DO  - https://doi.org/10.1016/B978-0-12-409547-2.12253-X
+UR  - https://www.sciencedirect.com/science/article/pii/B978012409547212253X
+KW  - Diffusion
+KW  - Membrane modeling
+KW  - Molecular simulations
+KW  - Multiscale approaches
+KW  - Pore structure
+KW  - Sorption
+KW  - Transport processes
+AB  - The design of new membranes and the improvement of existing ones rest significantly on the understanding of the mechanisms of separation in the interior of the membrane material. In turn, these mechanisms depend heavily on the internal structure and, more specifically, on the spatial distribution of the chemical and physical constituents of the membrane material. It is exactly this interrelationship between structure and transport that several serious modeling efforts have focused on, with rapidly increasing efficiency over the last decade for polymeric, inorganic, and hybrid membranes. This article provides a review of relevant research efforts, accomplishments, and trends in the direction of membrane material and transport modeling along with some new developments and ideas for future work.
+ER  - 
+
+TY  - JOUR
+T1  - Immersive virtual reality applications for design reviews: Systematic literature review and classification scheme for functionalities
+AU  - Horvat, Nikola
+AU  - Kunnen, Steffen
+AU  - Štorga, Mario
+AU  - Nagarajah, Arun
+AU  - Škec, Stanko
+JO  - Advanced Engineering Informatics
+VL  - 54
+SP  - 101760
+PY  - 2022
+DA  - 2022/10/01/
+SN  - 1474-0346
+DO  - https://doi.org/10.1016/j.aei.2022.101760
+UR  - https://www.sciencedirect.com/science/article/pii/S147403462200218X
+KW  - Immersive virtual reality
+KW  - Design review
+KW  - Classification scheme
+KW  - Functionalities
+KW  - Systematic literature review
+KW  - PRISMA
+AB  - The development of immersive virtual reality (IVR) applications for design reviews is a major trend in the design field. While many different applications have been developed, there is little consensus on the functionalities necessary for these applications. This paper proposes a classification scheme for IVR functionalities related to design reviews (DRs), combining conceptual-to-empirical and empirical-to-conceptual strategies. The classification scheme consists of eight class categories (Input, Representation, Navigation, Manipulation, Collaboration, Edit, Creation, and Output), 22 class subcategories, and 55 classes. The classification scheme has been validated by analysing several commercial IVR applications for DRs. As part of the classification scheme development, Preferred Reporting Items for Systematic Reviews and Meta-Analyses (PRISMA) was utilised to review 70 articles that develop IVR applications for DRs. The results from systematic literature reviews suggest the development of solutions that integrate several class categories, are better connected to current design workflows, include various design information, support a DR planning cycle, and support distributed work. The proposed classification scheme helps to orient the future development of IVR applications for DRs and provides a framework to systematically accumulate evidence on the effect of such applications on DRs.
+ER  - 
+
+TY  - JOUR
+T1  - Integration of VANET and 5G Security: A review of design and implementation issues
+AU  - Hussain, Rasheed
+AU  - Hussain, Fatima
+AU  - Zeadally, Sherali
+JO  - Future Generation Computer Systems
+VL  - 101
+SP  - 843
+EP  - 864
+PY  - 2019
+DA  - 2019/12/01/
+SN  - 0167-739X
+DO  - https://doi.org/10.1016/j.future.2019.07.006
+UR  - https://www.sciencedirect.com/science/article/pii/S0167739X19306909
+KW  - Architecture
+KW  - Connected car
+KW  - 5G VANET
+KW  - Security
+KW  - VANET applications
+KW  - VANET security standards
+AB  - The commercial adaptation of Vehicular Ad hoc NETwork (VANET) to achieve secure Intelligent Transportation System (ITS) heavily depends on the security guarantees for the end-users and consumers. Current VANET security standards address most of the security challenges faced by the vehicular networks. However, with the emergence of 5th Generation (5G) networks, and the demand for a range of new applications and services through vehicular networks, it is imperative to integrate 5G and vehicular networks. To achieve a seamless integration, various design and implementation issues related to 5G and VANETs must be addressed. We focus on the security issues that need to be considered in order to enable the secure integration of 5G and VANETs. More precisely, we conduct in-depth study of the current security issues, solutions, and standards used in vehicular networks and then we identify the security gaps in the existing VANET security solutions. We investigate the security features of 5G networks and discuss how they can be leveraged in vehicular networks to enable a seamless and efficient integration. We also propose a security architecture for vehicular networks wherein the current VANET security standards and 5G security features coexist to support secure VANET applications. Finally, we discuss some future challenges and research directions for 5G-enabled secure vehicular networks.
+ER  - 
+
+TY  - CHAP
+T1  - Index
+A2  - Dincer, Ibrahim
+BT  - Comprehensive Energy Systems (Second Edition)
+PB  - Elsevier
+CY  - Oxford
+SP  - 775
+EP  - 845
+PY  - 2025
+DA  - 2025/01/01/
+SN  - 978-0-443-34108-3
+DO  - https://doi.org/10.1016/B978-0-443-13219-3.18001-3
+UR  - https://www.sciencedirect.com/science/article/pii/B9780443132193180013
+ER  - 
+
+TY  - JOUR
+T1  - Stochastic subset optimization incorporating moving least squares response surface methodologies for stochastic sampling
+AU  - Taflanidis, Alexandros A.
+JO  - Advances in Engineering Software
+VL  - 44
+IS  - 1
+SP  - 3
+EP  - 14
+PY  - 2012
+DA  - 2012/02/01/
+T2  - CIVIL-COMP
+SN  - 0965-9978
+DO  - https://doi.org/10.1016/j.advengsoft.2011.07.009
+UR  - https://www.sciencedirect.com/science/article/pii/S096599781100202X
+KW  - Stochastic design
+KW  - Stochastic subset optimization
+KW  - Stochastic simulation
+KW  - Response surface methodologies
+KW  - Moving least squares
+KW  - Relative information entropy
+AB  - The design of engineering systems under probabilistic model uncertainty using stochastic simulation techniques is discussed in this paper. A recently developed algorithm, called Stochastic Subset Optimization (SSO), is adopted for solution of the associated optimization problem. SSO is based on formulation of an augmented stochastic design problem and relies on simulation of samples from an auxiliary probability density function to establish a sensitivity analysis for the design variables. This stochastic sampling requires repeated evaluation of system model response and corresponds to the computationally most intensive part of the algorithm. A Moving Least Squares (MLS) response surface approximation is introduced here for reduction of this computational burden. The paper focuses on the efficient integration of the MLS approximation within SSO. Specifically, adaptive selection of the MLS weights is proposed exploiting information directly available from SSO to quantify the importance of the uncertain model parameters and the design variables in affecting the system response. A measure based on relative information entropy concepts is introduced for this purpose and its efficient evaluation is examined in detail. The selection of support points for generating the response surface is also addressed, and a novel measure is finally introduced for evaluating the efficiency of the response surface approximation in terms of the stochastic sampling accuracy.
+ER  - 
+
+TY  - JOUR
+T1  - Bright lines vs. blurred lines: When do critical audit matters influence investors' perceptions of management's reporting credibility?
+AU  - Ozlanski, Michael E.
+JO  - Advances in Accounting
+VL  - 45
+SP  - 100416
+PY  - 2019
+DA  - 2019/06/01/
+SN  - 0882-6110
+DO  - https://doi.org/10.1016/j.adiac.2019.04.001
+UR  - https://www.sciencedirect.com/science/article/pii/S0882611016301560
+KW  - Audit reports
+KW  - Management reporting credibility
+KW  - Critical audit matters (CAMs)
+KW  - Accounting standard precision
+AB  - The Public Company Accounting Oversight Board will soon require auditors to disclose critical audit matters (CAMs) to highlight areas of financial statements which are subject to a higher risk of material misstatement. Concurrently, the Financial Accounting Standards Board and the International Accounting Standards Board continue their efforts to converge both sets of accounting standards, and the newly converged revenue recognition standard contains a relatively limited amount of implementation guidance. I hypothesize and find that CAMs lower investors' perceptions of management's reporting credibility when the financial statement area discussed by CAMs is governed by precise, but not an imprecise, accounting standards. The emphasis of risks via CAMs is incongruent with investors' expectations about the ability of precise standards to reduce financial reporting risks. The results from this experiment with nonprofessional investors provide insights about the interaction between CAMs and accounting standards.
+ER  - 
+
+TY  - JOUR
+T1  - Does the transcultural problem really matter? An integrated approach to analyze barriers to eHealth SMEs’ development
+AU  - Zhao, Guoqing
+AU  - Suklan, Jana
+AU  - Liu, Shaofeng
+AU  - Lopez, Carmen
+AU  - Hunter, Lise
+JO  - International Journal of Entrepreneurial Behavior & Research
+VL  - 30
+IS  - 23
+SP  - 632
+EP  - 665
+PY  - 2023
+DA  - 2023/05/26/
+SN  - 1355-2554
+DO  - https://doi.org/10.1108/IJEBR-08-2022-0740
+UR  - https://www.sciencedirect.com/science/article/pii/S1355255423000465
+KW  - eHealth SMEs
+KW  - Barrier analysis
+KW  - Transcultural problem
+KW  - Total interpretive structural modeling
+KW  - MICMAC analysis
+AB  - Purpose
+In a competitive environment, eHealth small and medium-sized enterprises’ (SMEs’) barriers to survival differ from those of large enterprises. Empirical research on barriers to eHealth SMEs in less prosperous areas has been largely neglected. This study fills this gap by employing an integrated approach to analyze barriers to the development of eHealth SMEs. The purpose of this paper is to address this issue.
+Design/methodology/approach
+The authors collected data through semi-structured interviews and conducted thematic analysis to identify 16 barriers, which were used as inputs into total interpretive structural modeling (TISM) to build interrelationships among them and identify key barriers. Cross-impact matrix multiplication applied to classification (MICMAC) was then applied validate the TISM model and classify the 16 barriers into four categories.
+Findings
+This study makes significant contributions to theory by identifying new barriers and their interrelationships, distinguishing key barriers and classifying the barriers into four categories. The authors identify that transcultural problems are the key barrier and deserve particular attention. eHealth SMEs originating from regions with cultural value orientations, such as hierarchy and embeddedness, that differ from the UK’s affective autonomy orientation should strengthen their transcultural awareness when seeking to expand into UK markets.
+Originality/value
+By employing an integrated approach to analyze barriers that impede the development of eHealth SMEs in a less prosperous area of the UK, this study raises entrepreneurs’ awareness of running businesses in places with different cultural value orientations.
+ER  - 
+
+TY  - JOUR
+T1  - Evaluating test suite characteristics, cost, and effectiveness of FSM-based testing methods
+AU  - Endo, Andre Takeshi
+AU  - Simao, Adenilso
+JO  - Information and Software Technology
+VL  - 55
+IS  - 6
+SP  - 1045
+EP  - 1062
+PY  - 2013
+DA  - 2013/06/01/
+SN  - 0950-5849
+DO  - https://doi.org/10.1016/j.infsof.2013.01.001
+UR  - https://www.sciencedirect.com/science/article/pii/S0950584913000128
+KW  - Model based testing
+KW  - Test automation
+KW  - Experiments
+KW  - Test case generation method
+KW  - Mutation testing
+KW  - Conformance testing
+AB  - Context
+Testing from finite state machines has been investigated due to its well-founded and sound theory as well as its practical application. There has been a recurrent interest in developing methods capable of generating test suites that detect all faults in a given fault domain. However, the proposal of new methods motivates the comparison with traditional methods.
+Objective
+We compare the methods that generate complete test suites from finite states machines. The test suites produced by the W, HSI, H, SPY, and P methods are analyzed in different configurations.
+Method
+Complete and partial machines were randomly generated varying numbers of states, inputs, outputs, and transitions. These different configurations were used to compare test suite characteristics (number of resets, test case length) and the test suite length (i.e., the sum of the length of its test cases). The fault detection ratio was evaluated using mutation testing to produce faulty implementations with an extra state.
+Results
+On average, the recent methods (H, SPY, and P) produced longer test cases but smaller test suites than the traditional methods (W, HSI). The recent methods generated test suites of similar length, though P produced slightly smaller test suites. The SPY and P methods had the highest fault detection ratios and HSI had the lowest. For all methods, there was a positive correlation between the number of resets and the test suite length and between the test case length and the fault detection ratio.
+Conclusion
+The recent methods rely on fewer and longer test cases to reduce the overall test suite length, while the traditional methods produce more and shorter test cases. Longer test cases are correlated to fault detection ratio which favored SPY, though all methods have a ratio of over 92%.
+ER  - 
+
+TY  - JOUR
+T1  - A comprehensive investigation on the accuracy and efficiency of methods for melting temperature calculation using molecular dynamics simulations
+AU  - Wang, Xinwei
+AU  - Yang, Mengxin
+AU  - Gai, Xiaoqian
+AU  - Sun, Yibo
+AU  - Cao, Bohan
+AU  - Chen, Jiajin
+AU  - Liang, Min
+AU  - Tian, Fubo
+AU  - Li, Liang
+JO  - Journal of Molecular Liquids
+VL  - 395
+SP  - 123924
+PY  - 2024
+DA  - 2024/02/01/
+SN  - 0167-7322
+DO  - https://doi.org/10.1016/j.molliq.2023.123924
+UR  - https://www.sciencedirect.com/science/article/pii/S0167732223027319
+KW  - Melting temperature
+KW  - Melting models
+KW  - Crystal defects
+KW  - Solid–liquid interfaces
+KW  - Molecular dynamics simulations
+AB  - Machine learning approaches have been extensively applied to improve the accuracy and reliability of potentials, addressing inherent limitations in molecular dynamics (MD) simulations. Notably, the precise determination of the melting temperature (Tm) relies on MD simulations, necessitating a comprehensive review of available melting models. This study aims to present a thorough comparison of various melting methods, including the single–phase method, hysteresis method, Z method, modified Z method, void method, modified void method, two–phase method, and sandwich method, considering both accuracy and efficiency. These melting models are systematically categorized into three groups: perfect crystals, crystal defects, and solid–liquid interfaces. The impact of factors such as atomic numbers, heating and cooling rates, crystal defects, and nucleation processes on Tm is discussed. Additionally, the temperatures corresponding to the superheating limit and the amorphous transition induced by heating and cooling rates during melting and crystallization processes are analyzed. Furthermore, the study explores the impact of different proportions of solid and the number of solid–liquid interfaces on melting behaviors. To further enhance the accuracy of Tm calculations, we propose a new approach termed the modified two–phase method, integrating the void method and two–phase method to account for crystal defects and solid–liquid coexistence, respectively.
+ER  - 
+
+TY  - CHAP
+T1  - 10.14 - X-ray and neutron diffraction from glasses and liquids
+AU  - Benmore, Chris J.
+A2  - Reedijk, Jan
+A2  - Poeppelmeier, Kenneth R.
+BT  - Comprehensive Inorganic Chemistry III (Third Edition)
+PB  - Elsevier
+CY  - Oxford
+SP  - 384
+EP  - 424
+PY  - 2023
+DA  - 2023/01/01/
+SN  - 978-0-12-823153-1
+DO  - https://doi.org/10.1016/B978-0-12-823144-9.00036-4
+UR  - https://www.sciencedirect.com/science/article/pii/B9780128231449000364
+KW  - Differential cross section
+KW  - Disordered materials
+KW  - Glass
+KW  - High energy X-ray scattering
+KW  - Liquid
+KW  - Neutron data analysis
+KW  - Neutron diffraction
+KW  - Neutron diffraction isotope substitution
+KW  - Pair distribution function
+KW  - Pair potential
+KW  - Spallation neutron
+KW  - Structure
+KW  - Total scattering
+KW  - X-ray data analysis
+KW  - X-ray diffraction
+AB  - This chapter lays out an intuitive approach to the determination of the differential scattering cross section using both neutrons and X-rays, for the study of disordered materials using the pair distribution function technique. It covers neutron scattering processes, cross sections and scattering lengths, time-of-flight neutron instrumentation, neutron pair distribution function analyses, the basics of X-ray diffraction, X-ray form factors, high energy X-ray instrumentation, and X-ray pair distribution function analyses. Detailed corrections to the measured neutron and X-ray data are presented, with an emphasis on spallation neutron and hard synchrotron X-ray diffraction methods. The Faber-Ziman and Bhatia-Thornton representations of measured structure factors are also described in the context of liquid and glass science. There is a concise assessment of related complementary techniques, including anomalous X-ray scattering, anomalous neutron scattering and isomorphic substitution. Emphasis is given to the neutron diffraction isotopic substitution method, and combining neutron and X-ray data for extracting partial structure factors. Detailed examples are given for liquid water and glassy silica, followed by a discussion of the first sharp diffraction peak. Throughout the chapter, the strong links between experiment and theory are underlined. It concludes with a brief overview of the latest computer atomistic modeling and simulation methods, and an outlook for future areas of liquid and glass science research.
+ER  - 
+
+TY  - JOUR
+T1  - Advancing the Design and Implementation of Artificial Intelligence in Education through Continuous Improvement
+AU  - Bhimdiwala, Ayesha
+AU  - Neri, Rebecca Colina
+AU  - Gomez, Louis M.
+JO  - International Journal of Artificial Intelligence in Education
+VL  - 32
+IS  - 3
+SP  - 756
+EP  - 782
+PY  - 2022
+DA  - 2022/09/01/
+SN  - 1560-4292
+DO  - https://doi.org/10.1007/s40593-021-00278-8
+UR  - https://www.sciencedirect.com/science/article/pii/S1560429226002246
+KW  - Teacher-AI collaboration
+KW  - Continuous improvement
+KW  - User-centered approaches
+AB  - With the rapid rise of Artificial Intelligence in Education (AIEd), multiple stakeholders are questioning AI’s capability to make fair and trustworthy decisions that improve teaching and learning. We suspect that unfair and unreliable outcomes might stem from lack of systematic collaboration between the developers of AIEd systems and the educators tasked with their implementation. In a profession that is underresourced, teachers don’t merely need technology-centered solutions. Rather they and the students they serve need useful tools that work in culturally and socially complex instructional environments. In this article, the authors argue that FATE in AIEd-related issues must be addressed as the system evolves with users and the local context. This requires supporting the development of users’ ownership over AIEd systems that is needed to adapt them to their local contexts. It is in this process of gaining ownership that significant issues related to the FATE of AIEd systems present themselves. Inspired by continuous improvement approaches, we propose that the pursuit of FATE of AIEd lays broadly in: (a) promoting systematic inquiry and collaboration between educators, developers, and researchers; (b) exploring, through collaborative efforts, how on-the-ground realities influence the implementation of AIEd; and (c) using variation as an opportunity to learn how to make a system work reliably and across contexts. The authors conclude by discussing the implications of continuous improvement for research, development, and practice of AIEd.
+ER  - 
+
+TY  - JOUR
+T1  - Technical Reviewers 2020
+JO  - Nuclear Engineering and Technology
+VL  - 52
+IS  - 12
+SP  - I
+EP  - XXII
+PY  - 2020
+DA  - 2020/12/01/
+SN  - 1738-5733
+DO  - https://doi.org/10.1016/S1738-5733(20)30858-5
+UR  - https://www.sciencedirect.com/science/article/pii/S1738573320308585
+ER  - 
+
+TY  - JOUR
+T1  - Interpretation of 1H and 2H spin–lattice relaxation dispersions: Insights from molecular dynamics simulations of polymer melts
+AU  - Henritzi, Patrick
+AU  - Bormuth, André
+AU  - Vogel, Michael
+JO  - Solid State Nuclear Magnetic Resonance
+VL  - 54
+SP  - 32
+EP  - 40
+PY  - 2013
+DA  - 2013/07/01/
+SN  - 0926-2040
+DO  - https://doi.org/10.1016/j.ssnmr.2013.06.002
+UR  - https://www.sciencedirect.com/science/article/pii/S092620401300057X
+KW  - Spin–lattice relaxation dispersion
+KW  - Field-cycling relaxometry
+KW  - Polymer dynamics
+KW  - Molecular dynamics simulations
+AB  - We demonstrate that molecular dynamics simulations are a versatile tool to ascertain the interpretation of spin–lattice relaxation data. For 1H, our simulation approach allows us to separate and to compare intra- and inter-molecular contributions to spin–lattice relaxation dispersions. Dealing with the important example of polymer melts, we show that the intramolecular parts of 1H spectral densities and correlation functions are governed by rotational motion, while their inter-molecular counterparts provide access to translational motion, in particular, to mean-squared displacements and self-diffusion coefficients. Exploiting that the full microscopic information is available from molecular dynamics simulations, we determine the range of validity of experimental approaches, which often assume Gaussian dynamics, and we provide guidelines for the determination of free parameters required in experimental analyses. For 2H, we examine the traditional methodology to extract correlation times of complex dynamics from relaxation data. Furthermore, based on knowledge from our computational study, it is shown that measurement of 2H spin–lattice relaxation dispersions allows one to disentangle the intra- and inter-molecular contributions to the corresponding 1H data in experimental work. Altogether, our simulation results yield a solid basis for future 1H and 2H spin–lattice relaxation analysis.
+ER  - 
+
+TY  - JOUR
+T1  - Literature Listing
+AU  - Bates, Susan
+JO  - World Patent Information
+VL  - 64
+SP  - 102019
+PY  - 2021
+DA  - 2021/03/01/
+SN  - 0172-2190
+DO  - https://doi.org/10.1016/j.wpi.2021.102019
+UR  - https://www.sciencedirect.com/science/article/pii/S0172219021000016
+KW  - Patents
+KW  - Designs
+KW  - Trade marks
+KW  - Literature listing
+KW  - Patent analysis
+KW  - Current awareness
+AB  - The quarterly Literature Listing is intended as a current awareness service for readers indicating newly published books, journal and conference articles on: patent search techniques, databases, analysis and classifications; patent searcher certification; patents relating to a) life sciences and pharmaceuticals and b) software; patent policy and strategic issues; trade marks; designs; domain names; and articles reviewing historical aspects of intellectual property or reviewing specific topics/persons. The current Literature Listing was compiled end-November 2020. Key resources used include Scopus, Digital Commons, publishers’ RSS feeds, and serendipity! Please feel free to send the author details of newly published reports/monographs/books for potential inclusion.
+ER  - 
+
+TY  - JOUR
+T1  - Adjustment of drag coefficient correlations in three dimensional CFD simulation of gas–solid bubbling fluidized bed
+AU  - Esmaili, Ehsan
+AU  - Mahinpey, Nader
+JO  - Advances in Engineering Software
+VL  - 42
+IS  - 6
+SP  - 375
+EP  - 386
+PY  - 2011
+DA  - 2011/06/01/
+SN  - 0965-9978
+DO  - https://doi.org/10.1016/j.advengsoft.2011.03.005
+UR  - https://www.sciencedirect.com/science/article/pii/S0965997811000330
+KW  - Multiphase flow
+KW  - Fluidized bed
+KW  - Computational Fluid Dynamics
+KW  - Inter phase drag model
+KW  - Coefficient of restitution
+KW  - Eulerian–Eulerian model
+AB  - Fluidized beds have been widely used in power generation and in chemical, biochemical, and petroleum industries. 3D simulation of commercial scale fluidized beds has been computationally impractical due to the required memory and processor speeds. In this study, 3D Computational Fluid Dynamics simulation of a gas–solid bubbling fluidized bed is performed to investigate the effect of using different inter-phase drag models. The drag correlations of Richardon and Zaki, Wen–Yu, Gibilaro, Gidaspow, Syamlal–O’Brien, Arastoopour, RUC, Di Felice, Hill Koch Ladd, Zhang and Reese, and adjusted Syamlal are reviewed using a multiphase Eulerian–Eulerian model to simulate the momentum transfer between phases. Furthermore, a method has been proposed to adjust the Di Felice drag model in a three dimensional domain based on the experimental value of minimum fluidization velocity as a calibration point. Comparisons are made with both a 2D Cartesian simulation and experimental data. The experiments are performed on a Plexiglas rectangular fluidized bed consisting of spherical glass beads and ambient air as the gas phase. Comparisons were made based on solid volume fractions, expansion height, and pressure drop inside the fluidized bed at different superficial gas velocities. The results of the proposed drag model were found to agree well with experimental data. The effect of restitution coefficient on three dimensional prediction of bed height is also investigated and an optimum value of restitution coefficient for modeling fluidized beds in a bubbling regime has been proposed. Finally sensitivity analysis is performed on the grid interval size to obtain an optimum mesh size with the objective of accuracy and time efficiency.
+ER  - 
+
+TY  - CHAP
+T1  - Chapter 6 - Creating a High Performance Team
+AU  - Lund, Arnie
+BT  - User Experience Management
+PB  - Morgan Kaufmann
+CY  - Boston
+SP  - 163
+EP  - 189
+PY  - 2011
+DA  - 2011/01/01/
+SN  - 978-0-12-385496-4
+DO  - https://doi.org/10.1016/B978-0-12-385496-4.00006-9
+UR  - https://www.sciencedirect.com/science/article/pii/B9780123854964000069
+ER  - 
+
+TY  - JOUR
+T1  - Institutions
+JO  - The British Accounting Review
+VL  - 42
+SP  - 1
+EP  - 330
+PY  - 2010
+DA  - 2010/01/01/
+T2  - British Accounting Review Research Register 2010
+SN  - 0890-8389
+DO  - https://doi.org/10.1016/j.bar.2010.07.001
+UR  - https://www.sciencedirect.com/science/article/pii/S089083891000048X
+ER  - 
+
+TY  - JOUR
+T1  - Artificial intelligence in multimodal learning analytics: A systematic literature review
+AU  - Mohammadi, Mehrnoush
+AU  - Tajik, Elham
+AU  - Martinez-Maldonado, Roberto
+AU  - Sadiq, Shazia
+AU  - Tomaszewski, Wojtek
+AU  - Khosravi, Hassan
+JO  - Computers and Education: Artificial Intelligence
+VL  - 8
+SP  - 100426
+PY  - 2025
+DA  - 2025/06/01/
+SN  - 2666-920X
+DO  - https://doi.org/10.1016/j.caeai.2025.100426
+UR  - https://www.sciencedirect.com/science/article/pii/S2666920X25000669
+KW  - AI
+KW  - Multimodal data
+KW  - Learning analytics
+KW  - Multimodal learning analytics
+KW  - Systematic review
+AB  - The proliferation of educational technologies has generated unprecedented volumes of diverse, multimodal learner data, offering rich insights into learning processes and outcomes. However, leveraging this complex, multimodal data requires advanced analytical methods. While Multimodal Learning Analytics (MMLA) offers promise for exploring this data, the potential of Artificial Intelligence (AI) to enhance MMLA remains largely unexplored. This paper bridges these two evolving domains by conducting the first systematic literature review at the intersection of AI and MMLA, analyzing 43 peer-reviewed papers from 11 reputable databases published between 2019 and 2024. The findings indicate a growing trend in AI-enhanced MMLA studies published predominantly in high-quality venues, led by education researchers with a predominant focus on tertiary education targeting diverse stakeholders. Guided by a novel conceptual framework, our analysis highlights the transformative role of AI across the MMLA process, particularly in model learning and feature engineering. However, it also uncovers significant gaps, including limited AI implementation in components requiring deep integration with learning theories, insufficient application of advanced AI techniques, and lack of large-scale studies in authentic learning environments. The review identifies key benefits, such as enhanced personalization and real-time feedback, while also addressing challenges related to ethical considerations, data integration, and scalability. Our study contributes by offering comprehensive recommendations for future research, emphasizing international collaboration, multi-level studies, and ethical AI implementation. These findings advance the theoretical understanding of AI's role in education, providing a foundation for developing sophisticated, interpretable, and scalable AI-enhanced MMLA approaches, potentially revolutionizing personalized learning across diverse educational settings.
+ER  - 
+
+TY  - JOUR
+T1  - Data-Related Ethics Issues in Technologies for Informal Professional Learning
+AU  - Pammer-Schindler, Viktoria
+AU  - Rosé, Carolyn
+JO  - International Journal of Artificial Intelligence in Education
+VL  - 32
+IS  - 3
+SP  - 609
+EP  - 635
+PY  - 2022
+DA  - 2022/09/01/
+SN  - 1560-4292
+DO  - https://doi.org/10.1007/s40593-021-00259-x
+UR  - https://www.sciencedirect.com/science/article/pii/S1560429226002209
+KW  - Data-related ethics
+KW  - Workplace learning
+KW  - Professional learning
+KW  - Lifelong learning
+KW  - AI-enabled educational technology
+AB  - Professional and lifelong learning are a necessity for workers. This is true both for re-skilling from disappearing jobs, as well as for staying current within a professional domain. AI-enabled scaffolding and just-in-time and situated learning in the workplace offer a new frontier for future impact of AIED. The hallmark of this community’s work has been i) data-driven design of learning technology and ii) machine-learning enabled personalized interventions. In both cases, data are the foundation of AIED research and data-related ethics are thus central to AIED research. In this paper we formulate a vision how AIED research could address data-related ethics issues in informal and situated professional learning. The foundation of our vision is a secondary analysis of five research cases that offer insights related to data-driven adaptive technologies for informal professional learning. We describe the encountered data-related ethics issues. In our interpretation, we have developed three themes: Firstly, in informal and situated professional learning, relevant data about professional learning – to be used as a basis for learning analytics and reflection or as a basis for adaptive systems - is not only about learners. Instead, due to the situatedness of learning, relevant data is also about others (colleagues, customers, clients) and other objects from the learner’s context. Such data may be private, proprietary, or both. Secondly, manual tracking comes with high learner control over data. Thirdly, learning is not necessarily a shared goal in informal professional learning settings. From an ethics perspective, this is particularly problematic as much data that would be relevant for use within learning technologies hasn’t been collected for the purposes of learning. These three themes translate into challenges for AIED research that need to be addressed in order to successfully investigate and develop AIED technology for informal and situated professional learning. As an outlook of this paper, we connect these challenges to ongoing research directions within AIED – natural language processing, socio-technical design, and scenario-based data collection - that might be leveraged and aimed towards addressing data-related ethics challenges.
+ER  - 
+
+TY  - CHAP
+T1  - Chapter 5 - Gas-cleaning technology
+AU  - Diao, Yongfa
+AU  - Yang, Honggang
+A2  - Goodfellow, Howard D.
+A2  - Wang, Yi
+BT  - Industrial Ventilation Design Guidebook (Second Edition)
+PB  - Academic Press
+SP  - 279
+EP  - 371
+PY  - 2021
+DA  - 2021/01/01/
+SN  - 978-0-12-816673-4
+DO  - https://doi.org/10.1016/B978-0-12-816673-4.00007-9
+UR  - https://www.sciencedirect.com/science/article/pii/B9780128166734000079
+KW  - Particle removal
+KW  - gaseous compounds emission control
+KW  - update abatement methods
+KW  - fume control technology
+KW  - emission measurement technology
+AB  - This chapter deals with the fundamentals of gas-cleaning technology. There are several new equipments introduced by the working principles and general recommendations to remove particles, such as cyclones, wet electrostatic precipitators, fabric lifters, and scrubbers. Some newer fiber materials like high silia, polyphenylene sulfide, meta-aramid fabric, polyamide fiber, ceramic, and metal have been found to have better physical characteristics. Pressure loss is the new factor that comes into consideration. The up-to-date abatement methods include membranes, photocatalysis, low-temperature plasma method, electron beam irradiation, and gas discharge. In addition, advanced fume control technology updated basic principles, and emission source characterization and common smoke trapping methods are also discussed. Different gases such as carbon monoxide, hydrocarbons, sulfur oxides, and nitrogen oxides have their specific sensors and analyzers. Technology and equipment have been improved to measure gaseous emissions, such as tunable diode laser absorption spectroscopy, interferometric amplification reflection method, photoionization detection method, potentiostatic electrolysis, differential lidar, differential optical absorption spectroscopy, and photoacoustic spectroscopy.
+ER  - 
+
+TY  - JOUR
+T1  - Recent advances in molecular biology research of a rice pest, the brown planthopper
+AU  - BAO, Yan-yuan
+AU  - ZHANG, Chuan-xi
+JO  - Journal of Integrative Agriculture
+VL  - 18
+IS  - 4
+SP  - 716
+EP  - 728
+PY  - 2019
+DA  - 2019/04/01/
+SN  - 2095-3119
+DO  - https://doi.org/10.1016/S2095-3119(17)61888-4
+UR  - https://www.sciencedirect.com/science/article/pii/S2095311917618884
+KW  - 
+KW  - endosymbionts
+KW  - virus transmission
+KW  - insecticide resistance
+KW  - interaction with rice
+KW  - biological management
+AB  - The brown planthopper, Nilaparvata lugens Stål, has become a major threat in tropical Asian and China since the rice green revolution of the 1960s. Currently, insecticide application remains the primary choice for controlling this rice insect pest, but heavy use of insecticides poses dangerous risks to beneficial natural enemies and pollinators, and stimulates N. lugens reproductivity, and has caused a resurgence of the pest in the major rice-planting regions throughout Asia. Achieving the long-lasting goal of sustainable management of N. lugens requires understanding of the molecular basis of outbreaks of the pest and the development of environment-friendly pest-control strategies. Here, we review the recent molecular advances in N. lugens research on the aspects of its endosymbionts, virus transmission, insecticide resistance, and interaction between N. lugens and rice plants. We also put forward further research directions that may shed some lights on management of the rice pest.
+ER  - 
+
+TY  - JOUR
+T1  - Taxonomy and analysis of security protocols for Internet of Things
+AU  - Das, Ashok Kumar
+AU  - Zeadally, Sherali
+AU  - He, Debiao
+JO  - Future Generation Computer Systems
+VL  - 89
+SP  - 110
+EP  - 125
+PY  - 2018
+DA  - 2018/12/01/
+SN  - 0167-739X
+DO  - https://doi.org/10.1016/j.future.2018.06.027
+UR  - https://www.sciencedirect.com/science/article/pii/S0167739X18308112
+KW  - Access control
+KW  - Authentication
+KW  - Identity management
+KW  - IoT
+KW  - Key management
+KW  - Security
+KW  - Privacy
+KW  - Sensing devices
+AB  - The Internet of Things (IoT) is a system of physical as well as virtual objects (each with networking capabilities incorporated) that are interconnected to exchange and collect information locally or remotely over the Internet. Since the communication often takes place over the Internet, it is vulnerable to various security threats in an IoT environment. We first discuss essential security requirements that are needed to secure IoT environment. We also discuss the threat model and various attacks related to the IoT environment. We then present a taxonomy of security protocols for the IoT environment which includes important security services such as key management, user and device authentication, access control, privacy preservation, and identity management. We also present a comparative study of recently proposed IoT-related state-of-art security protocols in terms of various security and functionality features they support. Finally, we discuss some future challenges for IoT security protocols that need to be addressed in the future.
+ER  - 
+
+TY  - JOUR
+T1  - Evaluating the Information Behaviour methods: Formative evaluations of two methods for assessing the functionality and usability of electronic information resources
+AU  - Makri, Stephann
+AU  - Blandford, Ann
+AU  - Cox, Anna L.
+AU  - Attfield, Simon
+AU  - Warwick, Claire
+JO  - International Journal of Human-Computer Studies
+VL  - 69
+IS  - 7
+SP  - 455
+EP  - 482
+PY  - 2011
+DA  - 2011/07/01/
+SN  - 1071-5819
+DO  - https://doi.org/10.1016/j.ijhcs.2011.04.004
+UR  - https://www.sciencedirect.com/science/article/pii/S1071581911000504
+KW  - Evaluation
+KW  - Methods
+KW  - UEM
+AB  - The importance of user-centred evaluation is stressed by HCI academics and practitioners alike. However, there have been few recent evaluation studies of User Evaluation Methods (UEMs), especially those with the aim of improving methods rather than assessing their efficacy (i.e. formative rather than summative evaluations). In this article, we present formative evaluations of two new methods for assessing the functionality and usability of a particular type of interactive system—electronic information resources. These serve as an example of an evaluation approach for assessing the success of new HCI methods. We taught the methods to a group of electronic resource developers and collected a mixture of focus group, method usage and summary questionnaire data—all focusing on how useful, usable and learnable the developers perceived the methods to be and how likely they were to use them in the future. Findings related to both methods were generally positive, and useful suggestions for improvement were made. Our evaluation sessions also highlighted a number of trade-offs for the development of UEMs and general lessons learned, which we discuss in order to inform the future development and evaluation of HCI methods.
+ER  - 
+
+TY  - JOUR
+T1  - Abstracts
+JO  - The Journal of Molecular Diagnostics
+VL  - 19
+IS  - 6
+SP  - 943
+EP  - 1067
+PY  - 2017
+DA  - 2017/11/01/
+SN  - 1525-1578
+DO  - https://doi.org/10.1016/S1525-1578(17)30482-8
+UR  - https://www.sciencedirect.com/science/article/pii/S1525157817304828
+ER  - 
+
+TY  - JOUR
+T1  - Full Issue PDF
+JO  - JACC: Cardiovascular Imaging
+VL  - 12
+IS  - 2
+SP  - I
+EP  - CLXVI
+PY  - 2019
+DA  - 2019/02/01/
+SN  - 1936-878X
+DO  - https://doi.org/10.1016/S1936-878X(19)30003-8
+UR  - https://www.sciencedirect.com/science/article/pii/S1936878X19300038
+ER  - 
+
+TY  - CHAP
+T1  - 15 - Numerical simulation of flow processes in composites manufacturing
+AU  - Park, C.H.
+A2  - Boisse, Philippe
+BT  - Advances in Composites Manufacturing and Process Design
+PB  - Woodhead Publishing
+SP  - 317
+EP  - 378
+PY  - 2015
+DA  - 2015/01/01/
+SN  - 978-1-78242-307-2
+DO  - https://doi.org/10.1016/B978-1-78242-307-2.00015-4
+UR  - https://www.sciencedirect.com/science/article/pii/B9781782423072000154
+KW  - Liquid composite molding
+KW  - Darcy’s law
+KW  - Stokes–Brinkman equation
+KW  - Fabric deformation
+KW  - Finite element analysis
+AB  - This chapter presents numerical modeling and simulation approaches for the resin flow analysis in textile composites manufacturing processes. According to the computational scale, which can be classified by textile microstructure, different governing equations for the resin flow are suggested. Numerical schemes to solve the governing equations are presented with some simulation results. In particular, modeling approaches for practical issues in real manufacturing processes are described. Perspectives and future trends in numerical simulation of the resin flow are proposed at the end of the chapter.
+ER  - 
+
+TY  - CHAP
+T1  - Chapter Two - Modeling of irrigation and related processes with HYDRUS
+AU  - Lazarovitch, Naftali
+AU  - Kisekka, Isaya
+AU  - Oker, Tobias E.
+AU  - Brunetti, Giuseppe
+AU  - Wöhling, Thomas
+AU  - Xianyue, Li
+AU  - Yong, Li
+AU  - Skaggs, Todd H.
+AU  - Furman, Alex
+AU  - Sasidharan, Salini
+AU  - Raij-Hoffman, Iael
+AU  - Šimůnek, Jiří
+A2  - Sparks, Donald L.
+BT  - Advances in Agronomy
+PB  - Academic Press
+VL  - 181
+SP  - 79
+EP  - 181
+PY  - 2023
+DA  - 2023/01/01/
+SN  - 0065-2113
+DO  - https://doi.org/10.1016/bs.agron.2023.05.002
+UR  - https://www.sciencedirect.com/science/article/pii/S0065211323000573
+KW  - Irrigation
+KW  - HYDRUS
+KW  - Drip
+KW  - Furrow
+KW  - Sprinkler
+KW  - Fertigation
+KW  - Salinity
+KW  - Chemigation
+AB  - Future agriculture calls for increased input (e.g., water, nutrients, pesticides) use efficiency while maintaining or improving productivity, minimizing environmental impacts, and increasing profitability. Complete understanding of complex irrigation systems requires laborious, time-consuming, and expensive field investigations, which invariably involve only a limited number of treatments. On the other hand, fully calibrated process-based models, such as HYDRUS, can quickly evaluate different irrigation management strategies without the need for labor-intensive fieldwork and have become valuable research tools for predicting complex and interactive water flow and solute transport processes in and below the root zone. HYDRUS codes have been used worldwide in several hundreds of studies evaluating various types of irrigation (e.g., sprinkler, furrow, basin, and surface and subsurface drip), their scheduling (e.g., the timing of irrigation and its amount), and solute-related factors (e.g., fertigation, chemigation, salinization, and sodification). The objective of this manuscript is to review the current modeling capabilities of HYDRUS to evaluate various irrigation methods and related processes. The manuscript starts with a section describing governing flow and transport equations solved numerically by the HYDRUS codes, the corresponding initial and boundary conditions, and related factors such as soil hydraulic properties and root water and nutrient uptake. Modeling of different irrigation techniques is described in subsequent sections, followed by sections dealing with solute-related topics such as fertigation, chemigation, and salinization/sodification. Topics, including the effects of spatial variability, optimization of irrigation systems, and special irrigation methods, are covered in the later sections. The manuscript emphasizes the advantages and opportunities of HYDRUS in describing various processes in the root zone of irrigated plants that support sustainable irrigated agriculture. All the project files of the discussed examples and their descriptions are available for download at https://www.pc-progress.com/en/Default.aspx?hyd5-AdvancesInAgronomy.
+ER  - 
+
+TY  - CHAP
+T1  - 2 - Computational fluid dynamics
+AU  - Joshi, Jyeshtharaj B.
+AU  - Nandakumar, Krishnaswamy
+AU  - Patwardhan, Ashwin W.
+AU  - Nayak, Arun K.
+AU  - Pareek, Vishnu
+AU  - Gumulya, Monica
+AU  - Wu, Chunliang
+AU  - Minocha, Nitin
+AU  - Pal, Eshita
+AU  - Kumar, Mukesh
+AU  - Bhusare, Vishal
+AU  - Tiwari, Shashank
+AU  - Lote, Dhiraj
+AU  - Mali, Chaitanya
+AU  - Kulkarni, Ameya
+AU  - Tamhankar, Sarang
+A2  - Joshi, Jyeshtharaj B.
+A2  - Nayak, Arun K.
+BT  - Advances of Computational Fluid Dynamics in Nuclear Reactor Design and Safety Assessment
+PB  - Woodhead Publishing
+SP  - 21
+EP  - 238
+PY  - 2019
+DA  - 2019/01/01/
+T2  - Woodhead Publishing Series in Energy
+SN  - 978-0-08-102337-2
+DO  - https://doi.org/10.1016/B978-0-08-102337-2.00002-X
+UR  - https://www.sciencedirect.com/science/article/pii/B978008102337200002X
+AB  - In nuclear reactors, heat is generated in the fission process which is harnessed by transferring it to fluid. The transfer also maintains the integrity of the fuel. The subject of nuclear reactor heat transfer and thermal hydraulic is crucial as it establishes the relation between the heat generated in fission and its transfer to the coolant. The heat accumulated in the coolant is used for various purposes viz. for power generation in Rankine cycle, for propulsion of an engine by providing thrust and for other heating applications. One of the major goal of the subject is to provide flow and temperature distribution in the components/equipment of the system so as to enable the safe operations. In addition, the knowledge of thermal hydraulics provides the inputs for the structure design of the nuclear reactor. In view of the above, thermal hydraulic analysis of nuclear reactor plays an important role in designing an efficient, economical and safe reactor. Such a knowledge base was not available during the initial period of inception of nuclear reactor design. This was because the governing equations (arising out of laws of conservation of mass, momentum and energy) could not be solved for any combination of laminar/turbulent single phase/multiphase flows in complex geometries of reactor components. Therefore, during the first 50 years of nuclear reactors, design calculations were usually carried out using preliminary knowledge base obtained by incorporating extreme assumptions in the governing equations. The major emphasis was on the experimental data from pilot plants and the scale-up in a gradual manner. During the period of sixties, seventies and eighties, one dimensional (1-D) code were in continuous development resulting into commonly employed 1-D thermal hydraulic codes like RELAP, CATHARE, ATHELETE, MARS, etc. These codes have been popular because they (1) utilize comparatively lesser computational resources and (2) facilitate system/reactor scale simulations. The development of these codes is completely based on extensive experimental database collected over the years which have been useful in generating empirical models that are plugged into these 1-D codes. However, the validity and reliability of these empirical models is sceptical, for designing new generation of advanced nuclear reactors for which extensive database (flow and temperature patterns) is not available in advance. In order to overcome the limitations of 1-D codes and designing new generation of nuclear reactors, high fidelity and reliable numerical tools which can provide detailed 3-D distribution of thermal hydraulic parameters is required. Due to recent advancements in computational power, the detailed 3-D velocity and temperature patterns (thermal hydraulic parameters) can be obtained using 3-D Computational Fluid Dynamics (CFD) codes where transient conservation equations of mass, momentum and energy are solved for different species with a possibility of phase change. The most accurate and detailed approach for simulating turbulent flows is Direct Numerical Simulation (DNS). However, in order to resolve all the eddy scales and ensure spatial as well as temporal accuracy, DNS requires very high computational power and non-dissipative numerical schemes. A compromise to DNS is Large Eddy Simulation (LES), in which large scales of turbulence are resolved and the small scales are modeled. For LES, the grid requirement and hence the computation cost increases with Reynold's number [endif]--> , making the resolution of the wall layer infeasible at high Re. As a result, LES is also not suitable for performing CFD simulations for industrial scale. Recently, hybrid LES/RANS (Reynold's Average Navier Stoke’s) models have become very popular in which the inner region (close to the wall) is solved using RANS model and outer layer using LES model but the problem is the selection of appropriate RANS model to study the inner layer. Hence, the present chapter focuses majorly on the development of advanced RANS models which are computationally less expensive and can be easily coupled with hybrid LES/RANS models. In the recent years, varieties of RANS models have been proposed. The performance of any RANS model depends entirely on the selection of appropriate closure modeling strategy which in turn totally depends entirely upon the applicability of the set of assumptions behind these closure models. The closure models are not derived from first principles and are completely empirical or data driven. Therefore, the present chapter describes the relative merits of large number of RANS, LES and DNS models. Besides, the chapter also incorporates the issue and challenges associated with two phase flow modeling. It includes developments in the formulation of conservation equations, interfacial forces and turbulence models for two phase flows. In a nut shell, the chapter describes the development of CFD right from its origin with its application to single phase as well as multiphase flows. In addition, the chapter also covers wide spectrum of dense two phase flow modeling (DPM and DEM) including various mathematical formulations viz. Euler-Euler, Euler-Lagrangian, etc., closures required for the mathematical models and turbulence modeling. Moreover, the chapter also presents a variety of numerical algorithms used for RANS, LES and DNS models for single and multiphase flows.
+ER  - 
+
+TY  - CHAP
+A2  - Fath, Brian
+BT  - Encyclopedia of Ecology (Second Edition)
+PB  - Elsevier
+CY  - Oxford
+SP  - 604
+EP  - 663
+PY  - 2017
+DA  - 2017/01/01/
+SN  - 978-0-444-64130-4
+DO  - https://doi.org/10.1016/B978-0-444-63768-0.09001-6
+UR  - https://www.sciencedirect.com/science/article/pii/B9780444637680090016
+ER  - 
+
+TY  - CHAP
+T1  - 1.03 - Modeling and Simulation of Membrane Structure and Transport Properties
+AU  - Burganos, V.N.
+A2  - Drioli, Enrico
+A2  - Giorno, Lidietta
+BT  - Comprehensive Membrane Science and Engineering
+PB  - Elsevier
+CY  - Oxford
+SP  - 29
+EP  - 74
+PY  - 2010
+DA  - 2010/01/01/
+SN  - 978-0-08-093250-7
+DO  - https://doi.org/10.1016/B978-0-08-093250-7.00012-8
+UR  - https://www.sciencedirect.com/science/article/pii/B9780080932507000128
+KW  - Diffusion
+KW  - Membrane modeling
+KW  - Molecular simulations
+KW  - Multiscale approaches
+KW  - Pore structure
+KW  - Sorption
+KW  - Transport processes
+AB  - The design of new membranes and the improvement of existing ones rest significantly on the understanding of the mechanisms of separation in the interior of the membrane material. In turn, these mechanisms depend heavily on the internal structure and, more specifically, on the spatial distribution of the chemical and physical constituents of the membrane material. It is exactly this interrelationship between structure and transport that several serious modeling efforts have focused on, with rapidly increasing efficiency over the last decade for polymeric, inorganic, and hybrid membranes. This chapter provides a review of relevant research efforts, accomplishments, and trends in the direction of membrane material and transport modeling along with some new developments and ideas for future work.
+ER  - 
+
+TY  - CHAP
+A2  - Dincer, Ibrahim
+BT  - Comprehensive Energy Systems
+PB  - Elsevier
+CY  - Oxford
+SP  - 935
+EP  - 1039
+PY  - 2017
+DA  - 2017/01/01/
+SN  - 978-0-12-814925-6
+DO  - https://doi.org/10.1016/B978-0-12-809597-3.09001-5
+UR  - https://www.sciencedirect.com/science/article/pii/B9780128095973090015
+ER  - 
+
+TY  - JOUR
+T1  - Stability and convergence of sequential methods for coupled flow and geomechanics: Drained and undrained splits
+AU  - Kim, J.
+AU  - Tchelepi, H.A.
+AU  - Juanes, R.
+JO  - Computer Methods in Applied Mechanics and Engineering
+VL  - 200
+IS  - 23
+SP  - 2094
+EP  - 2116
+PY  - 2011
+DA  - 2011/06/01/
+SN  - 0045-7825
+DO  - https://doi.org/10.1016/j.cma.2011.02.011
+UR  - https://www.sciencedirect.com/science/article/pii/S0045782511000466
+KW  - Geomechanics
+KW  - Poromechanics
+KW  - Stability analysis
+KW  - Convergence analysis
+KW  - Drained split
+KW  - Undrained split
+AB  - We perform a stability and convergence analysis of sequential methods for coupled flow and geomechanics, in which the mechanics sub-problem is solved first. We consider slow deformations, so that inertia is negligible and the mechanical problem is governed by an elliptic equation. We use Biot’s self-consistent theory to obtain the classical parabolic-type flow problem. We use a generalized midpoint rule (parameter α between 0 and 1) time discretization, and consider two classical sequential methods: the drained and undrained splits. The von Neumann method provides sharp stability estimates for the linear poroelasticity problem. The drained split with backward Euler time discretization (α=1) is conditionally stable, and its stability depends only on the coupling strength, and it is independent of time step size. The drained split with the midpoint rule (α=0.5) is unconditionally unstable. The mixed time discretization, with α=1.0 for mechanics and α=0.5 for flow, has the same stability properties as the backward Euler scheme. The von Neumann method indicates that the undrained split is unconditionally stable when α⩾0.5. We extend the stability analysis to the nonlinear regime (poro-elastoplasticity) via the energy method. It is well known that the drained split does not inherit the contractivity property of the continuum problem, thereby precluding unconditional stability. For the undrained split we show that it is B-stable (therefore unconditionally stable at the algorithmic level) when α⩾0.5. We also analyze convergence of the drained and undrained splits, and derive the a priori error estimates from matrix algebra and spectral analysis. We show that the drained split with a fixed number of iterations is not convergent even when it is stable. The undrained split with a fixed number of iterations is convergent for a compressible system (i.e., finite Biot modulus). For a nearly-incompressible system (i.e., very large Biot modulus), the undrained split loses first-order accuracy, and becomes non-convergent in time. We also study the rate of convergence of both splits when they are used in a fully-iterated sequential scheme. When the medium permeability is high or the time step size is large, which corresponds to a high diffusion of pressure, the error amplification of the drained split is lower and therefore converges faster than the undrained split. The situation is reversed in the case of low permeability and small time step size. We provide numerical experiments supporting all the stability and convergence estimates of the drained and undrained splits, in the linear and nonlinear regimes. We also show that our spatial discretization (finite volumes for flow and finite elements for mechanics) removes the well-documented spurious instability in consolidation problems at early times.
+ER  - 
+
+TY  - JOUR
+T1  - The science of science: From the perspective of complex systems
+AU  - Zeng, An
+AU  - Shen, Zhesi
+AU  - Zhou, Jianlin
+AU  - Wu, Jinshan
+AU  - Fan, Ying
+AU  - Wang, Yougui
+AU  - Stanley, H. Eugene
+JO  - Physics Reports
+VL  - 714-715
+SP  - 1
+EP  - 73
+PY  - 2017
+DA  - 2017/11/16/
+T2  - The Science of Science: From the Perspective of Complex Systems
+SN  - 0370-1573
+DO  - https://doi.org/10.1016/j.physrep.2017.10.001
+UR  - https://www.sciencedirect.com/science/article/pii/S0370157317303289
+KW  - Science of science
+KW  - Scholarly data
+KW  - Complex networks
+AB  - The science of science (SOS) is a rapidly developing field which aims to understand, quantify and predict scientific research and the resulting outcomes. The problem is essentially related to almost all scientific disciplines and thus has attracted attention of scholars from different backgrounds. Progress on SOS will lead to better solutions for many challenging issues, ranging from the selection of candidate faculty members by a university to the development of research fields to which a country should give priority. While different measurements have been designed to evaluate the scientific impact of scholars, journals and academic institutions, the multiplex structure, dynamics and evolution mechanisms of the whole system have been much less studied until recently. In this article, we review the recent advances in SOS, aiming to cover the topics from empirical study, network analysis, mechanistic models, ranking, prediction, and many important related issues. The results summarized in this review significantly deepen our understanding of the underlying mechanisms and statistical rules governing the science system. Finally, we review the forefront of SOS research and point out the specific difficulties as they arise from different contexts, so as to stimulate further efforts in this emerging interdisciplinary field.
+ER  - 
+
+TY  - CHAP
+A2  - Hashmi, MSJ
+BT  - Comprehensive Materials Finishing
+PB  - Elsevier
+CY  - Oxford
+SP  - 381
+EP  - 414
+PY  - 2017
+DA  - 2017/01/01/
+SN  - 978-0-12-803249-7
+DO  - https://doi.org/10.1016/B978-0-12-803249-7.09001-9
+UR  - https://www.sciencedirect.com/science/article/pii/B9780128032497090019
+ER  - 
+
+TY  - JOUR
+T1  - Measuring social presence in online-based learning: An exploratory path analysis using log data and social network analysis
+AU  - Norz, Lisa-Maria
+AU  - Dornauer, Verena
+AU  - Hackl, Werner O.
+AU  - Ammenwerth, Elske
+JO  - The Internet and Higher Education
+VL  - 56
+SP  - 100894
+PY  - 2023
+DA  - 2023/01/01/
+SN  - 1096-7516
+DO  - https://doi.org/10.1016/j.iheduc.2022.100894
+UR  - https://www.sciencedirect.com/science/article/pii/S1096751622000501
+KW  - Social presence
+KW  - Path analysis
+KW  - Log data
+KW  - Social network analysis
+KW  - Automatic measurement
+KW  - Indicators
+AB  - Social presence is a key element in collaborative/cooperative learning. In online learning environments, it is challenging to measure the current state of social presence. This work aims to identify measures of social presence. We manually coded 3546 students' postings (n = 49 students). We selected measures from social network analysis and indices derived from log data as potential indicators. We conducted an exploratory path analysis to define which indicators appropriately describe social presence. The size of the individual egocentric student's network (path coefficient = −0.56**) and constraint (path coefficient = −0.51**), as well as the number of forums in which students were active (path coefficient = 0.49**) and the number of solved learning activities (path coefficient = −0.59**) were indicators of the level of social presence. We were able to identify four indicators for social presence in online-based courses readily available within routine data from learning management systems. We will focus now on how social presence in an ongoing course develops.
+ER  - 
+
+TY  - JOUR
+T1  - “It's like you’re actually playing as yourself”: Development and preliminary evaluation of ‘Green Acres High’, a serious game-based primary intervention to combat adolescent dating violence+
+AU  - Bowen, Erica
+AU  - Walker, Kate
+AU  - Mawer, Matthew
+AU  - Holdsworth, Emma
+AU  - Sorbring, Emma
+AU  - Helsing, Bo
+AU  - Bolin, Annette
+AU  - Leen, Eline
+AU  - Held, Paul
+AU  - Awouters, Valère
+AU  - Jans, Sebastiaan
+JO  - Psychosocial Intervention
+VL  - 23
+IS  - 1
+SP  - 43
+EP  - 55
+PY  - 2014
+DA  - 2014/04/01/
+SN  - 1132-0559
+DO  - https://doi.org/10.5093/in2014a5
+UR  - https://www.sciencedirect.com/science/article/pii/S1132055914700341
+KW  - Serious games
+KW  - Primary intervention
+KW  - Adolescent dating violence
+KW  - Juegos serios
+KW  - Intervención primaria
+KW  - Violencia en las relaciones sentimentales adolescentes
+AB  - This paper provides an overview of the development of ‘Green Acres High’, a serious game-based primary intervention to raise awareness of and change attitudes towards dating violence in adolescents, and an analysis of how adolescents described their experience of playing this game. Transcripts from focus group data were analysed using thematic analysis. The global theme that was developed, Assessment of the game, was represented by two organising themes, Positive assessment: Pedagogical Underpinnings and Negative Assessment: Functionality Limitations and Frustrations. These represented the fact that overall the learning experience was positive based on the pedagogical principles and content that could be embedded in this digital game but that technical issues with the game needed to be addressed as these could impinge on the learning experience of the adolescents. It was seen that using a serious game was a valid and meaningful way for adolescents to learn about dating violence and that this is a viable alternative or adjunct to traditional teaching methods.
+Resumen
+Este artículo presenta una revisión del desarrollo de “Green Acres High” [la colina de los verdes acres], una intervención primaria de verdad utilizando un juego con la finalidad de despertar la conciencia adolescente acerca de la violencia en las relaciones sentimentales y cambiar sus actitudes, así como un análisis de la descripción de los adolescentes de su experiencia con el juego. Se utilizó el análisis temático para analizar las transcripciones del grupo de discusión. La temática desarrollada, Evaluación del juego, fue organizada mediante dos temas, La evaluación positiva: fundamentos pedagógicos y La evaluación negativa: limitaciones y frustraciones de la funcionalidad. Representaban el hecho de que en general la experiencia de aprendizaje fue positiva en cuanto a los principios pedagógicos y el contenido que podían incorporarse en este juego digital pero necesitaron abordarse los aspectos técnicos del juego, dada su posible influencia en la experiencia de aprendizaje de los adolescentes. Se vio que la utilización de un juego serio era un modo válido y con sentido para que los adolescentes aprendan acerca de la violencia en las relaciones sentimentales y que se trata de una alternativa viable o un complemento a los métodos de entrenamiento tradicionales.
+ER  - 
+
+TY  - CHAP
+T1  - 18 - Thoracic Radiology: Noninvasive Diagnostic Imaging
+AU  - Gotway, Michael B.
+AU  - Panse, Prasad M.
+AU  - Gruden, James F.
+AU  - Elicker, Brett M.
+A2  - Broaddus, V. Courtney
+A2  - Mason, Robert J.
+A2  - Ernst, Joel D.
+A2  - King, Talmadge E.
+A2  - Lazarus, Stephen C.
+A2  - Murray, John F.
+A2  - Nadel, Jay A.
+A2  - Slutsky, Arthur S.
+A2  - Gotway, Michael B.
+BT  - Murray and Nadel's Textbook of Respiratory Medicine (Sixth Edition)
+PB  - W.B. Saunders
+CY  - Philadelphia
+SP  - 299
+EP  - 331.e28
+PY  - 2016
+DA  - 2016/01/01/
+SN  - 978-1-4557-3383-5
+DO  - https://doi.org/10.1016/B978-1-4557-3383-5.00018-X
+UR  - https://www.sciencedirect.com/science/article/pii/B978145573383500018X
+ER  - 
+
+TY  - JOUR
+T1  - Competing innovation systems and the need for redeployment in sustainability transitions
+AU  - Magnusson, Thomas
+AU  - Berggren, Christian
+JO  - Technological Forecasting and Social Change
+VL  - 126
+SP  - 217
+EP  - 230
+PY  - 2018
+DA  - 2018/01/01/
+SN  - 0040-1625
+DO  - https://doi.org/10.1016/j.techfore.2017.08.014
+UR  - https://www.sciencedirect.com/science/article/pii/S0040162517311228
+KW  - Technological innovation system
+KW  - Strategic niche management
+KW  - Technology competition
+KW  - System redeployment
+KW  - Market formation
+KW  - Niche accumulation
+AB  - According to sustainability transitions theories, innovation policies should create protective spaces (‘niches’) for promising new technologies. Moreover they should support a cumulative process of market formation and growth. Based on results from comparative case studies of two competing technological innovation systems for heavy transport (biogas and electrification), this paper argues that these recommendations are contradictory when technology alternatives with different degrees of maturity compete for the same niche. Should innovation policies open up the niche for the promising but immature alternative, or should they continue to support the technology that already has attained a niche position? If this contradiction remains unsolved, there is a risk for conflicts that block the progress of both alternatives. The paper suggests that there is a need for differentiated policies to resolve the contraction. In order to facilitate further development of both systems, the paper suggests that niche nurturing for immature systems needs to be combined with redeployment into new market segments for more mature systems.
+ER  - 
+
+TY  - CHAP
+T1  - 5 - Case Studies
+AU  - Bibb, Richard
+AU  - Eggbeer, Dominic
+AU  - Paterson, Abby
+BT  - Medical Modelling (Second Edition)
+PB  - Woodhead Publishing
+CY  - Oxford
+SP  - 99
+EP  - 472
+PY  - 2015
+DA  - 2015/01/01/
+SN  - 978-1-78242-300-3
+DO  - https://doi.org/10.1016/B978-1-78242-300-3.00005-6
+UR  - https://www.sciencedirect.com/science/article/pii/B9781782423003000056
+KW  - 3D printing
+KW  - 3D scanning
+KW  - Additive manufacturing
+KW  - Ancient Egyptian mummy
+KW  - Archaeology
+KW  - Breast prosthesis
+KW  - CAD
+KW  - Cranioplasty
+KW  - CT
+KW  - Dental technology
+KW  - Facial burns
+KW  - Finite element analysis
+KW  - Hand therapy
+KW  - Investment casting
+KW  - Medical modelling
+KW  - Maxillofacial prosthesis
+KW  - Maxillofacial surgery
+KW  - Oral surgery
+KW  - Orbital floor
+KW  - Orthodontics
+KW  - Orthotics
+KW  - Radiography
+KW  - Rapid prototyping
+KW  - Removable partial dentures
+KW  - Selective laser sintering
+KW  - Sleep apnoea
+KW  - Study models
+KW  - Surgical guides
+KW  - Texture
+KW  - Wrist splints
+AB  - This chapter consists of six sections covering implementation of medical modelling, surgical applications, maxillofacial prosthetics, orthotics, dental applications and research applications. The first section consists of three papers describing research on the collaboration between designers, engineers, radiographers and other clinicians in medical modelling. It begins with general advice on data acquisition for medical modelling. The second case describes the organisational issues involved in collaboration between hospital and service provider. The final paper provides a comprehensive overview of model modelling issues and potential errors. The second section consists of seven papers covering research into the surgical applications of advanced design technologies covering surgical planning and the creation of anatomical models, surgical guides, templates and implants using RP technologies. This includes the use of plastic and metal RP processes. The section is based primarily on the reporting of a number of increasingly complex surgical cases. The third section consists of seven papers covering research involving 3D scanning, advanced CAD and the direct and indirect use of RP technologies in the development of maxillofacial prostheses. This covers wearable external prostheses for ear, eye and nose implants including cranioplasty plates. The section also addresses other devices typically made in maxillofacial prosthetics labs such as burns conformers and breast prostheses. The fourth section consists of five papers on the subject of wearable rehabilitation devices. This is exemplified through a series of papers describing the application of advanced design technologies in the development of Additively Manufactured wrist splints. The section describes the key considerations of developing an appropriate CAD approach to the design of wrist splints. This involves analysing the existing best practice and translating clinical decisions and manual fabrication tasks into a digital workflow suitable for use by clinicians. The section also describes how a variety of CAD tools can be used to achieve complex forms typically associated with custom-fitting wearable devices. The section also includes an evaluation of a variety of Additive Manufacturing processes and their suitability for producing custom-fitting wearable devices. The fifth section consists of six papers covering dental applications of advanced design technologies. The first papers cover the computer-aided design, indirect and direct Additive Manufacture of Removable Partial Denture (RPD) frameworks. The fourth paper covers a comparison of digitally recorded and Additively Manufactured dental casts with original plaster cast study models; useful for digital archiving and subsequent rebuilding of study models. The final papers address the design and manufacture of custom fitting dental devices, specifically devices for the alleviation of sleep apnoea. Finally, The sixth section covers a disparate variety of research projects that have been supported or enabled by the application of medical modelling techniques. Most of the research projects describe applications of advanced design technologies in areas of research related to but not directly involving clinical treatment. Research projects include the validation of finite element analysis, texture reproduction, archaeology and the appearance on additively manufactured materials in CT image data.
+ER  - 
+
+TY  - CHAP
+T1  - 11 - The structure of system thermal-hydraulic code for nuclear reactor applications
+AU  - Bestion, Dominique
+A2  - D’Auria, Francesco
+A2  - Hassan, Yassin A.
+BT  - Handbook on Thermal Hydraulics in Water-Cooled Nuclear Reactors (Second Edition)
+PB  - Woodhead Publishing
+SP  - 71
+EP  - 249
+PY  - 2024
+DA  - 2024/01/01/
+T2  - Woodhead Publishing Series in Energy
+SN  - 978-0-323-85610-2
+DO  - https://doi.org/10.1016/B978-0-323-85610-2.00019-3
+UR  - https://www.sciencedirect.com/science/article/pii/B9780323856102000193
+KW  - Fuel
+KW  - Momentum
+KW  - Nodalization
+KW  - Noncondensable gases
+KW  - Subchannel analysis
+KW  - Thermal hydraulics
+AB  - The system thermal-hydraulic codes have played and will play a major role for investigating thermal hydraulics of complex reactor systems in various situations and particularly in safety analysis. They have integrated the available knowledge produced during decades from the analysis of a large number of experiments. These codes include an interface to build a nodalization of a reactor, thermal-hydraulic balance equations, models for conduction, radiation, neutron physics, fuel thermo-mechanics, chemical reactions, and instrumentation and control systems. They have proven their capability to predict with sufficient confidence a large variety of situations from normal operation to most accidental transients. The domain of simulation and the requirements for safety analysis are first given. The key features and main characteristics of the modeling in system thermal-hydraulic codes are presented together with a brief state of the art on reactor thermal hydraulics modeling. Limited information is given on the numeric solution methods and their capabilities. Predictions of choked flow, stratified flow, and countercurrent flow limitation are discussed. The methodology for developing closure laws and the use of flow regime maps are described to identify possible gaps and weaknesses in the predictive capabilities and to identify the main sources of uncertainty of predictions. Current developments for improving the modeling in system codes include the use of three-field models, a finer 3D nodalization, and the transport of interfacial area. Such approaches are briefly presented to show the potential added value and the situations of interest where progresses are expected.
+ER  - 
+
+TY  - JOUR
+T1  - GRIBBOT – Robotic 3D vision-guided harvesting of chicken fillets
+AU  - Misimi, Ekrem
+AU  - Øye, Elling Ruud
+AU  - Eilertsen, Aleksander
+AU  - Mathiassen, John Reidar
+AU  - Åsebø, Olav Berg
+AU  - Gjerstad, Tone
+AU  - Buljo, Jan
+AU  - Skotheim, Øystein
+JO  - Computers and Electronics in Agriculture
+VL  - 121
+SP  - 84
+EP  - 100
+PY  - 2016
+DA  - 2016/02/01/
+SN  - 0168-1699
+DO  - https://doi.org/10.1016/j.compag.2015.11.021
+UR  - https://www.sciencedirect.com/science/article/pii/S0168169915003701
+KW  - Flexible automation
+KW  - Visual servoing
+KW  - Robot
+KW  - Chicken
+KW  - Harvesting
+KW  - Gripper
+AB  - In Norway, the final stage of front half chicken harvesting is still a manual operation due to a lack of automated systems that are suitably flexible with regard to production efficiency and raw material utilisation. This paper presents the ‘GRIBBOT’ – a novel 3D vision-guided robotic concept for front half chicken harvesting. It functions using a compliant multifunctional gripper tool that grasps and holds the fillet, scrapes the carcass, and releases the fillet using a downward pulling motion. The gripper has two main components; a beak and a supporting plate. The beak scrapes the fillet down the rib cage of the carcass following a path determined by the anatomical boundary between the meat and the bone of the rib cage. The supporting plate is actuated pneumatically in order to hold the fillet. A computer vision algorithm was developed to process images from an RGB-D camera (Kinect v2) and locate the grasping point in 3D as the initial contact point of the gripper with the chicken carcass for harvesting operation. Calibration of camera and robot was performed so that the grasping point was defined using 3D coordinates within the robot’s base coordinate frame and tool centre point. A feed-forward Look-and-Move control algorithm was used to control the robot arm and generate the motion trajectories, based on the 3D coordinates of the grasping point as calculated from the computer vision algorithm. The results of an experimental proof-of-concept demonstration showed that GRIBBOT was successful both in scraping the carcass, grasping chicken fillets automatically and in completing the front half fillet harvesting process. It demonstrated a potential for the flexible robotic automation of the chicken fillet harvesting operation. Its commercial application, with further development, can result in automated fillet harvesting, while future research may also lead to optimal raw material utilisation. GRIBBOT shows that there is potential to automate even the most challenging processing operations currently carried out manually by human operators.
+ER  - 
+
+TY  - JOUR
+T1  - Review of the API RP 14E erosional velocity equation: Origin, applications, misuses, limitations and alternatives
+AU  - Madani Sani, F.
+AU  - Huizinga, S.
+AU  - Esaklul, K.A.
+AU  - Nesic, S.
+JO  - Wear
+VL  - 426-427
+SP  - 620
+EP  - 636
+PY  - 2019
+DA  - 2019/04/30/
+T2  - 22nd International Conference on Wear of Materials
+SN  - 0043-1648
+DO  - https://doi.org/10.1016/j.wear.2019.01.119
+UR  - https://www.sciencedirect.com/science/article/pii/S0043164819301991
+KW  - API RP 14E
+KW  - Erosional velocity
+KW  - Velocity limit
+KW  - Erosion
+KW  - Sand erosion
+KW  - Erosion-corrosion
+AB  - Oil and gas companies apply different methods to limit erosion-corrosion of mild steel lines and equipment during the production of hydrocarbons from underground geological reservoirs. One of the frequently used methods is limiting the flow velocity to a so-called "erosional velocity", below which it is assumed that no erosion-corrosion would occur. Over the last 40 years, the American Petroleum Institute recommended practice 14E (API RP 14E) equation has been used by many operators to estimate the erosional velocity. The API RP 14E equation has become popular because it is simple to apply and requires little in the way of inputs. However, due to a lack of alternatives and its simplicity, the API RP 14E equation has been frequently misused by it being applied to conditions where it is invalid, by simply adjusting the empirical c-factor. Even when used within the specified conditions and associated applications, the API RP 14E equation has some limitations, such as not providing any quantitative guidelines for estimating the erosional velocity in the two most common scenarios found in the field: when solid particles are present in the production fluids and when erosion and corrosion are both involved. A range of alternatives to the API RP 14E equation that are available in the open literature is presented. Some of these alternatives overlap with API RP 14E, while others go beyond its narrow application range, particularly when it comes to erosion by solid particles. A comparison between the experimentally obtained and calculated erosion by different models is presented. The erosional velocity calculated by some of the models was compared with that estimated by the API RP 14E equation.
+ER  - 
+
+TY  - JOUR
+T1  - The relationship between knowledge management and leadership: mapping the field and providing future research avenues
+AU  - Pellegrini, Massimiliano Matteo
+AU  - Ciampi, Francesco
+AU  - Marzi, Giacomo
+AU  - Orlando, Beatrice
+JO  - Journal of Knowledge Management
+VL  - 24
+IS  - 6
+SP  - 1445
+EP  - 1492
+PY  - 2020
+DA  - 2020/06/12/
+SN  - 1367-3270
+DO  - https://doi.org/10.1108/JKM-01-2020-0034
+UR  - https://www.sciencedirect.com/science/article/pii/S1367327020000046
+KW  - Knowledge management
+KW  - Leadership
+KW  - Bibliometric analysis
+KW  - Systematization of literature
+KW  - Research agenda
+AB  - Purpose
+Effectively handling knowledge is crucial for any organization to survive and prosper in the turbulent environments of the modern era. Leadership is a central element for knowledge creation, acquisition, utilization and integration processes. Based on these considerations, this study aims to offer an overview of the evolution of the literature regarding the knowledge management-leadership relationship published over the past 20 years.
+Design/methodology/approach
+A bibliometric analysis coupled with a systematic literature review were performed over a data set of 488 peer-reviewed articles published from 1990 to 2018.
+Findings
+The authors discovered the existence of four well-polarized clusters with the following thematic focusses: human and relational aspects, systematic and performance aspects, contextual and contingent aspects and cultural and learning aspects. The authors then investigated each thematic cluster by reviewing the most relevant contributions within them.
+Research limitations/implications
+Based on the bibliometric analysis and the systematic literature review, the authors developed an interpretative framework aimed at uncovering several promising and little explored research areas, thus suggesting an agenda for future knowledge management-leadership research. Some steps of the paper selection process may have been biased by the interpretation of the researcher. The authors addressed this concern by performing a multiple human subject reading process whose reliability was confirmed by a Krippendorf’s alpha coefficient value >0.80.
+Originality/value
+To the best knowledge, this is the first study to map, systematize and discuss the literature concerned to the topic of the knowledge management-leadership relationship.
+ER  - 

@@ -1,0 +1,2382 @@
+TY  - JOUR
+T1  - Efficiency optimization of a hybrid Savonius-Darrieus hydrokinetic turbine via regression modeling and CFD-based design of experiments
+AU  - Arrieta-Gomez, Mateo
+AU  - Vélez-García, Sebastián
+AU  - Hincapié Zuluaga, Diego
+AU  - Tejada, Juan C.
+AU  - Sanin-Villa, Daniel
+JO  - Results in Engineering
+VL  - 27
+SP  - 105751
+PY  - 2025
+DA  - 2025/09/01/
+SN  - 2590-1230
+DO  - https://doi.org/10.1016/j.rineng.2025.105751
+UR  - https://www.sciencedirect.com/science/article/pii/S2590123025018225
+KW  - Hybrid turbine
+KW  - Savonius-Darrieus
+KW  - Design of experiments
+KW  - Computational fluid dynamics
+KW  - ANOVA
+KW  - Optimization
+AB  - This study presents the evaluation and optimization of a hybrid Savonius-Darrieus hydrokinetic turbine through the numerical analysis of a design of experiments. The objective was to improve the turbine's efficiency by analyzing the impact of coupling angle (θ), radius ratio (RR), and tip-speed ratio (TSR) on its performance. A total of 36 experiments were designed, with factors set at more than three levels to account for quadratic behaviors. Computational fluid dynamics (CFD) analyses were conducted in ANSYS 2024 R2 to calculate the torque generated in each case. An analysis of variance (ANOVA) was performed for the results of each experiment, identifying the radius ratio as the factor exerting the greatest effect on torque generation. Five regression models were developed in the R environment, and variable coefficients were calculated through ANOVA. The best regression model was identified using the Akaike Information Criterion (AIC) and Bayesian Information Criterion (BIC). The model with the best fit for efficiency prediction was optimized using a response surface, where three axes represented the analyzed variables and the response variable was visualized as a color gradient. By iterating the regression model within the studied factor levels, the optimal parametric configuration for the hybrid turbine was determined to be 0.2 for the radius ratio, 50° for the coupling angle, and 2.2 for the TSR, resulting in an efficiency of 55.19%. These findings offer a data-driven design framework for improving hybrid hydrokinetic turbine performance in remote and rural energy systems.
+ER  - 
+
+TY  - JOUR
+T1  - TabSynergy: Leveraging large language models for high-quality feature generation and augmentation in small tabular datasets
+AU  - Shen, Sen
+AU  - Xiao, Zhixuan
+AU  - Han, Dongkun
+JO  - Neurocomputing
+VL  - 662
+SP  - 131859
+PY  - 2026
+DA  - 2026/01/21/
+SN  - 0925-2312
+DO  - https://doi.org/10.1016/j.neucom.2025.131859
+UR  - https://www.sciencedirect.com/science/article/pii/S0925231225025317
+KW  - Feature generation
+KW  - Small-scale tabular data
+KW  - Tabular classification
+KW  - Multi-subset sampling
+KW  - Graph-based approach
+AB  - The challenge of limited training data remains a significant obstacle to developing effective machine learning models, creating strong demand for specialized data augmentation methods tailored to small-scale tabular data. Existing augmentation techniques often struggle due to poor data quality, incomplete distribution capture, and unstable training. To address these issues, we propose TabSynergy, a novel approach that leverages prior knowledge from large language models to iteratively generate high-quality tabular features, identifies informative context subsets via a multi-subset sampling strategy, and applies a K-Nearest Neighbors-based graph attention network to capture both feature-level and structural information. Experiments demonstrate that TabSynergy achieves state-of-the-art classification accuracy across various datasets, preserving feature diversity and exhibiting stable, reliable performance, making it particularly suited for real-world applications, including an educational project where it has already been implemented.
+ER  - 
+
+TY  - JOUR
+T1  - Hybrid ANFIS–PSO approach for predicting optimum parameters of a protective spur dike
+AU  - Basser, Hossein
+AU  - Karami, Hojat
+AU  - Shamshirband, Shahaboddin
+AU  - Akib, Shatirah
+AU  - Amirmojahedi, Mohsen
+AU  - Ahmad, Rodina
+AU  - Jahangirzadeh, Afshin
+AU  - Javidnia, Hossein
+JO  - Applied Soft Computing
+VL  - 30
+SP  - 642
+EP  - 649
+PY  - 2015
+DA  - 2015/05/01/
+SN  - 1568-4946
+DO  - https://doi.org/10.1016/j.asoc.2015.02.011
+UR  - https://www.sciencedirect.com/science/article/pii/S1568494615001015
+KW  - Scour
+KW  - Swarm optimization
+KW  - Prediction
+KW  - Neuro-fuzzy
+AB  - In this study a new approach was proposed to determine optimum parameters of a protective spur dike to mitigate scouring depth amount around existing main spur dikes. The studied parameters were angle of the protective spur dike relative to the flume wall, its length, and its distance from the main spur dikes, flow intensity, and the diameters of the sediment particles that were explored to find the optimum amounts. In prediction phase, a novel hybrid approach was developed, combining adaptive-network-based fuzzy inference system and particle swarm optimization (ANFIS–PSO) to predict protective spur dike's parameters in order to control scouring around a series of spur dikes. The results indicated that the accuracy of the proposed method is increased significantly compared to other approaches. In addition, the effectiveness of the developed method was confirmed using the available data.
+ER  - 
+
+TY  - JOUR
+T1  - Propagation of the blast wave in the enclosed blast wall structure (EBWS) at a hazardous chemical storage yard—A mechanism study
+AU  - Feng, Bin
+AU  - Chen, Li
+AU  - Li, Haoyang
+AU  - Chen, Dapeng
+AU  - Zhou, Donglei
+JO  - Engineering Structures
+VL  - 295
+SP  - 116763
+PY  - 2023
+DA  - 2023/11/15/
+SN  - 0141-0296
+DO  - https://doi.org/10.1016/j.engstruct.2023.116763
+UR  - https://www.sciencedirect.com/science/article/pii/S0141029623011781
+KW  - Blast wave
+KW  - Blast wall
+KW  - Blast resistance
+KW  - Hazardous Chemical Storage
+AB  - The storage and transportation of hazardous chemicals is an essential aspect of modern economic activities. The explosion of hazardous chemicals can cause significant damage to surrounding infrastructure and human life, and has become a major public concern. The enclosed blast wall structure (EBWS) is commonly used in open-air storage yards to segregate explosion hazards. However, the understanding of blast wave propagation in an EBWS is limited. In this study, the propagation of blast waves in an EBWS at a hazardous chemical storage yard was analyzed through a combination of scaled field tests and numerical simulations. The study focuses on reflection and diffraction effects in the access passage, which is connected to the opening of the EBWS for transportation purposes. A decoupling technique was proposed to evaluate the contribution of blast waves propagating through the entrance of the access passage and diffracting from above the blast wall separately. Several special wave propagation effects in EBWS were identified, such as leakage pressure and oblique incidence. The blast load experienced in the access passage were compared with current codes and prediction methods. It was found that the commonly adopted assumptions of a semi-infinite blast wall and normal incidence of blast waves underestimates the peak overpressure in the access passage and could not predict the following multiple overpressure peaks. Finally, a calculation procedure based on the TNT equivalent was proposed to predict the overpressure behind the blast wall with a slant angle.
+ER  - 
+
+TY  - JOUR
+T1  - Stochastic modeling of dynamic right-sizing for energy-efficiency in cloud data centers
+AU  - Shen, Dian
+AU  - Luo, Junzhou
+AU  - Dong, Fang
+AU  - Fei, Xiang
+AU  - Wang, Wei
+AU  - Jin, Guoqing
+AU  - Li, Weidong
+JO  - Future Generation Computer Systems
+VL  - 48
+SP  - 82
+EP  - 95
+PY  - 2015
+DA  - 2015/07/01/
+T2  - Special Section: Business and Industry Specific Cloud
+SN  - 0167-739X
+DO  - https://doi.org/10.1016/j.future.2014.09.012
+UR  - https://www.sciencedirect.com/science/article/pii/S0167739X14001824
+KW  - Cloud computing
+KW  - Data center
+KW  - Virtualization
+KW  - Energy-efficiency
+KW  - Queueing theory
+AB  - Large data centers are usually built to support increasing computational and data storage demand of growing global business and industry, which consume an enormous amount of energy, at a huge cost to both business and the environment. However, much of that energy is wasted to maintain excess service capacity during periods of low load. In this paper, we investigate the problem of “right-sizing” data center for energy-efficiency through virtualization which allows consolidation of workloads into smaller number of servers while dynamically powering off the idle ones. In view of the dynamic nature of data centers, we propose a stochastic model based on Queueing theory to capture the main characteristics. Solving this model, we notice that there exists a tradeoff between the energy consumption and performance. We hereby develop a BFGS based algorithm to optimize the tradeoff by searching for the optimal system parameter values for the data center operators to “right-size” the data centers. We implement our Stochastic Right-sizing Model (SRM) and deploy it in the real-world cloud data center. Experiments with two real-world workload traces show that SRM can significantly reduce the energy consumption while maintaining high performance.
+ER  - 
+
+TY  - JOUR
+T1  - Acoustic event detection for drone search and rescue system based on bi-directional long and short-term memory beamforming method to remove rotor noise
+AU  - Sun, Yumeng
+AU  - Zhang, Faming
+AU  - Liu, Yu
+AU  - Xv, Junjie
+AU  - Li, Jinguang
+AU  - Wang, Jingyu
+AU  - Zhang, Anxing
+JO  - Digital Signal Processing
+VL  - 157
+SP  - 104881
+PY  - 2025
+DA  - 2025/02/01/
+SN  - 1051-2004
+DO  - https://doi.org/10.1016/j.dsp.2024.104881
+UR  - https://www.sciencedirect.com/science/article/pii/S1051200424005050
+KW  - Drone search and rescue
+KW  - Sound event detection
+KW  - Beamforming
+KW  - Time frequency mask
+AB  - In outdoor search and rescue operations, drone carrying microphone array to collect acoustic signals has gradually been applied to search and rescue missions for people in distress. However, since the distance between the array and the drone is much smaller than the distance between the array to the trapped person, the drone rotor noise contaminates the collected acoustic signal seriously, which often makes the search and rescue system ineffective. It is necessary to study a method that can eliminate the influence of drone rotor noise on the detection results. To address this problem, an improved Minimum Variance Distortionless Response (MVDR) algorithm based on bidirectional long short-term memory network (BLSTM-MVDR) is proposed in this paper. This method includes the bidirectional long short-term memory network to estimate the time-frequency mask of drone rotor noise, which is used as the noise covariance matrix in the MVDR algorithm, to obtain the weight vector of the algorithm for eliminating the drone rotor noise, which removes the drone rotor noise component and improves the ability of the existing algorithms to resist the drone rotor noise. Finally, a Deep Learning-based sound event detection classifier is constructed by combining convolutional neural network to realize accurate and effective search and rescue of trapped people. To verify the accuracy and effectiveness of the proposed method, a complete drone search and rescue system is constructed using the server side of the hardware device and the client side of the software platform, and the effectiveness of the system in detecting the human voice event of trapped individuals is evaluated according to different signal-to-noise ratios, sound source directions and sound source distances. The results of this paper show that the effect using the method proposed in this paper is satisfactory, with the detection accuracy improved by 43.75 % and the effective search and rescue range doubled compared with the existing methods. This method improves the accuracy of outdoor search and rescue missions in a strong drone rotor noise interference environment, and promotes the development of drone technology applications.
+ER  - 
+
+TY  - JOUR
+T1  - AI for Web3 ecosystems: A socio-technical conceptual framework
+AU  - Zhu, Li
+AU  - Wang, Jiaxin
+AU  - Liu, Ya
+AU  - Mao, Qianang
+AU  - Yan, Jiaqi
+JO  - International Journal of Information Management
+VL  - 91
+SP  - 103118
+PY  - 2026
+DA  - 2026/12/01/
+SN  - 0268-4012
+DO  - https://doi.org/10.1016/j.ijinfomgt.2026.103118
+UR  - https://www.sciencedirect.com/science/article/pii/S0268401226000903
+KW  - Web3
+KW  - Artificial intelligence
+KW  - Socio-Technical Systems (STS) Theory
+KW  - Conceptual framework
+KW  - Systematic literature review
+AB  - AI is increasingly used to improve Web3 infrastructure, smart contracts, and decentralized applications, but its effects are not only technical. This paper develops a socio-technical framework for examining AI in Web3, grounded in the Task, Technology, People, and Structure dimensions of Leavitt’s Diamond. Through a systematic review of 370 studies, we analyze how AI reshapes Web3 across the infrastructure, execution and logic, and application layers. We show that AI expands operational tasks, introduces new technical dependencies, redistributes expertise and decision-making, and alters governance structures such as incentives, decentralization, privacy, and accountability. Across the three layers, we identify six research agendas: the task complexity spiral, the decentralization-capability trade-off, role reconfiguration and capability inequality, the diagnostic-governance response gap, the accountability gap, and privacy erosion through asymmetric monitoring. The paper contributes a cross-layer socio-technical framework for evaluating AI for Web3 and outlines directions for building systems that are not only technically effective but also institutionally accountable.
+ER  - 
+
+TY  - JOUR
+T1  - Raman spectroscopy-enabled next-generation diagnostic platforms: Precision detection of cancer, pathogens, and chronic diseases
+AU  - Xie, Yujiao
+AU  - Liu, Aochi
+AU  - Gao, Chenyang
+AU  - Xue, Jing
+AU  - Miao, Xinyu
+AU  - Hou, Zhiwei
+AU  - Cai, Xinda
+AU  - Song, Yihan
+AU  - Chen, Tianxiang
+AU  - Wu, Aiguo
+AU  - Lin, Jie
+JO  - TrAC Trends in Analytical Chemistry
+VL  - 203
+SP  - 119026
+PY  - 2026
+DA  - 2026/10/01/
+SN  - 0165-9936
+DO  - https://doi.org/10.1016/j.trac.2026.119026
+UR  - https://www.sciencedirect.com/science/article/pii/S0165993626003833
+KW  - Raman spectroscopy
+KW  - Disease detection
+KW  - Non-invasive detection
+KW  - Surface-enhanced Raman spectroscopy
+KW  - Tip-enhanced Raman spectroscopy
+KW  - Spatially offset Raman spectroscopy
+KW  - Transmission Raman spectroscopy
+KW  - Coherent Raman scattering
+AB  - Raman spectroscopy is revolutionizing medical diagnostics by overcoming the key limitations of traditional techniques. This powerful analytical method can provide vibrational fingerprint information of biomolecules, enabling label-free and multiplexed molecular detection. Its clinical value stems from its diverse approaches. Surface-enhanced Raman spectroscopy (SERS) achieves unprecedented sensitivity in the detection of trace biomarkers, while tip-enhanced Raman spectroscopy (TERS) offers nanoscale resolution to visualize pathological aggregates. Spatially offset Raman spectroscopy (SORS)/transmission Raman spectroscopy (TRS) allows for non-invasive deep tissue analysis, and coherent Raman scattering (CRS) technology enables real-time molecular imaging. These capabilities collectively address major challenges in disease detection, particularly in early cancer diagnosis, monitoring of neurodegenerative diseases, cardiovascular risk assessment, and rapid pathogen identification. Additionally, the integration with artificial intelligence further enhances the diagnostic accuracy of tumor classification and boundary identification. Portable Raman systems and point-of-care testing (POCT) technologies have successfully transitioned from the research domain to clinical practice. It is foreseeable that Raman spectroscopy will become a leading detection technology in fields such as cancer, pathogens, neurology, cardiovascular diseases, and blood glucose monitoring.
+ER  - 
+
+TY  - JOUR
+T1  - Digital twin in construction safety management: Recent advances, challenges, and future directions from 4M1E perspective
+AU  - Han, Yanhu
+AU  - Chen, Mengqing
+AU  - Li, Na
+AU  - Ji, Man
+AU  - Wang, Xiaojian
+JO  - Safety Science
+VL  - 192
+SP  - 107006
+PY  - 2025
+DA  - 2025/12/01/
+SN  - 0925-7535
+DO  - https://doi.org/10.1016/j.ssci.2025.107006
+UR  - https://www.sciencedirect.com/science/article/pii/S0925753525002310
+KW  - Construction safety management
+KW  - Digital twin
+KW  - Literature review
+KW  - 4M1E
+AB  - Construction safety is vital for the success of a project but the traditional safety management methods reflect the limitation of ex-post facto—fragmented data, static standards, and delayed response and mainly rely on the form of rules and regulations or existing experience. Digital Twin (DT) technology can promote construction safety management by enabling bidirectional interaction and feedback between the virtual and the real. Even though existing literature reviews tend to describe the specific DT application scenarios in construction safety management, there is still a lack of systematic review research focusing on integrating diverse DT application scenarios in construction safety management. To address the gap, this study proposes a framework for DT-construction safety management from the 4M1E perspective—man, machine, material, method and environment. Furthermore, the research advances are summarized by bibliometric analysis of 113 screened documents; the latest research progress and research gaps are explored by theme analysis of the screened documents; outstanding challenges are concluded and future research directions are presented for digital layer, model layer and application layer according to current research gaps. This study provides a comprehensive understanding of DT application in construction safety management that could assist industry practitioners in making decisions and developing effective strategies to advance the intelligent upgrading of construction safety management practices.
+ER  - 
+
+TY  - JOUR
+T1  - Effectiveness of different traditional Chinese medicine injections in patients with diabetic lower extremity arterial disease: A Bayesian network meta-analysis
+AU  - Zhu, Rong
+AU  - Yan, Shuxun
+AU  - Zhao, Ruixia
+AU  - Zhang, Rongrong
+AU  - Shao, Mingyi
+AU  - Yu, Haibin
+AU  - Fu, Yu
+JO  - Complementary Therapies in Clinical Practice
+VL  - 59
+SP  - 101936
+PY  - 2025
+DA  - 2025/05/01/
+SN  - 1744-3881
+DO  - https://doi.org/10.1016/j.ctcp.2025.101936
+UR  - https://www.sciencedirect.com/science/article/pii/S1744388125000015
+KW  - Chinese medicine injections
+KW  - Diabetes mellitus
+KW  - Lower extremity arterial disease
+KW  - Network meta-analysis
+AB  - Background and purpose
+Numerous studies have demonstrated the effectiveness of Chinese medicine injections (CMIs) in treating diabetic lower extremity arterial disease (Dia-LEAD). However, with the variety of CMIs available, it has become challenging to determine the optimal choice for Dia-LEAD patients. This study aims to compare and rank the efficacy of CMIs for Dia-LEAD to provide references and evidence for clinicians in optimising drug selection.
+Methods
+We conducted a comprehensive search for randomised controlled trials (RCTs) of CMIs for treating Dia-LEAD, which included the China National Knowledge Infrastructure (CNKI), Wanfang, China Weipu Science and Technology Journal Database (VIP), Chinese Biomedical Literature Database (CBM), PubMed, the Cochrane Library, Embase, and Web of Science, covering inception to 15 October 2023. We used the Cochrane Risk of Bias Tool 2.0 to assess bias risk, and RevMan 5.4.1, GeMTC, STATA 13.0, and R 4.2.1 for statistical analysis and visualization of the network meta-analysis.
+Results
+We analysed 38 studies with 12 CMIs. Compared with other interventions, Shuxuening injection (SXN) + conventional treatment (CT) was superior in terms of the total effective rate (surface under the cumulative ranking (SUCRA) 86.2 %). Danshen injection (DS) + CT ranked first in improving the ankle-brachial index (ABI) (SUCRA 95.1 %) and dorsalis pedis artery blood flow (DPABF) (SUCRA 88.8 %). Danhong injection (DH) + CT showed the highest probability of effectiveness in improving the plasma viscosity (SUCRA 91.6 %). Chuanxiongqin injection (CXQ) + CT yielded favourable results in regulating fibrinogen levels (SUCRA 77.1 %). Furthermore, no significant differences in adverse reactions were detected between the treatment and control groups.
+Conclusion
+The study demonstrated that CMIs have potential as a complementary therapy for treating Dia-LEAD, and it supports the positive effects of combining CMIs with CT on a number of outcome indicators. Especially when it comes to improving the haemodynamics indices and the haemorheology indices, DS in combination with CT may be a more effective intervention. However, further confirmation in more rigorous, high-quality, and multicentre RCTs is needed to strengthen the validity and generalisability of the results.
+ER  - 
+
+TY  - JOUR
+T1  - Performance of Low-yield Strength Plates in Beam-column Connections against Progressive Collapse
+AU  - Karimian, Ahmad
+AU  - Armaghani, Arastoo
+AU  - Behravesh, Alaeddin
+JO  - KSCE Journal of Civil Engineering
+VL  - 23
+IS  - 1
+SP  - 335
+EP  - 345
+PY  - 2019
+DA  - 2019/01/01/
+SN  - 1226-7988
+DO  - https://doi.org/10.1007/s12205-018-0653-y
+UR  - https://www.sciencedirect.com/science/article/pii/S1226798824019561
+KW  - progressive collapse
+KW  - steel moment frame
+KW  - beam-column connection
+KW  - low-yield strength plates
+KW  - WUF-W
+KW  - WFP
+AB  - In many studies about progressive collapse in steel moment frames, the effect of connections in all of structural frames has not been investigated. This is while the connections can have a significant impact on structure behavior against abnormal loads. This study highlights the effect of mechanical and geometric properties of beam-column connections in steel moment frames against progressive collapse. For this purpose, variable parameters include beam-column connection type (Welded Flange Plate connection or WFP and Welded Unreinforced Flange-Welded web connection or WUF-W), mechanical properties of beam-column connection (St37 building steel and low-yield strength plates) and the column removal location in different stories (without removing column and removing column on the ground, first and second floors). Three-storey steel frames which are designed to withstand earthquakes are examined. Finite element ABAQUS software is used for simulation. Moreover, the alternative load path method in which the structure response is examined against the column removal is used to evaluate steel frames response against progressive collapse. The results show that the use of low-yield strength steel plates depending on connection type can be efficient in improving the behavior of steel moment frames against progressive collapse.
+ER  - 
+
+TY  - JOUR
+T1  - Prediction of garlic clove volume and mass using a depth camera and machine learning models
+AU  - Son, Jin-Ho
+AU  - Park, Hyung-Gyu
+AU  - Han, Yu-Jin
+AU  - Kang, Seok-Ho
+AU  - Woo, Seung-Min
+AU  - Ha, Yu-Shin
+JO  - Postharvest Biology and Technology
+VL  - 226
+SP  - 113526
+PY  - 2025
+DA  - 2025/08/01/
+SN  - 0925-5214
+DO  - https://doi.org/10.1016/j.postharvbio.2025.113526
+UR  - https://www.sciencedirect.com/science/article/pii/S0925521425001383
+KW  - Garlic clove
+KW  - Machine learning
+KW  - Mass prediction
+KW  - Precision agriculture
+KW  - Volume prediction
+AB  - Accurately predicting the volume and mass of garlic cloves is essential for precision in agricultural operations, such as sorting and grading. In this study, the ellipsoid volume equation and machine learning models—Support Vector Machines (SVM), Random Forest, Gradient Boosting, and k-Nearest Neighbors (kNN)—to predict garlic clove volume and mass using length, width, height, and mass data. The SVM model excelled in volume prediction with an R² of 0.786 and a MAPE of 0.084, while the Random Forest model achieved the highest accuracy for mass prediction, with an R² of 0.849 and a MAPE of 0.098. Depth cameras further enhanced model performance by providing precise dimensional data. These findings underscore the potential of combining depth cameras with machine learning to achieve accurate, non-contact predictions of volume and mass. This approach presents promising applications for enhancing automation and quality control in agricultural systems.
+ER  - 
+
+TY  - JOUR
+T1  - Non-linear radiative second-grade nano fluid with sinusoidal magnetic force and arrhenius activation energy: A computational exploration
+AU  - Reza-E-Rabbi, Sk.
+AU  - Yousuf Ali, Md.
+AU  - Ahmmed, Sarder Firoz
+JO  - Alexandria Engineering Journal
+VL  - 104
+SP  - 66
+EP  - 84
+PY  - 2024
+DA  - 2024/10/01/
+SN  - 1110-0168
+DO  - https://doi.org/10.1016/j.aej.2024.06.032
+UR  - https://www.sciencedirect.com/science/article/pii/S1110016824006392
+KW  - Second-grade fluid
+KW  - Periodic magnetohydrodynamics (MHD)
+KW  - Nano fluid
+KW  - Nonlinear radiation
+KW  - Heat and mass transfer
+KW  - Arrhenius activation energy
+AB  - The goal of this work is to further improve our knowledge of the nonlinear radiative second-grade nano fluid flow boundary layer phenomena which is associated with an Arrhenius activation energy, a sinusoidal magnetic field, and a stretched peripheral with a heat source. The unsteady governing equations are transformed into a proper dimensionless arrangement, and then the explicit finite difference (EFD) method is applied to numerically calculate the equations. However, precise stability and convergence criteria have been developed to make the solution convergent. Along with the typical profile of other flow fields, the oscillatory forms of the velocity are shown. Tabular research has even demonstrated a relationship between the Nusselt number and other parameters, and graphical depiction has been used for regression and data prediction. The novel conclusions drawn from this research indicate that, in comparison to linear patterns, nonlinear radiative heat flux significantly raises (30.35 %) flow profiles with second-grade characteristics. Moreover, the heat transfer rates of second-grade Nano fluids are seen to be significantly influenced (35.14 %) by the sinusoidal magnetic component. When considering nonlinear thermal radiation, activation energy principles cause a major change (34.19 % more) in mass transmission, as high-temperature processes become an essential part of chemical reactions.
+ER  - 
+
+TY  - JOUR
+T1  - Numerical scheme for solving the soil-water coupling problems based on finite volume method with unstructured mesh
+AU  - Su, Xiaohui
+AU  - Zhang, Mingliang
+AU  - Zou, Degao
+AU  - Zhao, Yong
+AU  - Zhang, Jiantao
+AU  - Su, Haoyang
+JO  - Journal of Computational Science
+VL  - 85
+SP  - 102526
+PY  - 2025
+DA  - 2025/02/01/
+SN  - 1877-7503
+DO  - https://doi.org/10.1016/j.jocs.2025.102526
+UR  - https://www.sciencedirect.com/science/article/pii/S1877750325000031
+KW  - Seepage-stress coupling
+KW  - Finite volume method
+KW  - Unsaturated infiltration
+KW  - Unstructured mesh
+AB  - In this paper, a novel matrix-free finite volume (FV) numerical scheme with unstructured mesh is proposed for simulating unsaturated seepage-stress coupling problems in earth science. The proposed model solves Richards Equation (RE) for unsteady unsaturated infiltration flow and Cauchy Equation (CE) for soil dynamics. A universal finite volume (FV) numerical scheme is developed for solving the governing equations mentioned above with unstructured mesh. The techniques of matrix-free and fully implicit time stepping algorithm are utilized in the numerical discretization in order to avoiding for the calculation and storage of large matrices. The new model is assessed and evaluated by benchmarks and test infiltration cases. Comparing with the solutions of commercial software packages called GEO-Studio and AutoBANK, the accuracy of the proposed model is assessed and verified. A slope infiltration simulation case is carried out as the engineering application of the current model at last. With the advantage of novel numerical scheme and high accuracy, the proposed model shows its potential value in engineering application.
+ER  - 
+
+TY  - JOUR
+T1  - Developing PreDICT – a fully integrated data platform for preclinical in vivo data: learning from experience
+AU  - Jones, Rhys D.O.
+AU  - Cooke, Marie
+AU  - Hinchliffe, James
+AU  - Morley, Justin
+AU  - Barry, Simon T.
+JO  - Drug Discovery Today
+VL  - 22
+IS  - 10
+SP  - 1539
+EP  - 1546
+PY  - 2017
+DA  - 2017/10/01/
+SN  - 1359-6446
+DO  - https://doi.org/10.1016/j.drudis.2017.07.014
+UR  - https://www.sciencedirect.com/science/article/pii/S1359644617301009
+AB  - In vivo models have been crucial for developing our understanding of key processes associated with human disease and developing novel therapeutics. These in vivo studies are becoming increasingly complex, requiring long-term efficacy data and additional supportive datasets such as pharmacokinetic profiles and analysis of multiple biomarkers of pharmacodynamic response and efficacy. Moreover, a new agent will be investigated in many different models and often in combination with other drugs. Despite advances across the industry integrating and analysing complex datasets, management of in vivo data remains an ongoing challenge across the industry. Here, we describe a project that has successfully delivered a working solution to integrate pharmacokinetic, biomarker and efficacy data, independent of therapy area.
+ER  - 
+
+TY  - JOUR
+T1  - Citation counts prediction of statistical publications based on multi-layer academic networks via neural network model
+AU  - Gao, Tianchen
+AU  - Liu, Jingyuan
+AU  - Pan, Rui
+AU  - Wang, Hansheng
+JO  - Expert Systems with Applications
+VL  - 238
+SP  - 121634
+PY  - 2024
+DA  - 2024/03/15/
+SN  - 0957-4174
+DO  - https://doi.org/10.1016/j.eswa.2023.121634
+UR  - https://www.sciencedirect.com/science/article/pii/S095741742302136X
+KW  - Citation network
+KW  - Citation counts prediction
+KW  - Leave-one-feature-out
+KW  - Multi-layer academic networks
+KW  - Neural network model
+AB  - Citation counts is a crucial factor in evaluating the quality of research papers. Therefore, it is vital to accurately predict citation counts and explore the mechanisms underlying citations. In this study, we focus on predicting the citation counts in the field of statistics. We collect 55,024 academic papers published in 43 statistics journals between 2001 and 2018. Furthermore, we collect and clean a high-quality dataset and then construct multi-layer networks from different perspectives, including journal networks, author citation networks, co-citation networks, co-authorship networks, and keyword co-occurrence networks. Additionally, we extract 77 factors for citation counts prediction, including 22 traditional and 55 network-related factors. To address the issues of zero-inflated and over-dispersed citation counts, a neural network model is designed to achieve high prediction accuracy. Furthermore, we adopt a leave-one-feature-out approach to investigate the importance of these factors. The proposed neural network model achieves an MAE value of 7.352, which outperforms other machine learning models in the comparison. Thus, this study provides a useful guide for researchers to predict citation counts and can be easily extended to other research fields.
+ER  - 
+
+TY  - JOUR
+T1  - MULTIFRAC: An ImageJ plugin for multiscale characterization of 2D and 3D stack images
+AU  - Torre, Iván .G.
+AU  - Heck, Richard J.
+AU  - Tarquis, A.M.
+JO  - SoftwareX
+VL  - 12
+SP  - 100574
+PY  - 2020
+DA  - 2020/07/01/
+SN  - 2352-7110
+DO  - https://doi.org/10.1016/j.softx.2020.100574
+UR  - https://www.sciencedirect.com/science/article/pii/S2352711020302879
+KW  - Multifractal
+KW  - Lacunarity
+KW  - Configuration entropy
+KW  - ImageJ
+AB  - MULTIFRAC is an ImageJ plugin that addresses, through a user-friendly interface, the characterization and multiscaling analysis of 2D and 3D binary and gray images. It is notably recommended for the study of complex void structure and scaling behavior in soil science as well as for the analysis of self-similar patterns in any segmented phase. The main features of MULTIFRAC include multifractal analysis implementing box counting and gliding box methodologies, fractal dimension estimation, lacunarity characterization, characteristic length and configuration entropy analysis. It has been extensively tested with real and synthetic CT-images and the conclusions were published in high impact factor journals. In this paper, we detail and reference the algorithms implemented, describe its features and give some illustrative examples.
+ER  - 
+
+TY  - JOUR
+T1  - Multiobjective Optimisation of Bevel Gear Pair design using NSGA-II
+AU  - Chandrasekaran, G.
+AU  - Sreebalaji, V.S.
+AU  - Saravanan, R.
+AU  - Maniraj, J.
+JO  - Materials Today: Proceedings
+VL  - 16
+SP  - 351
+EP  - 360
+PY  - 2019
+DA  - 2019/01/01/
+T2  - International Conference on Advances in Materials, Manufacturing and Applied Sciences
+SN  - 2214-7853
+DO  - https://doi.org/10.1016/j.matpr.2019.05.101
+UR  - https://www.sciencedirect.com/science/article/pii/S2214785319309460
+KW  - spiral bevel gear
+KW  - NSGA-II
+KW  - multi-objective optimization
+KW  - evolutionary algorithms
+KW  - pareto optimal solutions
+AB  - Spiral bevel gears mesh with additional overlapping tooth action compared to straight bevels. Because of this, the transmission of motion will be smoother than that by straight bevel gears or zero bevel gears. As a result they have reduced noise and vibration, particularly occuring at high speeds. Weight reduction with simultaneous increase in transmission efficiency, by optimization method, is very much essential for gear applications which transmit very high mechanical power, with a significant reduction in speed. In many instances, in order to satisfy technical, economic and security requirements, it is essential to undertake a long development process. This research paper aims to optimize the design of a pair of spiral bevel gears, using NSGA-II, a non-dominated sorting genetic algorithm for optimization of multiple objective functions.
+ER  - 
+
+TY  - JOUR
+T1  - Comparative study of the accuracy of an implant intraoral scanner and that of a conventional intraoral scanner for complete-arch fixed dental prostheses
+AU  - Sallorenzo, Alessandro
+AU  - Gómez-Polo, Miguel
+JO  - The Journal of Prosthetic Dentistry
+VL  - 128
+IS  - 5
+SP  - 1009
+EP  - 1016
+PY  - 2022
+DA  - 2022/11/01/
+SN  - 0022-3913
+DO  - https://doi.org/10.1016/j.prosdent.2021.01.032
+UR  - https://www.sciencedirect.com/science/article/pii/S0022391321000834
+AB  - Statement of problem
+Most of the available digital systems are designed to image teeth and soft tissue rather than dental implants. However, although some are marketed specifically to record implant position, whether these products are better for implant scanning is unclear.
+Purpose
+The purpose of this in vitro study was to compare the accuracy of an implant intraoral scanner (PiC camera) with that of an intraoral scanner (TRIOS 3) for 6 implants placed in completely edentulous arches.
+Material and methods
+Two maxillary master models with 6 external hexagonal Ø5.1-mm implants were used, one with parallel and the other with angled implants. The reference values were obtained with a coordinate measuring machine. Ten scans were made per model (parallel and angled) and system (intraoral and implant) (n=10), after which the 3-dimensional coordinates for each implant were determined with a computer-aided design software program and compared with the linear and angular reference values. Statistical significance was determined with the Student t test (α=.05).
+Results
+Statistically significant differences (P<.001) were found in both precision and trueness. The overall errors relative to the reference in the parallel implant-supported casts based on the implant scanner were 20 μm (P=.031) and 0.354 degrees (P=.087) compared with 100 μm (P<.001) and 1.177 degrees (P<.001) in the cast based on conventional digital scans. The global errors in the angled implant casts were 10 μm (P=.055) and 0.084 degrees (P=.045) for the implant digital scans and 23 μm (P=.179) and 0.529 degrees (P<.001) for the conventional digital scans.
+Conclusions
+The implant intraoral scanner delivered greater precision and trueness than the conventional instrument for imaging complete-arch implant-supported prostheses.
+ER  - 
+
+TY  - JOUR
+T1  - ISL-GKFDA: An incomplete supervision manifold learning framework based on propagation graph of data
+AU  - Cai, Yong
+AU  - Hao, Xiulan
+JO  - Information Sciences
+VL  - 647
+SP  - 119449
+PY  - 2023
+DA  - 2023/11/01/
+SN  - 0020-0255
+DO  - https://doi.org/10.1016/j.ins.2023.119449
+UR  - https://www.sciencedirect.com/science/article/pii/S0020025523010344
+KW  - Fisherś discrimination analysis
+KW  - Incomplete supervision learning
+KW  - Manifold learning
+KW  - Manifold neighborhood
+KW  - Pseudo labeling
+AB  - To improve manifold classification results using unlabeled data with high dimensional redundancy, we propose an incomplete supervision manifold learning framework. In this framework, Euclidean distance and Euclidean neighborhood are replaced by manifold distance and manifold neighborhood respectively. The pseudo label of unlabeled data is generated by constructing label propagation network in manifold neighborhood. By adding the local manifold neighborhood structure into KFDA (Kernel Fisherś Discriminant Analysis) as regularization term, the local manifold structure is stressed. Subsequently, we propose the ISL-GKFDA (Incomplete Supervision Learning (ISL) with propagation Graph of data in Kernel Fisher Discriminant Analysis) algorithm. We validate ISL-GKFDA by comparing it with FDA (Fisher's Discrimination Analysis), KFDA (Kernel FDA), ISL-FDA (ISL version FDA), ISL-KFDA (ISL version KFDA), SSDA (semi-supervised discriminant analysis based on manifold distance), and KSSDA (Kernel SSDA). In typical manifold datasets, ISL-GKFDA can more accurately capture the boundaries of binary classification; and visually in handwritten digital dataset, ISL-GKFDA can separate three data types more clearly. Finally, we use the UCI database and compare multiple algorithms. When measured by accuracy, the proposed ISL-GKFDA reaches a maximum in at least three datasets of five when labeling ratio is 5%, 15% and 30%, respectively. When measured by F1, ISL-GKFDA reaches the maximum in all datasets.
+ER  - 
+
+TY  - JOUR
+T1  - The marine soundscape of the Perth Canyon
+AU  - Erbe, Christine
+AU  - Verma, Arti
+AU  - McCauley, Robert
+AU  - Gavrilov, Alexander
+AU  - Parnum, Iain
+JO  - Progress in Oceanography
+VL  - 137
+SP  - 38
+EP  - 51
+PY  - 2015
+DA  - 2015/09/01/
+SN  - 0079-6611
+DO  - https://doi.org/10.1016/j.pocean.2015.05.015
+UR  - https://www.sciencedirect.com/science/article/pii/S0079661115001123
+AB  - The Perth Canyon is a submarine canyon off Rottnest Island in Western Australia. It is rich in biodiversity in general, and important as a feeding and resting ground for great whales on migration. Australia’s Integrated Marine Observing System (IMOS) has moorings in the Perth Canyon monitoring its acoustical, physical and biological oceanography. Data from these moorings, as well as weather data from a near-by Bureau of Meteorology weather station on Rottnest Island and ship traffic data from the Australian Maritime Safety Authority were correlated to characterise and quantify the marine soundscape between 5 and 3000Hz, consisting of its geophony, biophony and anthrophony. Overall, biological sources are a strong contributor to the soundscape at the IMOS site, with whales dominating seasonally at low (15–100Hz) and mid frequencies (200–400Hz), and fish or invertebrate choruses dominating at high frequencies (1800–2500Hz) at night time throughout the year. Ships contribute significantly to the 8–100Hz band at all times of the day, all year round, albeit for a few hours at a time only. Wind-dependent noise is significant at 200–3000Hz; winter rains are audible underwater at 2000–3000Hz. We discuss how passive acoustic data can be used as a proxy for ocean weather. Passive acoustics is an efficient way of monitoring animal visitation times and relative densities, and potential anthropogenic influences.
+ER  - 
+
+TY  - JOUR
+T1  - Employability skills: Profiling data scientists in the digital labour market
+AU  - Smaldone, Francesco
+AU  - Ippolito, Adelaide
+AU  - Lagger, Jelena
+AU  - Pellicano, Marco
+JO  - European Management Journal
+VL  - 40
+IS  - 5
+SP  - 671
+EP  - 684
+PY  - 2022
+DA  - 2022/10/01/
+SN  - 0263-2373
+DO  - https://doi.org/10.1016/j.emj.2022.05.005
+UR  - https://www.sciencedirect.com/science/article/pii/S0263237322000810
+KW  - Data scientist
+KW  - Employability
+KW  - Labour market
+KW  - Skills
+KW  - Text mining
+KW  - Topic modelling
+AB  - In the current scenario, data scientists are expected to make sense of vast stores of big data, which are becoming increasingly complex and heterogeneous in nature. In the context of today's rapid technological development and its application in a growing array of fields, this role is evolving simultaneously. The present study provides an insight into the current expectations of employers seeking to hire individuals with this job title. It is argued that gaining a better understanding of data scientists’ employability criteria and the evolution of this professional role is crucial. The focus is placed on the desired prerequisites articulated through job advertisements, thus deriving relevant means for furthering theory and practice. It was achieved by harvesting relevant data from job advertisements published on US employment websites, which currently attract the US market's highest recruitment traffic. The key contribution of this study is to have identified means of systematically mapping skills, experience, and qualifications sought by employers for their data scientists, thus providing a data-driven pathway for employability and avoiding skills gaps and mismatches in a profession that is pivotal in the Industry 4.0.
+ER  - 
+
+TY  - JOUR
+T1  - OpenMoist: A Python code for transient moisture transfer analysis
+AU  - Melchor-Placencia, Carlos
+AU  - Málaga-Chuquitaype, Christian
+JO  - SoftwareX
+VL  - 15
+SP  - 100712
+PY  - 2021
+DA  - 2021/07/01/
+SN  - 2352-7110
+DO  - https://doi.org/10.1016/j.softx.2021.100712
+UR  - https://www.sciencedirect.com/science/article/pii/S2352711021000571
+KW  - Moisture transfer
+KW  - Finite difference
+KW  - Timber structures
+KW  - Python
+AB  - The analysis of the moisture diffusion inside structural elements is key to assess their time-dependent behaviour and performance, not least in the case of natural materials like wood. Although software exists to solve the moisture transfer problem indirectly, there is a dearth of user-friendly open-source codes tailored to the peculiarities of structural timber. This work presents a Python-based code called OpenMoist developed within a procedural programming framework to perform moisture transfer analysis. The code can handle solid and hollow section geometries, moisture dependent parameters as well as orthotropic diffusion properties typically encountered in wood.
+ER  - 
+
+TY  - JOUR
+T1  - A cosine similarity-based labeling technique for vulnerability type detection using source codes
+AU  - Öztürk, M. Maruf
+JO  - Computers & Security
+VL  - 146
+SP  - 104059
+PY  - 2024
+DA  - 2024/11/01/
+SN  - 0167-4048
+DO  - https://doi.org/10.1016/j.cose.2024.104059
+UR  - https://www.sciencedirect.com/science/article/pii/S016740482400364X
+KW  - Vulnerability detection
+KW  - Cosine similarity
+KW  - Generalized linear model
+KW  - Labeling
+KW  - Text encoding
+AB  - Vulnerability detection is of great importance in providing reliability to software systems. Although existing methods achieve remarkable success in vulnerability detection, they have several disadvantages as follows: (1) The irrelevant information is removed from source codes, which have a high noise ratio, thereby utilizing deep learning methods and devising experiments featuring high accuracy. However, deep learning-based detection methods necessitate large-scale datasets. This results in computational hardship with respect to vulnerability detection in small-scale software systems. (2) The majority of the studies perform feature selection by processing vulnerability commits. Despite tremendous endeavors, there are few works detecting vulnerability with source codes. To solve these two problems, in this study, a novel labeling and vulnerability detection algorithm is proposed. The algorithm first exploits source codes with the help of a keyword vulnerability matrix. After that, an ultimate encoded matrix is generated by word2vec, thereby combining the labeling vector with the source code matrix to reveal a trainable dataset for a generalized linear model (GLM). Different from preceding studies, our method performs vulnerability detection without requiring vulnerability commits but using source codes. In addition to this, similar studies generally aim to bring sophisticated solutions for just one type of programming language. Conversely, our study develops vulnerability keywords for three programming languages including C#, Java, and C++, and creates the related labeling vectors by regarding the keyword matrix. The proposed method outperformed the baseline approaches for most of the experimental datasets with over 90% of the area under the curve (AUC). Further, there is a 7.7% margin between our method and the alternatives on average for Recall, Precision, and F1-score with respect to five types of vulnerabilities.
+ER  - 
+
+TY  - JOUR
+T1  - VISTA — Vision-based inspection system for automated testing of aircraft interiors: A panoramic view
+AU  - Mosca, Nicola
+AU  - Renò, Vito
+AU  - Nitti, Massimiliano
+AU  - Patruno, Cosimo
+AU  - Negri, Simone Pio
+AU  - Stella, Ettore
+JO  - Results in Engineering
+VL  - 24
+SP  - 103168
+PY  - 2024
+DA  - 2024/12/01/
+SN  - 2590-1230
+DO  - https://doi.org/10.1016/j.rineng.2024.103168
+UR  - https://www.sciencedirect.com/science/article/pii/S2590123024014233
+KW  - Quality control
+KW  - Aircraft interiors
+KW  - Assembly lining
+KW  - Computer vision
+KW  - XR validation modalities
+AB  - Automation is a driving force in manufacturing, enabling quality and scalability during production and assembly. In contrast with the automotive industry, civil aerospace automation has traditionally lagged. However, the adoption rate of methodologies embracing automation for manufacturing, assembly, and testing is now accelerating, with new technologies being tested to enable reliable and safe assembly and inspection steps. This paper introduces a semi-automated system for quality control during the final production steps of single-aisle aircraft, namely after the automated assembly of hatrack and sidewall elements in the passengers' area, but before any seating elements are assembled in the environment. Quality control is performed using color and 3d cameras mounted on a custom holonomic mobile robot. The acquired data is processed for identifying geometrical or surface defects by using machine learning based models and 3D processing-based algorithms. The results are provided to an inspector officer using different on-site and off-site validation modalities. The obtained results enable us to affirm that the proposed solution looks very promising for semi-automatic quality control, and it can serve as a foundational framework for efficient manufacturing in the aerospace industry.
+ER  - 
+
+TY  - JOUR
+T1  - Dynamic interactions of surface wear and tooth crack in gear transmission systems: An investigation of progressive-degradation mechanisms
+AU  - Gao, Xuanyu
+AU  - Lei, Yaguo
+AU  - Yang, Xiao
+AU  - Liu, Huan
+AU  - Feng, Ke
+AU  - Wu, Tonghai
+AU  - Wang, Zidong
+JO  - Wear
+VL  - 571
+SP  - 205861
+PY  - 2025
+DA  - 2025/06/15/
+T2  - 25th International Conference on Wear of Materials
+SN  - 0043-1648
+DO  - https://doi.org/10.1016/j.wear.2025.205861
+UR  - https://www.sciencedirect.com/science/article/pii/S0043164825001309
+KW  - Gear wear
+KW  - Coupling fault mechanisms
+KW  - Degradation prediction
+KW  - Vibration analysis
+AB  - Gear transmission systems are essential components in numerous industrial applications due to their efficient power transmission, precise ratios and smooth operation. However, under complex operating conditions and extended use, gear pairs, particularly those bearing the main load, are susceptible to faults that probably jeopardize the entire system. While extensive research has been conducted on gear faults, most studies focus on isolated fault types, overlooking the inevitable surface wear during the mid-to-late operation stages. Wear often interacts with other faults, leading to system instability and reducing the reliability of current analysis. Neglecting the interaction between wear and other failures can result in inaccurate evaluations of gear system performance and unreliable assessments of overall gear transmission health. To address these challenges, this paper proposes a framework for the dynamics analysis of gear systems over their lifespan, accounting for the coupling effects of surface wear and root crack. Specifically, an enhanced model based on the potential energy method is developed to calculate mesh stiffness as faults progress. During model construction, the variation in multi-tooth meshing is carefully considered, as it is influenced by factors such as tooth profile deviation, static transmission error, deformation and fluctuating meshing forces. Furthermore, the dynamic interactions between wear and crack are thoroughly examined. To predict system degradation, a new model updating scheme is introduced considering the coupled faults. Moreover, the vibration response is analyzed, with the results validated through finite element analysis and run-to-failure experiments, demonstrating the effectiveness of the developed scheme in predicting coupled fault progression.
+ER  - 
+
+TY  - JOUR
+T1  - Evaluating a Mobile App Supporting Evidence-Based Parenting Skills: Thematic Analysis of Parent Experience
+AU  - Hodson, Nathan
+AU  - Woods, Peter
+AU  - Solano, Juan Luque
+AU  - Talbot, Charlotte
+AU  - Giacco, Domenico
+JO  - JMIR Pediatrics and Parenting
+VL  - 7
+PY  - 2024
+DA  - 2024/01/01/
+SN  - 2561-6722
+DO  - https://doi.org/10.2196/53907
+UR  - https://www.sciencedirect.com/science/article/pii/S2561672224000506
+KW  - digital microintervention
+KW  - parenting app
+KW  - product management
+KW  - parent
+KW  - parents
+KW  - parenting
+KW  - app
+KW  - apps
+KW  - usability
+KW  - acceptability
+KW  - family
+KW  - families
+KW  - interview
+KW  - interviews
+KW  - pediatric
+KW  - pediatrics
+KW  - child
+KW  - children
+KW  - youths
+KW  - experience
+KW  - experiences
+KW  - attitude
+KW  - attitudes
+KW  - opinion
+KW  - perception
+KW  - perceptions
+KW  - perspective
+KW  - perspectives
+KW  - acceptance
+KW  - behavior
+KW  - behaviors
+KW  - disruptive behavior
+KW  - thematic analysis
+AB  - Background
+Disruptive behavior disorders are among the most common disorders of childhood, and evidence-based parenting programs are the first-line treatment. Digital microinterventions have been proposed as one possible means of supporting parenting style change by giving parents in-the-moment advice about how to respond to challenging behavior. Until now, no digital microintervention supporting evidence-based parenting skills programs has been evaluated.
+Objective
+The aim of this study is to evaluate the subjective experience of parents using a digital microintervention to support evidence-based parenting skills, with particular attention to acceptability, usability, family relationships, and parents’ values.
+Methods
+We conducted serial interviews with 11 parents of 33 children before and after spending 3 weeks using an app including 3 digital microinterventions. Parents were recruited via local authorities in the Midlands region of the United Kingdom. Previous participation in a parenting program was an inclusion criterion. Interviews explored family composition; child behavior problems; and experience of using the mobile app, including barriers to use. Thematic analysis was conducted from a user-centered design perspective, and illustrative case vignettes were produced.
+Results
+Many parents used the app in ways that helped them rather than strictly following the instructions they were given. Parents described a range of barriers to using the app including practical problems and failure to change child behavior. Parents and children responded in a variety of ways to the use of the phone, with many wholeheartedly embracing the convenience of technology. Case vignettes illustrate the uniqueness of each family’s experience.
+Conclusions
+Parents’ use of a mobile app supporting evidence-based parenting skills is difficult to predict due to the unique challenges each family encounters. Many parents found it an acceptable and helpful addition to family life, but increased personalization is likely to be key to supporting parents. Future digital microintervention developers should keep in mind that parents are likely to use the app pragmatically rather than following instructions, may struggle to use a complex app under pressure, and are likely to hold complex feelings about parenting with an app.
+ER  - 
+
+TY  - JOUR
+T1  - Application of non-invasive monitoring technology in intensive sheep farming: A review
+AU  - Liang, Jinxin
+AU  - Yuan, Zhiyu
+AU  - Luo, Xinhui
+AU  - Qu, Jianrui
+AU  - Qi, Yu
+AU  - Wang, Chunxin
+JO  - Smart Agricultural Technology
+VL  - 12
+SP  - 101215
+PY  - 2025
+DA  - 2025/12/01/
+SN  - 2772-3755
+DO  - https://doi.org/10.1016/j.atech.2025.101215
+UR  - https://www.sciencedirect.com/science/article/pii/S2772375525004460
+KW  - Non-invasive monitoring technology
+KW  - Intensive sheep farming
+KW  - Non-contact sensors
+KW  - Behavior analysis
+KW  - Intelligent management
+AB  - Under the intensive sheep farming model, traditional monitoring and management methods face issues such as outdated equipment and low efficiency, which cannot fully meet the requirements for refined and intelligent management in breeding. This paper reviews the application of non-invasive monitoring technology in intensive sheep farms, analyzing the differences and application scenarios between contact and non-contact sensors. The results show that contact sensors have advantages such as relatively precise, continuous, and accurate monitoring of individual animals with minimal stress responses during use. However, they also have drawbacks, including wear and tear caused by stress and high equipment maintenance costs. Non-contact sensors, on the other hand, offer advantages such as scalability for group use, high accuracy, non-interference with sheep behavior, and no disruption of flock habits. Non-invasive monitoring technology demonstrates good accuracy and applicability in individual identification, behavior analysis, body measurement parameters, and physiological indicators. In the future, through in-depth integration of multidisciplinary and multi-field approaches and deep learning of multiple algorithms, non-invasive monitoring technology is expected to develop towards low cost and intelligence, providing a comprehensive solution for smart animal husbandry.
+ER  - 
+
+TY  - JOUR
+T1  - Students’ interest in knowledge acquisition in Artificial Intelligence
+AU  - Petrescu, Manuela-Andreea
+AU  - Pop, Emilia-Loredana
+AU  - Dan Mihoc, Tudor-
+JO  - Procedia Computer Science
+VL  - 225
+SP  - 1028
+EP  - 1036
+PY  - 2023
+DA  - 2023/01/01/
+T2  - 27th International Conference on Knowledge Based and Intelligent Information and Engineering Sytems (KES 2023)
+SN  - 1877-0509
+DO  - https://doi.org/10.1016/j.procs.2023.10.090
+UR  - https://www.sciencedirect.com/science/article/pii/S1877050923012486
+KW  - Artificial Intelligence
+KW  - Computer Science
+KW  - Student
+KW  - Expectation
+KW  - Interest
+KW  - Knowledge
+KW  - Learning
+KW  - Survey
+KW  - Database
+AB  - Some students’ expectations and points of view related to the Artificial Intelligence course are explored and analyzed in this study. We anonymous collected answers from 58 undergraduate students out of 200 enrolled in the Computer Science specialization. The answers were analysed and interpreted using thematic analysis to find out their interests and attractive and unattractive aspects related to the Artificial Intelligence study topic. We concluded that students are interested in Artificial Intelligence due to its trendiness, applicability, their passion and interest in the subject, the potential for future growth, and high salaries. However, the students’ expectations were mainly related to achieving medium knowledge in the Artificial Intelligence field, and men seem to be more interested in acquiring high-level skills than women. The most common part that wasn't enjoyed by the students was the mathematical aspect used in Artificial Intelligence. Some of them (a small group) were also aware of the Artificial Intelligence potential which could be used in an unethical manner for negative purposes. Our study also provides a short comparison to the Databases course, in which students were not that passionate or interested in achieving medium knowledge, their interest was related to DB usage and basic information.
+ER  - 
+
+TY  - JOUR
+T1  - MGPNet: A multi-modal geo-physical production network for reservoir yield forecasting
+AU  - Qiao, Qianlin
+AU  - Qiao, Ying
+AU  - Sun, Xin
+AU  - Wen, Qiaomu
+AU  - Lei, Jian
+JO  - Expert Systems with Applications
+VL  - 312
+SP  - 131407
+PY  - 2026
+DA  - 2026/05/25/
+SN  - 0957-4174
+DO  - https://doi.org/10.1016/j.eswa.2026.131407
+UR  - https://www.sciencedirect.com/science/article/pii/S0957417426003209
+KW  - Reservoir multi-modal data
+KW  - Production prediction
+KW  - Adversarial learning
+KW  - Semantic alignment
+KW  - Multi-modal fusion
+AB  - Accurate reservoir production prediction often depends on a single data source or simplified physical assumptions, limiting the ability to fully capture complex reservoir heterogeneity and multi-physical coupling processes. To address these challenges, this paper proposes MGPNet, a multi-modal reservoir production prediction network that integrates seismic images, logging curves, and historical production sequences. The network incorporates the GeoFE-AE module, which uses adversarial feature enhancement and semantic alignment mechanisms to achieve deep feature extraction and collaborative representation across modalities. Furthermore, it introduces a Multi-scale Cross-Attention Mechanism (MCAM) to enable effective feature fusion across different modalities at multiple semantic granularities, and employs a bidirectional Transformer decoding and prediction module (BiAD) to accurately forecast future production sequences. Using a high-fidelity synthetic multi-modal dataset, experimental results demonstrate that MGPNet significantly outperforms existing mainstream methods across several key metrics: Mean Absolute Error (MAE) of 2.12, Root Mean Square Error (RMSE) of 5.87, Coefficient of Determination (R2) of 0.987, and Explained Variance Score (EVS) of 0.971. These results validate the model’s comprehensive strengths in accuracy, stability, and robustness to noise. Furthermore, transfer-learning evaluations on real wells from the Volve oilfield confirm the model’s practical applicability and strong cross-well generalization capability. This research offers a promising technical approach for deep fusion modeling of multi-source reservoir data, with substantial potential for practical engineering applications and further academic exploration.
+ER  - 
+
+TY  - JOUR
+T1  - Impacts of prefabricated fissure on micro-macro damage behavior of conglomerate under freeze-thaw cycles
+AU  - Tan, Qianqian
+AU  - Wen, Tao
+AU  - Wang, Yankun
+AU  - Zhang, Bocheng
+AU  - Chen, Ningsheng
+AU  - Fan, Zhiqiang
+JO  - Journal of Rock Mechanics and Geotechnical Engineering
+PY  - 2026
+DA  - 2026/06/04/
+SN  - 1674-7755
+DO  - https://doi.org/10.1016/j.jrmge.2026.03.041
+UR  - https://www.sciencedirect.com/science/article/pii/S1674775526003306
+KW  - Fissured conglomerate
+KW  - Freeze-thaw cycles
+KW  - CT scanning
+KW  - Macro-micro damage
+KW  - Constitutive model
+AB  - Active faults are widely distributed in the Qinghai-Tibet Plateau. To investigate the damage behavior of fissured conglomerates under freeze-thaw actions, taking the conglomerate from the Lagangcun landslide as an example, rock samples with 2 cm and 4 cm fissures were prepared. Triaxial unloading tests were carried out on rock samples without fissures and with fissures after 0, 20, 40, and 60 freeze-thaw cycles. The microscopic pore structure, porosity, permeability, fractal dimension, and grayscale values of rock samples were obtained using computed tomography (CT) scanning, and the evolutionary characteristics of microscopic freeze-thaw damage and mechanical properties were analyzed. Based on values of CT images, a freeze-thaw damage variable was defined, and a constitutive model accounting for freeze-thaw damage was constructed. The results show that freeze-thaw action leads to a reduction in the peak stress of the conglomerate. Fissures weaken the strength of the conglomerate. In addition, under freeze-thaw action, the conglomerate transforms from a single tensile failure to a complex tensile-shear mixed failure. After freeze-thaw action, the number of pores reduces, and the number of throats increases. Furthermore, the pore connectivity increases, and the average grayscale value decreases with the increase of the freeze-thaw cycles. After 60 freeze-thaw cycles, the permeability of rock samples without fissures, with a 2 cm fissure, and with a 4 cm fissure increases by 1.87%, 55.56%, and 183.90%, while the grayscale values decrease by 43.93, 50.96, and 73.53, respectively. The proposed damage constitutive model can accurately characterize the complete evolution process of conglomerate from deformation to failure under the freeze-thaw cycles. The performance can provide a reference for exploring the freeze-thaw damage mechanism of fissured rock masses in the Qinghai-Tibet Plateau.
+ER  - 
+
+TY  - JOUR
+T1  - New formula for scour depth at piles based on energy equilibrium
+AU  - Sun, Zhilin
+AU  - Dong, Haiyang
+AU  - Sun, Yizhi
+AU  - Li, Zongyu
+JO  - Ocean Engineering
+VL  - 287
+SP  - 115725
+PY  - 2023
+DA  - 2023/11/01/
+SN  - 0029-8018
+DO  - https://doi.org/10.1016/j.oceaneng.2023.115725
+UR  - https://www.sciencedirect.com/science/article/pii/S0029801823021091
+KW  - Scour depth
+KW  - theoretical formula
+KW  - Energy equilibrium
+KW  - Sediment
+KW  - Piles
+KW  - Bridge foundation
+AB  - An accurate prediction of local scour depth at piles is essential for bridge safety. Lots of formulae were proposed but most of them are empirical ones without rigorous analysis. In this study a new formula for predicting maximum scour depth is established on the basis of the balance between the energy required for scour caused by downflow, longitudinal flow as well horseshoe vortex and the energy of sediment moving out of the scour hole. The present formula including its coefficient is entirely derived from theoretical analysis, making it more convincing and precise, hence is more reliable than other existing formulas for predicting maximum scour depth at piles. It is of both theoretical and computational significance that the exponents of our formula items are all rational numbers, namely the dimensionless scour depth at piles is proportional to 2/3 power of the Froude number, 1/3 power of the relative pier width and 1/3 power of the characteristic sediment parameter. The maximum scour depth calculated from our formula agrees well with the measured data from laboratory and field site.
+ER  - 
+
+TY  - JOUR
+T1  - A conceptual method to evaluate the smart water system based on fit-for-purpose concept
+AU  - Zhang, Nan
+AU  - Khu, Soon-Thiam
+AU  - Wang, Jia
+JO  - Environmental Impact Assessment Review
+VL  - 105
+SP  - 107447
+PY  - 2024
+DA  - 2024/03/01/
+SN  - 0195-9255
+DO  - https://doi.org/10.1016/j.eiar.2024.107447
+UR  - https://www.sciencedirect.com/science/article/pii/S0195925524000349
+KW  - Fit-for-purpose
+KW  - Smart water
+KW  - System evaluation
+KW  - Drainage
+AB  - As a key component in the building process of a smart city, smart water systems greatly contribute to relieving the pressure of monitoring and maintaining water resource systems as well as improving allocation rationality. However, the existing smart water systems have a wide variety of types and designs without a unified optimal evaluation method. Unlike other scientific models, the majority of end users for smart water system are the government and the public who may not be familiar with complex and academic principles, making it difficult to determine the applicability of the current system to local demands. Accordingly, we proposed an evaluation method for the smart water system based on the concept of fit-for-purpose. The proposed method enables a comprehensive evaluation in three dimensions: usefulness of the system, reliability in results, and feasibility in practice, to make sure that a smart water system can achieve the specified purposes required by the certain environment and users in its optimum state. In this study, we applied this approach to a typical smart water system with the main purpose of water system scheduling and flood control in Fuzhou, China to (1) evaluate the current system on three dimensions; and (2) reconstruct the system for identifying the improvement details that fit for intended requirements. We found that the new evaluation method showed good adaptability to the smart water system: (1) For a built smart water system, the method provides users with acceptance and improvement references through comprehensive evaluation and re-construction; (2) For a proposed smart water system, the method can contribute to pragmatic design suggestions that make the system fit for purpose from the beginning. Overall, the evaluation method based on Fit-for-Purpose can serve as the basis for future smart water and smart city, hence improving resource efficiency and facilitating the development of digital urban water management.
+ER  - 
+
+TY  - JOUR
+T1  - Development and control of a robotic lower limb exoskeleton for pediatric users
+AU  - Cruz-Cortes, Adriana
+AU  - Ballesteros, Mariana
+AU  - Cruz-Ortiz, David
+JO  - Results in Engineering
+VL  - 32
+SP  - 111992
+PY  - 2026
+DA  - 2026/12/01/
+SN  - 2590-1230
+DO  - https://doi.org/10.1016/j.rineng.2026.111992
+UR  - https://www.sciencedirect.com/science/article/pii/S2590123026030148
+KW  - Exoskeleton
+KW  - Rehabilitation robot
+KW  - Lower limb
+KW  - Robust control
+KW  - Sliding mode control
+AB  - This work presents the development of a pediatric lower limb exoskeleton (LLE) designed for passive gait rehabilitation for school-age users with motor limitations. The work focuses on the mechanical design of the device, adapted to the anthropometry of school-age users, and allows movement in six degrees of freedom (DoF) in the hip, ankle, and knee of each limb. The instrumentation includes six brushless motors, a microcontroller, and two power supplies. A sliding mode (SM) control strategy, in conjunction with a super-twisting algorithm (STA) as a robust exact differentiator, was implemented to estimate angular movements and generate gait assistance for the user. The LLE’s performance was evaluated using the normalized root mean square error (NRMSE) compared to a proportional derivative (PD) control with STA. The results show a stable, accurate control response and reduced error in joint trajectory tracking compared to PD. The SM control achieved NRMSE values of 2.39 %, 3.47 %, and 6.79 % at the hip, knee, and ankle, respectively, which were compared with the literature.
+ER  - 
+
+TY  - JOUR
+T1  - Flow and transport simulation of Madeira River using three depth-averaged two-equation turbulence closure models
+AU  - Yu, Li-ren
+JO  - Water Science and Engineering
+VL  - 5
+IS  - 1
+SP  - 11
+EP  - 25
+PY  - 2012
+DA  - 2012/03/01/
+SN  - 1674-2370
+DO  - https://doi.org/10.3882/j.issn.1674-2370.2012.01.002
+UR  - https://www.sciencedirect.com/science/article/pii/S1674237015301794
+KW  - river modeling
+KW  - numerical modeling
+KW  - contaminant transport
+KW  - depth-averaged
+KW  - turbulence models
+KW  - multi-grid iterative method
+AB  - This paper describes a numerical simulation in the Amazon water system, aiming to develop a quasi-three-dimensional numerical tool for refined modeling of turbulent flow and passive transport of mass in natural waters. Three depth-averaged two-equation turbulence closure models, k˜−ε˜,k˜−w˜, and k˜−ω˜ , were used to close the non-simplified quasi-three dimensional hydrodynamic fundamental governing equations. The discretized equations were solved with the advanced multi-grid iterative method using non-orthogonal body-fitted coarse and fine grids with collocated variable arrangement. Except for steady flow computation, the processes of contaminant inpouring and plume development at the beginning of discharge, caused by a side-discharge of a tributary, have also been numerically investigated. The three depth-averaged two-equation closure models are all suitable for modeling strong mixing turbulence. The newly established turbulence models such as the k˜−ω˜ model, with a higher order of magnitude of the turbulence parameter, provide a possibility for improving computational precision.
+ER  - 
+
+TY  - JOUR
+T1  - Impact of global health emergency on learning analytics research in higher education: a bibliometric analysis
+AU  - Kushwaha, Pooja S.
+AU  - Badhera, Usha
+AU  - Kamila, Manoj Kumar
+JO  - Journal of Science and Technology Policy Management
+VL  - 17
+IS  - 5
+SP  - 1084
+EP  - 1106
+PY  - 2026
+DA  - 2026/06/05/
+SN  - 2053-4620
+DO  - https://doi.org/10.1108/JSTPM-12-2023-0242
+UR  - https://www.sciencedirect.com/science/article/pii/S2053462026000124
+KW  - Learning analytics
+KW  - Higher education
+KW  - Bibliometric analysis
+KW  - Scopus
+KW  - Pandemic
+AB  - 
+Purpose This bibliometric study aims to analyze publication trends, active countries, collaborations, influential citations and thematic evolution in learning analytics (LA) research focused on higher education (HE) during and after the COVID-19 lockdown period.
+
+Design/methodology/approach From the Scopus database, this bibliometric analysis extracts and evaluates 609 scholarly articles on LA in HE starting in 2019. The multidimensional process identifies the scope impacts, advancing the understanding of LA in HE. An analysis of co-citation data uncovers the key influences that have shaped the literature. This study uses the stimulus-organism-response (SOR) theory to suggest future research directions and organizational adaptations to new LA technologies and learner responses to LA-enabled personalized interventions.
+
+Findings Learning analytics are becoming important in the HE environment during and after the COVID-19 lockout. Institutions have used LA to collect socio-technical data from digital platforms, giving them important insights into learning processes and systems. The data gathered through LA has assisted in identifying areas for development, opening the path for improved student success and academic performance evaluation and helping students transition to the workforce.
+
+Research limitations/implications The study’s concentration on the post-COVID-19 timeframe may lead to paying attention to potential pandemic developments. Nonetheless, the findings provide a thorough picture of LA’s contributions to HE and valuable ideas for future study initiatives. Future research with the SOR framework suggests areas for additional study to maximize LA’s potential in diverse HE situations.
+
+Originality/value This study adds to the growing corpus of knowledge on learning analytics in HE, especially in light of the COVID-19 lockdown and its aftermath. By using bibliometric analysis, the study provides a complete and evidence-based understanding of how LA has been used to address challenges related to HE. This study uses bibliometric analysis and SOR theory to appraise and map HE learning analytics research. The selected study themes can help scholars, educators and institutions shape their future efforts to improve teaching, learning and support mechanisms through learning analytics.
+ER  - 
+
+TY  - JOUR
+T1  - Construction accuracy evaluation of ship stiffened panel based on 3D model reconstruction
+AU  - Li, Jun
+AU  - Chen, Zhen
+AU  - Lei, Puhao
+AU  - Li, Dongyang
+AU  - Yi, Junan
+JO  - Ocean Engineering
+VL  - 328
+SP  - 121060
+PY  - 2025
+DA  - 2025/06/01/
+SN  - 0029-8018
+DO  - https://doi.org/10.1016/j.oceaneng.2025.121060
+UR  - https://www.sciencedirect.com/science/article/pii/S0029801825007735
+KW  - Ship stiffened panel
+KW  - Construction accuracy evaluation
+KW  - Point clouds
+KW  - Component segmentation
+KW  - 3D reconstruction
+AB  - Fabrication-induced deformation throughout various stages of shipbuilding significantly affects construction accuracy. The accuracy evaluation of ship interim products is therefore essential for improving assembly quality and optimizing manufacturing process. However, traditional manual measurement methods merely yield discrete geometric information rather than overall structural deformation. This paper develops a comprehensive methodology for evaluating construction accuracy of ship stiffened panels based on 3D scanning technology. First, the scanning point clouds are divided into representative horizontal slices using a specific slicing strategy to simplify computational complexity. Then, a slice-based plane segmentation method is adopted to identify and segment different components of ship structures. On this basis, 3D surface parametric model of each component is reconstructed by higher-order panel element generation, facilitating accuracy assessment of structures. Experiments on two typical ship stiffened panels are conducted to verify the effectiveness of this method, and the construction accuracy of the specimens are systematically evaluated.
+ER  - 
+
+TY  - JOUR
+T1  - Dynamic model of information diffusion based on multidimensional complex network space and social game
+AU  - Xiao, Yunpeng
+AU  - Wang, Zheng
+AU  - Li, Qian
+AU  - Li, Tun
+JO  - Physica A: Statistical Mechanics and its Applications
+VL  - 521
+SP  - 578
+EP  - 590
+PY  - 2019
+DA  - 2019/05/01/
+SN  - 0378-4371
+DO  - https://doi.org/10.1016/j.physa.2019.01.117
+UR  - https://www.sciencedirect.com/science/article/pii/S0378437119301244
+KW  - Multidimensional network spaces
+KW  - Evolutionary games
+KW  - SIR
+KW  - Information diffusion
+AB  - In social networks, information diffusion is affected by network topology and driving factors. In this work, we investigate the structure of networks, map networks into multidimensional network space, and apply user social behavioral and psychological features to social networks. First, by exploring the network topological structure, we map it into three network spaces: behavior influence, attribute influence, and topological influence subnets. With a hierarchical process, the coupling relationship among the subnets can be reduced, and we can analyze the effect of the driving factors of each subnet on information diffusion separately. Second, assuming that the psychological characteristics of topic users are the driving factors affecting information diffusion, the concept of topic heat is defined. On the basis of evolutionary game theory, a dynamic evolution strategy of user behavior is proposed. In this way, we can explore the effect of a user’s psychological game on information diffusion. Finally, on the basis of the traditional Susceptible–Infected–Recovered (SIR) model, the improved diffusion model is obtained by combining the network topology with the user’s social behavior and psychological characteristics. The effectiveness of the model is verified by its implementation on the Tencent microblog dataset. The experimental results indicate that the model can better describe the trend of information diffusion in social networks.
+ER  - 
+
+TY  - JOUR
+T1  - Design and Evaluation of a Digital Health App (SingaporeWALK) for Active Aging: Pre-Post Intervention Study
+AU  - Bao, Huanyu
+AU  - Siva Subramanian, Sowmiya Meena
+AU  - Pai, Sai Ganesh Sarvotham
+AU  - Singh, Navrag B
+AU  - Tan, Kai Zhe
+AU  - Pham, Tan Phat
+AU  - Pan, Feihong
+AU  - Theng, Yin-Leng
+AU  - Lee, Edmund
+JO  - JMIR Formative Research
+VL  - 9
+PY  - 2025
+DA  - 2025/01/01/
+SN  - 2561-326X
+DO  - https://doi.org/10.2196/68937
+UR  - https://www.sciencedirect.com/science/article/pii/S2561326X25005797
+KW  - mHealth
+KW  - exergames
+KW  - digital health technologies
+KW  - wearables
+KW  - digital divide
+KW  - usability testing
+AB  - Background
+The global trend toward population aging poses significant challenges for maintaining older adults’ health and well-being, particularly in multicultural urban environments like Singapore. Despite the potential of digital health interventions, older adults face substantial barriers to technology adoption, including complex interfaces and culturally inappropriate content. Existing mobile health apps often fail to integrate physical, nutritional, and mental health components or accommodate the needs of multicultural older adult populations.
+Objective
+To address gaps in mobile app design for older adults and bridge the digital divide, this research aimed to create and evaluate the SingaporeWALK (SGWALK) app, a culturally inclusive digital health solution promoting active aging through community-based interventions among Singapore’s older adults.
+Methods
+The SGWALK app was developed using participatory design methodology involving iterative testing with older adults to ensure appropriateness and usability. The app integrates 3 core components: exergames (Fruit Ninja, Piano Step, and Arctic Punch) aligned with Singapore’s exercise guidelines for older adults, nutrition tracking based on local dietary recommendations, and mental well-being assessment using the Mental Health Continuum–Short Form. Following development, a 4-week pre-post intervention study was conducted with 48 participants (aged 60‐85 y) randomly allocated to 4 conditions: conventional exercise, exergames only, exergames with health coach support, or exergames with peer support. In total, 5 wearable inertial measurement unit sensors captured movement data during weekly 30-minute supervised sessions at community centers. Primary outcomes included changes in physical activity metrics, technology acceptance, and mental well-being measured through pre- and postintervention assessments.
+Results
+The 4-week intervention demonstrated significant improvements across multiple health domains. Physical activity measures showed a 6.5% increase in maximum acceleration (t47=3.82, P<.001), while nutritional tracking revealed steady improvements in healthy eating patterns throughout the intervention period. Mental health assessments indicated that participants classified as “mentally well” consistently outperformed the “moderate” group across physical activity measures. Technology acceptance showed substantial enhancement, with willingness to use health apps increasing from mean 3.18 (SD .79) to mean 3.95 (SD .82; t29=−3.63, P<.001), and perceived ease of use improving from mean 3.01 (SD .70) to mean 3.76 (SD .68; t29=−4.08, P<.001). Additionally, participants developed more efficient movement patterns over time and formed supportive social relationships during the community-based implementation.
+Conclusions
+The SGWALK app shows promise for promoting active aging and reducing technology barriers among Singapore’s older adults. The community-based implementation model, bilingual interface, integrated health monitoring approach, and sensor-based movement tracking offer potential advantages over existing solutions. These findings provide useful insights for researchers and practitioners developing digital health interventions for older adult populations in multicultural urban settings.
+ER  - 
+
+TY  - JOUR
+T1  - An effective data dissemination method in WAIC networks using enhanced CTC
+AU  - Cheng, Tao
+AU  - Li, Shining
+AU  - Dang, Weiwei
+AU  - Pan, Yan
+JO  - Computer Networks
+VL  - 269
+SP  - 111399
+PY  - 2025
+DA  - 2025/09/01/
+SN  - 1389-1286
+DO  - https://doi.org/10.1016/j.comnet.2025.111399
+UR  - https://www.sciencedirect.com/science/article/pii/S1389128625003664
+KW  - Data dissemination
+KW  - Cross-technology communication
+KW  - Wireless Avionics Intra-Communications
+KW  - Heterogeneous IoT networks
+AB  - By introducing wireless technology into aircraft systems, Wireless Avionics Intra-Communication (WAIC) networks aim to enhance the efficiency and flexibility of onboard operations. Rather than replacing traditional wired systems, WAIC enables the seamless coexistence of heterogeneous wireless nodes to address diverse application requirements, with a particular focus on efficient network management and time-critical data transmission. This paper proposes an effective data dissemination method leveraging cross-technology communication (CTC) to achieve direct data delivery from high-speed gateways to multi-hop field nodes in coexisting hybrid WAIC subnets. The proposed model relies on the efficiency of CTC and its effective transmission capability in multi-hop networks. We introduce an optimized signal emulation method inspired by power-domain non-orthogonal multiple access (PD-NOMA) in 5G, which superimposes multiple signals to improve emulation accuracy from 802.11g to 802.15.4. We also develop a multi-hop CTC link quality evaluation model, providing a comprehensive analysis of reception performance across varying hop counts. Based on these advancements, we design a coordinated data dissemination method that exploits the high-gain propagation and direct communication capabilities of CTC, significantly reducing the latency of multi-hop relaying. Extensive experimental results demonstrate the effectiveness of the proposed hybrid model. In a typical setting, it achieves a 3.18× reduction in the maximum network dissemination delay and a 2.83× decrease in the average dissemination delay, compared to traditional hop-by-hop transmissions.
+ER  - 
+
+TY  - JOUR
+T1  - Physics-constrained neural networks as multi-material Riemann solvers for compressible two-gas simulations
+AU  - Xu, Liang
+AU  - Liu, Ziyan
+AU  - Feng, Yiwei
+AU  - Liu, Tiegang
+JO  - Journal of Computational Science
+VL  - 78
+SP  - 102261
+PY  - 2024
+DA  - 2024/06/01/
+SN  - 1877-7503
+DO  - https://doi.org/10.1016/j.jocs.2024.102261
+UR  - https://www.sciencedirect.com/science/article/pii/S1877750324000541
+KW  - Compressible two-gas flows
+KW  - Multi-material Riemann problem
+KW  - Riemann solver
+KW  - Neural networks
+KW  - Physical constraints
+KW  - Practical ghost fluid method
+AB  - The Riemann solver is crucial in compressible multi-material simulations as it helps predict the behavior of interfacial waves and the interaction between materials. However, the difference of material parameters and the complexity of interface discontinuity mechanisms may lead to difficulties in modeling the coupling effects of multi-material flows under extreme conditions. In this work, we focus on the solution strategy that combines the machine learning with physical constraints for multi-material Riemann problem, as well as its applications in compressible two-gas flows. A neural network architecture is designed to make it suitable for solving the interfacial velocity of multi-material Riemann problem. By means of the construction of physical constraints, the output of neural networks faithfully represents the physical behavior, and the advantages in training convergence and accuracy are obvious for networks with fewer neurons. In addition, a transformation of input data from unbounded domain to bounded domain is proposed, which is capable of improving the applicability of neural networks. Such neural network surrogate model is relatively simple and conveniently applied to the practical ghost fluid method (PGFM), in which only the interfacial velocity solution of Riemann problem is required to define interface conditions. Several typical problems are selected to test the performance of the physics-constrained neural network model. If the offline surrogate model is embedded in the PGFM, the results indicate that it enables an effective implementation for simulating various two-gas flows with a wide range of applications.
+ER  - 
+
+TY  - CHAP
+T1  - Contents
+A2  - Basak, Subhash C.
+A2  - Vračko, Marjan
+BT  - Big Data Analytics in Chemoinformatics and Bioinformatics
+PB  - Elsevier
+SP  - v
+EP  - xiii
+PY  - 2023
+DA  - 2023/01/01/
+SN  - 978-0-323-85713-0
+DO  - https://doi.org/10.1016/B978-0-323-85713-0.00036-0
+UR  - https://www.sciencedirect.com/science/article/pii/B9780323857130000360
+ER  - 
+
+TY  - JOUR
+T1  - Digital twins in condition-based maintenance apps: A case study for train axle bearings
+AU  - CRESPO MARQUEZ, Adolfo
+AU  - MARCOS ALBERCA, José Antonio
+AU  - GUILLÉN LÓPEZ, Antonio J.
+AU  - DE LA FUENTE CARMONA, Antonio
+JO  - Computers in Industry
+VL  - 151
+SP  - 103980
+PY  - 2023
+DA  - 2023/10/01/
+SN  - 0166-3615
+DO  - https://doi.org/10.1016/j.compind.2023.103980
+UR  - https://www.sciencedirect.com/science/article/pii/S0166361523001306
+KW  - Digital Twin
+KW  - DT Functionality
+KW  - DT Features
+KW  - CBM Apps
+AB  - Digital Twins (DTs) are gaining popularity in the context of the fourth industrial revolution to replicate physical equipment and systems in the digital world. DTs promise increased productivity and sustainable performance by integrating data, models, and decision-support systems. However, before realizing the potential benefits of DTs for maintenance management, several challenges need to be addressed, including a lack of conceptual basis, functional description, and established requirements. Hence, the paper presents, in a practical manner, how to cover this gap in digital configurations for maintenance management, designed to benefit of DTs. The scope of the paper includes the design and implementation of an innovative condition-based maintenance application (CBM App) based on a DT of train axle bearings, and uses a generic framework for digital maintenance management for the functional description of the DT within the CBM App. The paper provides details of the models and algorithms used to build the DT and ensures that recommended features are fulfilled. To test the DT's effectiveness and robustness, the design and framework are implemented in real CBM applications of TALGO, a high-speed train manufacturer. These tools are deemed helpful for easing DT implementation within the CBM App and can be replicated in other operational contexts.
+ER  - 
+
+TY  - JOUR
+T1  - Deformation measurement in the presence of discontinuities with digital image correlation: A review
+AU  - Hassan, Ghulam Mubashar
+JO  - Optics and Lasers in Engineering
+VL  - 137
+SP  - 106394
+PY  - 2021
+DA  - 2021/02/01/
+SN  - 0143-8166
+DO  - https://doi.org/10.1016/j.optlaseng.2020.106394
+UR  - https://www.sciencedirect.com/science/article/pii/S0143816620309830
+KW  - Digital image correlation
+KW  - Review
+KW  - Discontinuities
+KW  - Cracks
+KW  - DIC
+AB  - Digital Image Correlation (DIC) is the heart of the remote deformation measurement techniques using images. It is applied to many different applications from medical imaging to engineering problems for measuring deformation remotely with high accuracy. Whereas it is highly successful in measuring continuous deformation, it has severe limitation of failure in measuring discontinuous deformation. Most of the real world problems contains discontinuous deformation and this makes the DIC application restricted to lab environment only. This study presents the first comprehensive literature review on remote deformation measurement in the presence of discontinuities using images. Different methodologies to overcome the limitation of DIC are analysed and categorized systematically. Finally, based on the reviewed literature, a broader outlook and possible future research directions in this area of research are presented.
+ER  - 
+
+TY  - JOUR
+T1  - GFII: A new index to identify geological features during shield tunnelling
+AU  - Yan, Tao
+AU  - Shen, Shui-Long
+AU  - Zhou, Annan
+JO  - Tunnelling and Underground Space Technology
+VL  - 142
+SP  - 105440
+PY  - 2023
+DA  - 2023/12/01/
+SN  - 0886-7798
+DO  - https://doi.org/10.1016/j.tust.2023.105440
+UR  - https://www.sciencedirect.com/science/article/pii/S0886779823004601
+KW  - Disc cutter wear
+KW  - Geological feature
+KW  - Identification index
+KW  - Shield parameters
+KW  - Weighting method
+AB  - Geological features play an essential role in ensuring the safety and enhancing the construction efficiency of shield tunnelling. However, owing to the concealed nature of the excavation environment, these features remain unobservable. Relying on a single shield parameter is insufficient to determine these geological features owing to the lack of detailed geological data. Consequently, a novel index, called geological feature identification index (GFII), has been introduced. This index incorporates shield parameters and employs various weighting techniques. First, the forces exerted on the shield machine throughout the tunnelling process are analysed. The shield parameters obtained from field recordings and their corresponding weights, which are affected by geological features, are evaluated using different weighting techniques. Subsequently, the GFII is used to assign index value to the geological conditions based on their resistance to the tunnelling procedure. The results reveal that both cutterhead torque and shield thrust weights are profoundly influenced by various geological features. Notably, the entropy-weighted GFII shows superior performance, evidencing a minimal overlap rate (19.4%) for hard rock. Thus, GFII can better represent the geological features compared to the fuzzy C-means algorithm classification and other existing indices. Furthermore, any pronounced fluctuation in the GFII may indicate the severity of the wear conditions of disc cutters. Therefore, GFII can assist engineers in planning shield maintenance schedules.
+ER  - 
+
+TY  - JOUR
+T1  - TorchSISSO: A PyTorch-based implementation of the sure independence screening and sparsifying operator for efficient and interpretable model discovery
+AU  - Muthyala, Madhav
+AU  - Sorourifar, Farshud
+AU  - Paulson, Joel A.
+JO  - Digital Chemical Engineering
+VL  - 13
+SP  - 100198
+PY  - 2024
+DA  - 2024/12/01/
+SN  - 2772-5081
+DO  - https://doi.org/10.1016/j.dche.2024.100198
+UR  - https://www.sciencedirect.com/science/article/pii/S2772508124000607
+KW  - Symbolic regression
+KW  - Interpretable machine learning
+KW  - Sparsity
+AB  - Symbolic regression (SR) is a powerful machine learning approach that searches for both the structure and parameters of algebraic models, offering interpretable and compact representations of complex data. Unlike traditional regression methods, SR explores progressively complex feature spaces, which can uncover simple models that generalize well, even from small datasets. Among SR algorithms, the Sure Independence Screening and Sparsifying Operator (SISSO) has proven particularly effective in the natural sciences, helping to rediscover fundamental physical laws as well as discover new interpretable equations for materials property modeling. However, its widespread adoption has been limited by performance inefficiencies and the challenges posed by its FORTRAN-based implementation, especially in modern computing environments. In this work, we introduce TorchSISSO, a native Python implementation built in the PyTorch framework. TorchSISSO leverages GPU acceleration, easy integration, and extensibility, offering a significant speed-up and improved accuracy over the original. We demonstrate that TorchSISSO matches or exceeds the performance of the original SISSO across a range of tasks, while dramatically reducing computational time and improving accessibility for broader scientific applications.
+ER  - 
+
+TY  - JOUR
+T1  - Context Encoding Deep Neural Network Driven Spectral Domain 3D-Optical Coherence Tomography Imaging in Purtscher Retinopathy Diagnosis
+AU  - Chelladurai, Anand Deva Durai
+AU  - Jebaseeli, Theena Jemima
+AU  - Alqahtani, Omar
+AU  - Balaji, Prasanalakshmi
+AU  - Simon Christopher, Jeniffer John
+JO  - Computers, Materials and Continua
+VL  - 84
+IS  - 1
+SP  - 1101
+EP  - 1122
+PY  - 2025
+DA  - 2025/06/09/
+SN  - 1546-2218
+DO  - https://doi.org/10.32604/cmc.2025.062278
+UR  - https://www.sciencedirect.com/science/article/pii/S1546221825005041
+KW  - Optical coherence tomography
+KW  - OCT
+KW  - retina
+KW  - segmentation
+KW  - purtscher retinopathy
+AB  - Optical Coherence Tomography (OCT) provides cross-sectional and three-dimensional reconstructions of the target tissue, allowing precise imaging and quantitative analysis of individual retinal layers. These images, based on optical inhomogeneities, reveal intricate cellular structures and are vital for tasks like retinal segmentation. The proposed study uses OCT images to identify significant differences in peripapillary retinal nerve fiber layer thickness. Incorporating spectral-domain analysis of OCT images significantly enhances the evaluation of Purtcher Retinopathy. To streamline this process, the study introduces a Context Encoding Deep Neural Network (CEDNN), which eliminates the time-consuming manual segmentation process while improving the accuracy of retinal layer thickness measurements. Despite the excellent performance of deep learning-based Convolutional Neural Networks (CNNs) in multiclass ocular fluid segmentation and lesion identification, certain challenges remain. Specifically, segmentation accuracy declines in regions with very tiny patches of subretinal fluid, often due to limited training data. The proposed CEDNN addresses these limitations by reducing processing time and enhancing accuracy. The approach incorporates advanced diffusion techniques in the 2D segmentation process using a gradient convergence field that accounts for the anisotropic nature of image features. Experimental results on public datasets and clinical OCT images demonstrate that the CEDNN approach achieves remarkable performance, with an accuracy of 99.3%, sensitivity of 99.4%, and specificity of 99%. Furthermore, the use of 3D representations of surface data outperforms traditional 2D surface estimates, enhancing segmentation quality. The system also incorporates temporal dimension estimation, making it feasible to forecast rapid disease progression. This advanced approach holds significant potential for improving retinal disease detection and analysis, setting a new benchmark in automated OCT-based diagnostics.
+ER  - 
+
+TY  - JOUR
+T1  - Open Source Evaluatology: An evaluation framework and methodology for open source ecosystems based on evaluatology
+AU  - Han, Fanyu
+AU  - Zhao, Shengyu
+AU  - Wang, Wei
+AU  - Zhou, Aoying
+AU  - Qian, Weining
+AU  - Zhou, Xuan
+AU  - Peng, Jiaheng
+AU  - You, Lan
+AU  - Chen, Yang
+AU  - Xia, Xiaoya
+AU  - Tang, Yenan
+AU  - Yang, Liyun
+AU  - Tian, Chunqi
+JO  - BenchCouncil Transactions on Benchmarks, Standards and Evaluations
+VL  - 4
+IS  - 4
+SP  - 100190
+PY  - 2024
+DA  - 2024/12/01/
+SN  - 2772-4859
+DO  - https://doi.org/10.1016/j.tbench.2025.100190
+UR  - https://www.sciencedirect.com/science/article/pii/S2772485925000031
+KW  - Open source evaluatology
+KW  - Evaluatology
+KW  - Open source ecosystem
+KW  - Evaluation framework
+KW  - Evaluation methodology
+AB  - The open-source ecosystem, as an important component of the modern software industry, has increasingly attracted attention from both academia and industry regarding its evaluation. However, current open-source evaluation methods face several issues, such as inconsistent evaluation standards, lack of theoretical support in the evaluation process, and poor comparability of evaluation results. Guided by the foundational theories of evaluatology, this paper proposes a new interdisciplinary research field, Open Source Evaluatology, and constructs an evaluation theoretical framework and methodology for open-source ecosystems. The main contributions of this paper include: (1) Based on the five axioms of evaluation theory, a theoretical system for Open Source Evaluatology is developed, and the basic concepts, evaluation dimensions, and evaluation standards for the open-source ecosystem are proposed; (2) An evaluation conditions (EC) framework is designed, encompassing five levels: problem definition, task instances, algorithm mechanisms, implementation examples, and supporting systems. A combined evaluation model (EM) based on statistical metrics and network metrics is also introduced; (3) Experimental validation using the GitHub dataset shows that the proposed evaluation framework effectively assesses various features of open-source projects, developers, and communities, and has been verified in multiple practical application scenarios. The research demonstrates that Open Source Evaluatology provides a standardized theoretical guide and methodological support for open-source ecosystem evaluation, which can be widely applied in various scenarios, such as open-source project selection, developer evaluation, and community management, and plays a significant role in promoting the healthy and sustainable development of open-source ecosystems.
+ER  - 
+
+TY  - JOUR
+T1  - Prediction of landslide tsunami run-up on a plane beach through feature selected MLP-based model
+AU  - Aydın, Baran
+AU  - Yağuzluk, Savaş
+AU  - Açıkkar, Mustafa
+JO  - Journal of Ocean Engineering and Science
+VL  - 9
+IS  - 3
+SP  - 222
+EP  - 231
+PY  - 2024
+DA  - 2024/06/01/
+SN  - 2468-0133
+DO  - https://doi.org/10.1016/j.joes.2022.05.007
+UR  - https://www.sciencedirect.com/science/article/pii/S2468013322001279
+KW  - Landslide tsunami
+KW  - Maximum run-up
+KW  - Artificial neural networks
+KW  - Feature selection
+AB  - We proposed new prediction models based on multilayer perceptron (MLP) which successfully predict the maximum run-up of landslide-generated tsunami waves and assess the role of parameters affecting it. The input is approximately 55,000 rows of data generated through an analytical solution employing slide’s cross section, initial submergence, vertical thickness, horizontal length, beach slope angle and the maximum run-up itself, along with its occurrence time. The parameters are first ranked through a feature selection algorithm and six models are constructed for a 9,000-row randomly sampled dataset. These MLP-based models led predictions with a minimum Mean Absolute Percentage Error of 1.1% and revealed that vertical slide thickness has the largest impact on the maximum tsunami run-up, whereas beach slope angle has minimal effect. Comparison with existing literature showed the reliability and applicability of the offered models. The methodology introduced here can be suggested as fast and flexible method for prediction of landslide-induced tsunami run-up.
+ER  - 
+
+TY  - JOUR
+T1  - Scalable computation of thermomechanical turbomachinery problems
+AU  - Richardson, Chris N.
+AU  - Sime, Nathan
+AU  - Wells, Garth N.
+JO  - Finite Elements in Analysis and Design
+VL  - 155
+SP  - 32
+EP  - 42
+PY  - 2019
+DA  - 2019/03/01/
+SN  - 0168-874X
+DO  - https://doi.org/10.1016/j.finel.2018.11.002
+UR  - https://www.sciencedirect.com/science/article/pii/S0168874X18303597
+KW  - Finite element analysis
+KW  - Multigrid
+KW  - Parallel computing
+KW  - Thermomechanical modelling
+KW  - Turbomachinery
+AB  - A commonly held view in the turbomachinery community is that finite element methods are not well-suited for very large-scale thermomechanical simulations. We seek to dispel this notion by presenting performance data for a collection of realistic, large-scale thermomechanical simulations. We describe the necessary technology to compute problems with O(107) to O(109) degrees-of-freedom, and emphasise what is required to achieve near linear computational complexity with good parallel scaling. Performance data is presented for turbomachinery components with up to 3.3 billion degrees-of-freedom. The software libraries used to perform the simulations are freely available under open source licenses. The performance demonstrated in this work opens up the possibility of system-level thermomechanical modelling, and lays the foundation for further research into high-performance formulations for even larger problems and for other physical processes, such as contact, that are important in turbomachinery analysis.
+ER  - 
+
+TY  - JOUR
+T1  - Assessing the spatio-temporal impacts of digital economy drivers on carbon emission intensity: An interactive geographically and temporally weighted regression framework
+AU  - Dai, Huiqing
+AU  - Hu, Luanyun
+AU  - Zhu, Xiaoye
+AU  - Zhang, Panyue
+AU  - Wang, Yuwei
+AU  - Guo, Xiaoling
+JO  - Environmental and Sustainability Indicators
+VL  - 29
+SP  - 101104
+PY  - 2026
+DA  - 2026/02/01/
+SN  - 2665-9727
+DO  - https://doi.org/10.1016/j.indic.2025.101104
+UR  - https://www.sciencedirect.com/science/article/pii/S2665972725005252
+KW  - Digital economy
+KW  - Carbon emission intensity
+KW  - Interactive geographically and temporally weighted regression
+KW  - Spatio-temporal interaction effect
+KW  - Climate change
+KW  - Sustainable development goals
+AB  - This study aims to precisely quantify the spatio-temporal impacts of specific digital economy (DE) drivers and their interactions on carbon emission intensity (CEI) across China. Utilizing a panel dataset from 30 Chinese provinces (2011–2022), this study first constructs a comprehensive composite digital economy index. The core of the methodology is a novel interactive geographically and temporally weighted regression model, which integrates interaction factors identified by the optimal parameter geographical detector into the geographically and temporally weighted regression model. The results indicate that (1) Among DE driving factors, software business revenue and enterprise R&D expenditure intensity exert the strongest explanatory power on CEI. (2) Interactions between DE driving factors augment their individual effects, with the interaction between proportion of digital industry employees and per capita telecommunication business volume exhibiting the strongest explanatory power. (3) The impacts of DE driving factors and their interactions on CEI exhibit pronounced spatial heterogeneity. Interactions between factors induce nonlinear changes in their individual effects, mainly reflected in the direction, intensity, and spatial scope of their impacts on CEI. These findings provide critical and actionable insights for designing regionally differentiated policies, enabling policymakers to harness the synergistic potential of the digital economy for targeted carbon mitigation, thereby supporting the achievement of China's “Dual Carbon” goals.
+ER  - 
+
+TY  - JOUR
+T1  - Fostering the Creative Development of Computer Science Students in Programming and Interaction Design
+AU  - Ferreira, Deller James
+JO  - Procedia Computer Science
+VL  - 18
+SP  - 1446
+EP  - 1455
+PY  - 2013
+DA  - 2013/01/01/
+T2  - 2013 International Conference on Computational Science
+SN  - 1877-0509
+DO  - https://doi.org/10.1016/j.procs.2013.05.312
+UR  - https://www.sciencedirect.com/science/article/pii/S1877050913004559
+KW  - Creativity
+KW  - Programming
+KW  - Interaction design
+AB  - This study explores the enhancement of creativity in undergraduate students studying computer science. We assume that everybody has creative potential. As a teacher, we can explicitly encourage creative thinking, providing space to let students collaboratively discover and explore their creativity. This paper presents a dialogical framework to help the teacher fostering creativity among students of computer science in programming and interaction design. The framework presented here involves underlying dialogic processes from seven collaborative and creative dimensions that allow students to develop creativity. The use of the pedagogical framework makes it possible to teachers create significant interaction design and computer programming experiences to students, motivating them to activate mental processes underlying creativity. Students can simultaneously activate two or more ideas, images, or thoughts and have them interact, prompt thought experiments, change cognitive perspectives, raise new points of view, and risk category mistakes.
+ER  - 
+
+TY  - JOUR
+T1  - Attributes of IT certifications aligned to organizations’ needs
+AU  - Mussa, Munir de Sá
+AU  - Cordeiro, Renata Gomes
+AU  - Da Hora, Henrique
+JO  - Journal of Modelling in Management
+VL  - 16
+IS  - 2
+SP  - 506
+EP  - 526
+PY  - 2020
+DA  - 2020/09/14/
+SN  - 1746-5664
+DO  - https://doi.org/10.1108/JM2-02-2019-0031
+UR  - https://www.sciencedirect.com/science/article/pii/S1746566420000530
+KW  - Information systems
+KW  - Management information systems
+KW  - Computing
+KW  - ITIL
+KW  - CobiT
+KW  - Certifications
+KW  - Information technology
+AB  - Purpose
+An area of information technology (IT) in organizations is required to manage resources efficiently. For this, IT certifications are adopted by companies and sought by professionals. However, these have many requirements and to identify which are paramount to the performance of their activities and/or are much more important to IT managers is not a trivial task. The purpose of this study is to identify how the processes of the Information Technology Infrastructure Library (ITIL) v3 and Control Objectives for Information and Related Technology (CobiT) 5 certifications are analyzed by IT managers. Regarding the knowledge of professionals about the processes, which are more important, less important or indifferent in the manager’s view.
+Design/methodology/approach
+A survey is carried out with IT managers using questions elaborated according to the Kano model in which the processes of the analyzed certifications are related to classify according to the proposed model.
+Findings
+Of the 64 analyzed processes, 20 CobiT processes and 13 ITIL processes were classified as must-be requirements. Another 17 CobiT processes and 9 ITIL processes were classified as one-dimensional and 5 ITIL processes are present in more than one relationship with CobiT processes and, depending on the relationship, they were classified as must-be or one-dimensional requirements.
+Originality/value
+It is concluded that this study contributes in the discussion of the importance of the ITIL and CobiT implementations and analyzes the relevance of ITIL and CobiT certification processes in the view of IT managers, providing useful information for the professionals in terms of prioritization of the processes expected by the managers.
+ER  - 
+
+TY  - JOUR
+T1  - MISA++: A standardized interface for automated bioimage analysis
+AU  - Gerst, Ruman
+AU  - Medyukhina, Anna
+AU  - Figge, Marc Thilo
+JO  - SoftwareX
+VL  - 11
+SP  - 100405
+PY  - 2020
+DA  - 2020/01/01/
+SN  - 2352-7110
+DO  - https://doi.org/10.1016/j.softx.2020.100405
+UR  - https://www.sciencedirect.com/science/article/pii/S2352711019302808
+KW  - Image processing
+KW  - Parallelization
+KW  - Application integration
+KW  - Light-sheet fluorescence microscopy
+KW  - Big volume image data
+AB  - Modern imaging techniques, such as lightsheet fluorescence microscopy (LSFM), allow the capture of whole organs in three spatial dimensions. The analysis of these big volume image data requires a combination of user-friendly and highly efficient tools. We here present MISA++, an image analysis framework that allows easy integration of custom high-performance C++ tools into third-party applications via standardized components for parallelization, data and parameter handling, command line interface, and communication with third-party applications. We demonstrate its capabilities by implementing a plugin for ImageJ that provides a graphical user interface for any application built with our framework, and a high-performance re-implementation of our Python-based algorithm to segment glomeruli in LSFM images of whole murine kidneys.
+ER  - 
+
+TY  - JOUR
+T1  - Toward standardised analytics for LLM-based tutoring: the CxAPI profile
+AU  - Houssam, Ilyass
+AU  - Chiba, Zouhair
+AU  - Miyara, Mounia
+JO  - Procedia Computer Science
+VL  - 294
+SP  - 35
+EP  - 42
+PY  - 2026
+DA  - 2026/01/01/
+T2  - 17th International Conference on Emerging Ubiquitous Systems and Pervasive Networks/16th International Conference on Current and Future Trends of Information and Communication Technologies in Healthcare
+SN  - 1877-0509
+DO  - https://doi.org/10.1016/j.procs.2026.10.448
+UR  - https://www.sciencedirect.com/science/article/pii/S1877050926041104
+KW  - xAPI
+KW  - learning analytics
+KW  - intelligent tutoring systems
+KW  - conversational AI
+KW  - retrieval-augmented generation
+KW  - educational data interoperability
+AB  - Intelligent tutoring systems built on large language models (LLMs) increasingly teach through open dialogue, yet the analytics layer beneath them still records learning as content-consumption. Standard implementations of the Experience API (xAPI) capture launches, attempts, and completions; the tutoring conversation itself, where scaffolding, misconceptions, and the grounding of AI-generated answers actually occur, collapses into opaque payloads that cannot be compared across systems. This paper introduces CxAPI, an xAPI profile for LLM-based tutoring. We first identify five concrete mismatches between standard xAPI and conversational tutoring, then use them to derive a vocabulary of nineteen verbs across five pedagogically motivated categories (session, dialogue, assessment, cognitive, and system) together with ten context extensions encoding Bloom level, retrieval provenance, scaffolding depth, misconception type, and refusal. The distinguishing element is the system category, which makes the retrieval grounding and refusal of AI tutors first-class, auditable events; to our knowledge, no prior xAPI profile records this signal. We specify the statement shape, give a complete worked example that translates a short tutoring dialogue into conformant statements, and describe a reference platform in which the profile is emitted end to end across a multi-agent pipeline coupled to a retrieval layer. The profile guarantees syntactic conformance with any xAPI Learning Record Store; semantic interoperability with existing tools is presented as a design goal, not a demonstrated result. The work is a proof of concept, and validation across authentic tutoring contexts is under way.
+ER  - 
+
+TY  - JOUR
+T1  - How to enable human-centric collaboration in social product development paradigm: A practical and theoretical exploration
+AU  - Bao, Yuguang
+AU  - Ming, Xinguo
+AU  - Chen, Zhihua
+AU  - Zhou, Tongtong
+AU  - Zhang, Xianyu
+JO  - Computers & Industrial Engineering
+VL  - 198
+SP  - 110632
+PY  - 2024
+DA  - 2024/12/01/
+SN  - 0360-8352
+DO  - https://doi.org/10.1016/j.cie.2024.110632
+UR  - https://www.sciencedirect.com/science/article/pii/S036083522400754X
+KW  - Social product development
+KW  - Human-centric collaboration
+KW  - Descriptive model of collaboration
+KW  - Collaborative engineering
+KW  - Cooperative inquiry
+KW  - Industry 5.0
+AB  - Since 2012, social product development (SPD) has emerged as a potential paradigm for new product development (NPD). However, the emerging SPD practices are difficult to remain and promote after their early success. The lack of sustainable human-centric collaborative settings will hinder the release of crowd-based collective intelligence in NPD. Currently, the core mechanisms of human-centric collaboration (HCC) in SPD are not clear. To narrow the gap between theory and practice, a two-way empirical study is conducted through an in-deep industrial practice investigation and theory-oriented research based on cooperative inquiry. An extreme case of a famous automotive company is sampled as the object of the cooperative inquiry. The proposed theoretical models are verified by two real SPD pilot projects. Inspired by the discipline of Collaborative Engineering, this study explores the HCC issues and it core mechanisms in the context of SPD. Two novel foundation theoretical models are developed to address the focused scientific problem and engineering challenge. A bottom-up model is developed to structurally elicit the HCC requirements and develop reasonable information modules for specific HCC work practices. A top-down model is developed to improve the manageability and reusability of the learnable experience from historical HCC work practices for better business-technology-system alignment. This study put forward novel theoretical models for designing and deploying collaborative work practices for HCC in SPD. A classification-based Descriptive Model of Collaboration (DMoC) is proposed, which is domain-agnostic and customized for SPD requirements. Our model inherits and outperforms in modelling capability than five other proven modelling approaches.
+ER  - 
+
+TY  - JOUR
+T1  - Selecting a Dynamic Simulation Modeling Method for Health Care Delivery Research—Part 2: Report of the ISPOR Dynamic Simulation Modeling Emerging Good Practices Task Force
+AU  - Marshall, Deborah A.
+AU  - Burgos-Liz, Lina
+AU  - IJzerman, Maarten J.
+AU  - Crown, William
+AU  - Padula, William V.
+AU  - Wong, Peter K.
+AU  - Pasupathy, Kalyan S.
+AU  - Higashi, Mitchell K.
+AU  - Osgood, Nathaniel D.
+JO  - Value in Health
+VL  - 18
+IS  - 2
+SP  - 147
+EP  - 160
+PY  - 2015
+DA  - 2015/03/01/
+SN  - 1098-3015
+DO  - https://doi.org/10.1016/j.jval.2015.01.006
+UR  - https://www.sciencedirect.com/science/article/pii/S1098301515000157
+KW  - decision making
+KW  - dynamic simulation modeling
+KW  - health care delivery
+KW  - methods
+AB  - In a previous report, the ISPOR Task Force on Dynamic Simulation Modeling Applications in Health Care Delivery Research Emerging Good Practices introduced the fundamentals of dynamic simulation modeling and identified the types of health care delivery problems for which dynamic simulation modeling can be used more effectively than other modeling methods. The hierarchical relationship between the health care delivery system, providers, patients, and other stakeholders exhibits a level of complexity that ought to be captured using dynamic simulation modeling methods. As a tool to help researchers decide whether dynamic simulation modeling is an appropriate method for modeling the effects of an intervention on a health care system, we presented the System, Interactions, Multilevel, Understanding, Loops, Agents, Time, Emergence (SIMULATE) checklist consisting of eight elements. This report builds on the previous work, systematically comparing each of the three most commonly used dynamic simulation modeling methods—system dynamics, discrete-event simulation, and agent-based modeling. We review criteria for selecting the most suitable method depending on 1) the purpose—type of problem and research questions being investigated, 2) the object—scope of the model, and 3) the method to model the object to achieve the purpose. Finally, we provide guidance for emerging good practices for dynamic simulation modeling in the health sector, covering all aspects, from the engagement of decision makers in the model design through model maintenance and upkeep. We conclude by providing some recommendations about the application of these methods to add value to informed decision making, with an emphasis on stakeholder engagement, starting with the problem definition. Finally, we identify areas in which further methodological development will likely occur given the growing “volume, velocity and variety” and availability of “big data” to provide empirical evidence and techniques such as machine learning for parameter estimation in dynamic simulation models. Upon reviewing this report in addition to using the SIMULATE checklist, the readers should be able to identify whether dynamic simulation modeling methods are appropriate to address the problem at hand and to recognize the differences of these methods from those of other, more traditional modeling approaches such as Markov models and decision trees. This report provides an overview of these modeling methods and examples of health care system problems in which such methods have been useful. The primary aim of the report was to aid decisions as to whether these simulation methods are appropriate to address specific health systems problems. The report directs readers to other resources for further education on these individual modeling methods for system interventions in the emerging field of health care delivery science and implementation.
+ER  - 
+
+TY  - JOUR
+T1  - Mixed preferential attachment model: Homophily and minorities in social networks
+AU  - Avin, Chen
+AU  - Daltrophe, Hadassa
+AU  - Keller, Barbara
+AU  - Lotker, Zvi
+AU  - Mathieu, Claire
+AU  - Peleg, David
+AU  - Pignolet, Yvonne-Anne
+JO  - Physica A: Statistical Mechanics and its Applications
+VL  - 555
+SP  - 124723
+PY  - 2020
+DA  - 2020/10/01/
+SN  - 0378-4371
+DO  - https://doi.org/10.1016/j.physa.2020.124723
+UR  - https://www.sciencedirect.com/science/article/pii/S0378437120303617
+KW  - Homophily
+KW  - Preferential attachment
+KW  - Social networks
+KW  - Power law
+KW  - Minority–majority
+AB  - Individuals in social networks tend to exhibit homophily in their social ties, namely, they prefer bonding with others of the same social group (e.g., the same nationality, gender, socio-economic background, etc.). To formalize this phenomenon in the context of an evolving social network, we consider a mixed preferential attachment (MPA), bi-populated, network model. In this model each of the two social groups has a certain level of bias applied by its members toward other group members, ranging form homophily (affinity toward the same) to heterophily (affinity toward the different). Thus, the MPA model supports the following three simple and well-accepted observations on human behavior related to forming networks: (i) the “rich get richer” mechanism, (ii) heterogeneity and a resulting minority–majority partition, and (iii) selection bias between groups. The main contribution of this paper is to propose a model for the evolution of a social network under these three assumptions and analyze its behavior. We show that the suggested mixed preferential attachment model exhibits, for each population, a (possibly different) power law degree distribution, i.e., a distribution where the fraction of nodes with degree k is proportional to k−β (note that β may be different for each group, as a function of the bias level and the minority–majority partition). We believe that this model may contribute to a better understanding of the forces that shape the groups and communities of our society.
+ER  - 
+
+TY  - JOUR
+T1  - Digital twin-driven staged error prediction and compensation framework for the whole process of robotic machining
+AU  - Zhang, Teng
+AU  - Peng, Fangyu
+AU  - Yang, Zhao
+AU  - Tang, Xiaowei
+AU  - Yuan, Jiangmiao
+AU  - Yan, Rong
+JO  - Journal of Manufacturing Systems
+VL  - 83
+SP  - 252
+EP  - 283
+PY  - 2025
+DA  - 2025/12/01/
+SN  - 0278-6125
+DO  - https://doi.org/10.1016/j.jmsy.2025.09.009
+UR  - https://www.sciencedirect.com/science/article/pii/S0278612525002365
+KW  - Robotic machining
+KW  - Error prediction and compensation
+KW  - Staged strategies
+KW  - Digital twins
+AB  - Robotic machining has become another important machining paradigm after CNC machine tools. However, robot error has always been an important constraint in its progress towards high quality demand scenarios due to characteristics such as weak rigidity and pose dependence. Numerous scholars have carried out rich work around errors in robotic machining systems, and these studies have achieved excellent results in robot localization, trajectory continuous motion, and machining operations. However, due to the complexity of the robot machining system, the robot error has differentiated performance at different stages, and it is difficult to guarantee the global accuracy of the robot by focusing on and controlling a certain kind of error in a discrete manner. For this reason, a digital twin-driven staged error prediction and compensation framework for the whole robot machining process is constructed. In this framework, the whole process of robot machining is divided into three stages with significant differences: point planning, trajectory planning and material removal. And the error prediction function block in each stage is constructed for the error characteristics (distribution skew, error step, spatial-temporal coupling). For error compensation, a staged error compensation strategy is constructed from three aspects: offline point position, robot body and external three-axis platform, respectively. The constructed system was case-validated in the robotic machining of curved parts. All stages of the error prediction models show high prediction accuracy, and the excellent performance of the staged prediction models is verified by comparing with the classical prediction models. For the error compensation, the designed system is utilized to ensure that the robotic machining system provides a double guarantee on the robot end and the machining quality, the point position absolute error is controlled at 0.109 mm, the orientation error is controlled at 0.028°, the trajectory position error is controlled at 0.067 mm, the orientation error is controlled at 0.031°, and the final part machining error is controlled at 0.036 mm, which is almost approximates the repeatable positioning accuracy of the robot. The proposed framework realizes the system-level sensing and control of the robot machining system error, and provides a unified system framework for the subsequent research of related unit methods, which is conducive to promoting the development of robot machining to high-quality requirement scenarios.
+ER  - 
+
+TY  - CHAP
+T1  - Index
+A2  - D’Auria, Francesco
+A2  - Hassan, Yassin A.
+BT  - Handbook on Thermal Hydraulics in Water-Cooled Nuclear Reactors (Second Edition)
+PB  - Woodhead Publishing
+SP  - 853
+EP  - 891
+PY  - 2024
+DA  - 2024/01/01/
+T2  - Woodhead Publishing Series in Energy
+SN  - 978-0-323-85606-5
+DO  - https://doi.org/10.1016/B978-0-323-85606-5.00005-2
+UR  - https://www.sciencedirect.com/science/article/pii/B9780323856065000052
+ER  - 
+
+TY  - JOUR
+T1  - MicroFEA 1.0 — A software package for Finite Element Analysis of functionally graded materials
+AU  - Medeiros, Marcelo S.
+AU  - Parente, Evandro
+JO  - SoftwareX
+VL  - 11
+SP  - 100481
+PY  - 2020
+DA  - 2020/01/01/
+SN  - 2352-7110
+DO  - https://doi.org/10.1016/j.softx.2020.100481
+UR  - https://www.sciencedirect.com/science/article/pii/S2352711019302481
+KW  - FGM
+KW  - Finite Element Analysis
+KW  - Micromechanics
+KW  - UMAT
+AB  - Functionally Graded Materials (FGM) are a class of advanced composites with a gradual and continuously varying microstructural composition. This paper presents MicroFEA 1.0, which is a software package developed to help overcoming the challenges of designing and analyzing FGM structures. It provides capabilities to fit FGM experimental data to B-Spline curves and to analyze composite materials using mean-field micromechanics homogenization techniques. The package is composed of MATLAB scripts and Fortran subroutines intended for Finite Element Analysis (FEA) using Abaqus. The Abaqus user-material subroutines (UMATs) are designed to work with heterogeneous materials at the integration points level, discarding the need for custom-designed elements. Thermomechanical analyses can also be carried out with the help of UTEMPs. This software will provide valuable help for scientists and engineers facing the development of new FGM structural components.
+ER  - 
+
+TY  - JOUR
+T1  - A general quantum circuit for string matching: Unleashing quantum path parallelism
+AU  - Faro, Simone
+AU  - Pavone, Arianna
+AU  - Viola, Caterina
+JO  - Theoretical Computer Science
+VL  - 1080
+SP  - 116059
+PY  - 2026
+DA  - 2026/07/29/
+SN  - 0304-3975
+DO  - https://doi.org/10.1016/j.tcs.2026.116059
+UR  - https://www.sciencedirect.com/science/article/pii/S0304397526003099
+KW  - Quantum computing
+KW  - Text processing
+KW  - Sequence analysis
+AB  - Text searching is a fundamental problem in computer science, and it finds applications in several scientific fields. The string matching problem is the common framework for the class of text searching problems where the objective is to find all, possibly approximate, occurrences of a given pattern of length m within a larger text of length n. This paper introduces the quantum path parallelism approach, that is, a general strategy based on quantum computation, which is easily adapted to a variety of nonstandard text-searching problems. Our method translates a text-searching problem into an automata-based string-recognition problem, associating each possible approximation of the pattern with a different path accepted by the automaton. Under favorable conditions, our algorithm solves an approximate search problem in O(nmlog(n))-time, yielding a quadratic speed-up over classical solutions. In other cases, such a speed-up is achieved only for short patterns, i.e. whenever m=O(log(n)). We show the flexibility of our method, giving explicit adaptations to some specific approximate string matching problems.
+ER  - 
+
+TY  - JOUR
+T1  - Digital measurement of deciduous tooth dimensions in China: A cross-sectional survey
+AU  - Zhang, Tianyi
+AU  - Gao, Xiaoli
+AU  - Huang, Chao
+AU  - Su, Shenping
+AU  - Lin, Xiaoping
+AU  - Yin, Lijun
+AU  - Bi, Qingwei
+AU  - Fan, YongJie
+AU  - Lin, Jiang
+AU  - Wei, Jianming
+AU  - Liu, Yingping
+AU  - Chai, Lin
+AU  - Xu, Mingyan
+AU  - Chen, Xiaotao
+AU  - Zhong, Wenyi
+AU  - Yang, Xianghong
+AU  - Zhang, Qingbin
+AU  - Gao, Jing
+AU  - Wang, Zuomin
+AU  - Liu, Zhiqiang
+JO  - Archives of Oral Biology
+VL  - 163
+SP  - 105941
+PY  - 2024
+DA  - 2024/07/01/
+SN  - 0003-9969
+DO  - https://doi.org/10.1016/j.archoralbio.2024.105941
+UR  - https://www.sciencedirect.com/science/article/pii/S0003996924000621
+KW  - Deciduous tooth
+KW  - China
+KW  - Tooth dimensions
+KW  - Sexual dimorphism
+KW  - Children
+AB  - Objective
+Crown dimensions data of deciduous teeth hold anthropological, forensic, and archaeological value. However, such information remains scarce for the Chinese population. This multi-center study aimed to collect a large sample of deciduous crown data from Chinese children using three-dimensional measurement methods and to analyze their dimensions.
+Design
+A total of 1592 children's deciduous dentition samples were included, and the sample size was distributed according to Northeast, North, East, Northwest, Southwest and South China. Digital dental models were reconstructed from plaster dental models. Independent sample t test, paired t test, principal component analysis (PCA), and factor analysis (FA) were used to analyze the tooth crown dimensions.
+Result
+18,318 deciduous teeth from 1592 children were included. Males exhibited slightly larger values than females. The range of sexual dimorphism percentages for each measurement was as follows: mesiodistal diameter (0.40–2.08), buccolingual diameter (0.13–2.24), and maxillogingival diameter (0.48–3.37). The FA results showed that the main trend of crown dimensions changes was the simultaneous increase or decrease in mesiodistal diameter, buccolingual diameter and maxillogingival diameter in three directions.
+Conclusion
+This is the first large-scale survey of deciduous tooth crown dimensions in China, which supplements the data of deciduous tooth measurement and provides a reference for clinical application.
+ER  - 
+
+TY  - JOUR
+T1  - Implementing learning analytics for learning impact: Taking tools to task
+AU  - Knight, Simon
+AU  - Gibson, Andrew
+AU  - Shibani, Antonette
+JO  - The Internet and Higher Education
+VL  - 45
+SP  - 100729
+PY  - 2020
+DA  - 2020/04/01/
+SN  - 1096-7516
+DO  - https://doi.org/10.1016/j.iheduc.2020.100729
+UR  - https://www.sciencedirect.com/science/article/pii/S1096751620300051
+KW  - Learning analytics
+KW  - Implementation
+KW  - Educational technology
+KW  - Learning design
+AB  - Learning analytics has the potential to impact student learning, at scale. Embedded in that claim are a set of assumptions and tensions around the nature of scale, impact on student learning, and the scope of infrastructure encompassed by ‘learning analytics’ as a socio-technical field. Drawing on our design experience of developing learning analytics and inducting others into its use, we present a model that we have used to address five key challenges we have encountered. In developing this model, we recommend: A focus on impact on learning through augmentation of existing practice; the centrality of tasks in implementing learning analytics for impact on learning; the commensurate centrality of learning in evaluating learning analytics; inclusion of co-design approaches in implementing learning analytics across sites; and an attention to both social and technical infrastructure.
+ER  - 
+
+TY  - JOUR
+T1  - A goal-based, rational and practical design approach for structural weight optimization of naval vessels
+AU  - Aguiari, M.
+AU  - Gaiotti, M.
+AU  - Rizzo, C.M.
+JO  - Ocean Engineering
+VL  - 364
+SP  - 127004
+PY  - 2026
+DA  - 2026/08/30/
+SN  - 0029-8018
+DO  - https://doi.org/10.1016/j.oceaneng.2026.127004
+UR  - https://www.sciencedirect.com/science/article/pii/S0029801826028386
+KW  - Ship structures
+KW  - Scantling
+KW  - Design process
+KW  - Parametric design
+KW  - Rule requirements
+KW  - Topological scantling optimization
+AB  - This paper aims at presenting a scantling design procedure for units whose structural weight minimization is a driving parameter in early design stages, leveraging advantages of modern principles set forth in recent developments of construction rules. Availability of computation resources allows exploiting a brute force optimization approach, although reversing the traditional sequence of scantling checks on hull cross sections, normally progressing from local checks of individual components towards hull girder one. The procedure has evolved after assessing the hull girder response by implementing the Generalized Reduced Gradient optimization algorithm to verify local limit states of individual and grouped structural members. Said sequence is iterated to obtain the best solution among feasible ones only, satisfying limit states both, globally and locally. Noticeably, only rather few scantling variables were identified as actual independent input and systematically varied within their ranges while all other scantling parameters were suitably related one to the others, properly considering problem constraints. Thus, making the whole process very effective as it applies numerical optimization algorithms only where and when essential. The presented test case illustrates underpinning principles and criteria and demonstrate the potential of the newly proposed procedure in early stages of shipbuilding design process.
+ER  - 
+
+TY  - JOUR
+T1  - Anti-SARS-CoV-2 IgG and IgM detection with a GMR based LFIA system
+AU  - Bayin, Qiaoge
+AU  - Huang, Lei
+AU  - Ren, Chunhui
+AU  - Fu, Yusheng
+AU  - Ma, Xing
+AU  - Guo, Jinhong
+JO  - Talanta
+VL  - 227
+SP  - 122207
+PY  - 2021
+DA  - 2021/05/15/
+SN  - 0039-9140
+DO  - https://doi.org/10.1016/j.talanta.2021.122207
+UR  - https://www.sciencedirect.com/science/article/pii/S0039914021001284
+KW  - SARS-CoV-2
+KW  - Antibody testing
+KW  - Superparamagnetic nanoparticle
+KW  - Lateral flow immunoassay
+KW  - Giant magnetoresistance-based sensing system
+AB  - Since December 2019, Severe Acute Respiratory Syndrome Coronavirus 2 (SARS-CoV-2) has caused millions of deaths and seriously threatened the safety of human life; indeed, this situation is worsening and many people are infected with the new coronavirus every day. Therefore, it is very important to understand patients’ degree of infection and infection history through antibody testing. Such information is useful also for the government and hospitals to formulate reasonable prevention policies and treatment plans. In this paper, we develop a lateral flow immunoassay (LFIA) method based on superparamagnetic nanoparticles (SMNPs) and a giant magnetoresistance (GMR) sensing system for the simultaneously quantitative detection of anti-SARS-CoV-2 immunoglobulin M (IgM) and G (IgG). A simple and time-effective co-precipitation method was utilized to prepare the SMNPs, which have good dispersibility and magnetic property, with an average diameter of 68 nm. The Internet of Medical Things-supported GMR could transmit medical data to a smartphone through the Bluetooth protocol, making patient information available for medical staff. The proposed GMR system, based on SMNP-supported LFIA, has an outstanding advantage in cost-effectiveness and time-efficiency, and is easy to operate. We believe that the suggested GMR based LFIA system will be very useful for medical staff to analyze and to preserve as a record of infection in COVID-19 patients.
+ER  - 
+
+TY  - JOUR
+T1  - Experimental study of the effects of ullage height on fire plume centerline temperature with a new virtual origin model
+AU  - Liu, Chunxiang
+AU  - Ding, Long
+AU  - Ji, Jie
+JO  - Process Safety and Environmental Protection
+VL  - 146
+SP  - 961
+EP  - 967
+PY  - 2021
+DA  - 2021/02/01/
+SN  - 0957-5820
+DO  - https://doi.org/10.1016/j.psep.2020.12.025
+UR  - https://www.sciencedirect.com/science/article/pii/S0957582020319522
+KW  - Ullage height
+KW  - Virtual origin
+KW  - Fire plume centerline temperature
+KW  - Pool fire
+KW  - Process safety
+AB  - Investigating the evolution of the fire plume centerline temperature has both fundamental and practical importance to process safety, risk analysis and disaster control. In practice, ullage height (distance between the fuel surface and the container upper rim) is a common boundary condition that affects the burning intensity and the flaming characteristics. In this study, a series of experiments were conducted to reveal the effects of ullage height on the evolution of the heptane fire plume centerline temperature. The tested ullage height was systematically changed from zero to the value at which the flame self-extinguished. Results showed that, as ullage height increased, the fire plume centerline temperature first decreased and then slightly increased. By comparing the model predictions of previous classic models with the tested results, this study proved that previous classic models are not capable in predicting temperature profiles under high ullage height conditions. Based on physical and dimensionless analysis, a new virtual origin model was established to quantify the effects of ullage height on the virtual origin. A more universal plume centerline temperature model, which is capable to predict the centerline temperature profiles with any ullage height conditions, was proposed and validated by literature experimental data.
+ER  - 
+
+TY  - JOUR
+T1  - Geometric optimization of a turbulator in nanofluid flow around a bundle of nuclear reactor fuel rods using the response surface methodology
+AU  - Alsarraf, Jalal
+AU  - Alnaqi, Abdulwahab A.
+AU  - Al-Rashed, Abdullah A.A.A.
+JO  - Annals of Nuclear Energy
+VL  - 220
+SP  - 111504
+PY  - 2025
+DA  - 2025/09/15/
+SN  - 0306-4549
+DO  - https://doi.org/10.1016/j.anucene.2025.111504
+UR  - https://www.sciencedirect.com/science/article/pii/S0306454925003214
+KW  - Nuclear reactor
+KW  - Nanofluid
+KW  - Optimization
+KW  - Sensitivity analysis
+KW  - Machine learning
+AB  - In this paper, a nuclear reactor consisting of a bundle of fuel rods arranged in triangular tubes with nanofluids (NFs) flow is simulated. The flow of alumina-water NFs passes vertically through the fuel rods, where turbulator blades (TRB) are used to enhance heat transfer. The variables considered include the angle and height of the TRBs as well as the diameter of the tubes. The results of these variables were studied in terms of pressure drop (PDP) in the system, heat transfer coefficient (HTC), and the temperature of the outgoing NFs. The simulation was conducted using the FEM, and machine learning was also utilized for better analysis of the results. The RSM was employed for this purpose, and a sensitivity analysis and optimization were carried out. Finally, relationships between the outputs and variables were presented. The results of this study showed that increasing the tube diameter (TUD) leads to an increase in the PDP, while increasing the length of the TRBs causes a reduction in PDP. The change in blade angle (BLA) had a minimal effect on PDP, but the TUD and blade length (BLH) were the two main factors determining the PDP in the reactor. Increasing the TUD led to a significant rise in the outlet fluid temperature (from around 545 to 560 degrees Celsius). Increasing the TUD and TRB length respectively caused a significant and slight increase in the HTC. The change in the angle of the TRBs had a very small effect on the HTC in the reactor. Variations in the parameters of TUD, BLA, and height can change the PDP, outlet fluid temperature, and HTC by 101%, 20.4%, and 3.4%, respectively.
+ER  - 
+
+TY  - JOUR
+T1  - Characterizing a Debris Field Using Digital Mosaicking and CAD Model Superimposition from Underwater Video
+AU  - Vincelli, Jay M.
+AU  - Calakli, Fatih
+AU  - Stone, Michael A.
+AU  - Forrester, Graham E.
+AU  - Jarrell, John D.
+AU  - Mellon, Timothy
+JO  - Photogrammetric Engineering & Remote Sensing
+VL  - 82
+IS  - 3
+SP  - 223
+EP  - 232
+PY  - 2016
+DA  - 2016/03/01/
+SN  - 0099-1112
+DO  - https://doi.org/10.14358/PERS.82.3.223
+UR  - https://www.sciencedirect.com/science/article/pii/S0099111216300659
+AB  - Identifying submerged objects is critical for several disciplines such as marine archaeology and search and rescue. However, identifying objects in underwater searches presents many challenges, particularly if the only data available to analyze is poor-quality video where the videographer did not plan for photogrammetric techniques to be utilized. In this paper, we discuss the use of adaptive sampling of the underwater video to extract sharp still images for stitching and analysis, and creating mosaicked images by identifying and matching local scale-invariant feature transform features using computationally efficient algorithms. Computer aided design models of suspected aircraft components were superimposed, and a feature common in multiple mosaicked images was used to identify a common feature between purported objects to assess goodness of fit. The superimposition method was replicated using landing gear from a reference aircraft and a rope of known dimensions, and favorably compared against the remotely operated vehicle (ROV) analysis results.
+ER  - 
+
+TY  - JOUR
+T1  - Oil distribution and churning losses of gearboxes: Experimental and numerical analysis
+AU  - Mastrone, Marco Nicola
+AU  - Hartono, Erwin Adi
+AU  - Chernoray, Valery
+AU  - Concli, Franco
+JO  - Tribology International
+VL  - 151
+SP  - 106496
+PY  - 2020
+DA  - 2020/11/01/
+SN  - 0301-679X
+DO  - https://doi.org/10.1016/j.triboint.2020.106496
+UR  - https://www.sciencedirect.com/science/article/pii/S0301679X20303297
+KW  - CFD
+KW  - Gears
+KW  - Power losses
+KW  - Churning
+KW  - Efficiency
+KW  - PIV
+KW  - Dynamic mesh
+KW  - Oil flow
+KW  - OpenFOAM®
+AB  - Currently, energy efficiency represents one of the main requisites in mechanical design. Gearboxes play an important role in several industrial applications and, even if they are already characterized by high efficiency, their performance can still be improved, leading to energy saving and the reduction of pollutant emissions. The possibility to investigate different gearbox geometries and operating conditions in the preliminary stages of design represents a clear advantage for engineers and can significantly contribute to the achievement of these objectives. However, analytical formulations that are able to accurately describe gear losses, especially those due to the interaction with the lubricant, are not available or are not accurate enough. Furthermore, the analytical models are typically not suitable for novel gearbox designs. In the present work, a numerical approach based on Computational Fluid Dynamics (CFD) for the prediction of lubricant fluxes and power losses of gearboxes is presented. The presented methodology utilizes a meshing strategy that reduces the computational effort of the simulations and enables parametrical studies. The numerical approach is validated both with torque measurements and data regarding the oil flow obtained by the Particle Image Velocimetry (PIV). Thus, the validation of the numerical approach is performed not only qualitatively with respect to the oil distribution but also quantitatively with respect to the torque and velocity field in the oil sump. Good agreement of the CFD and experimental data was observed for the torque, oil distribution and fine flow details including the vorticial structures and recirculation areas.
+ER  - 
+
+TY  - JOUR
+T1  - Digital inclusive finance and digital innovation in private enterprises
+AU  - Wang, Xue
+AU  - Wang, Hui
+AU  - Song, Lulu
+AU  - Zhang, Feiteng
+JO  - International Review of Economics & Finance
+VL  - 98
+SP  - 103990
+PY  - 2025
+DA  - 2025/03/01/
+SN  - 1059-0560
+DO  - https://doi.org/10.1016/j.iref.2025.103990
+UR  - https://www.sciencedirect.com/science/article/pii/S1059056025001534
+KW  - Digital inclusive finance
+KW  - Digital innovation
+KW  - Private economy
+KW  - Financing constraints
+AB  - This paper empirically examines the impact and mechanisms of digital inclusive finance on the digital innovation in private enterprises. The results indicate that digital inclusive finance significantly improves the digital innovation of private enterprises, and the IT background of executives can strengthen the role of digital inclusive finance in driving digital innovation of private enterprises. The mechanism test shows that digital inclusive finance promotes digital innovation through alleviating resource constraints and promoting industrial upgrading. Heterogeneity analysis reveals that the promotion effect is more pronounced in technology-intensive industries, in regions with low traditional financial development and strong industrial policy support. These findings serve as a valuable supplement to research on the driving forces of digital innovation and provide a reference for exploring the reform direction of financial services targeting the real economy.
+ER  - 
+
+TY  - JOUR
+T1  - Study on the evolution of stress intensity factors during rock crack propagation using ultrafast time-resolved method and machine learning
+AU  - Liu, Guangzu
+AU  - Ma, Xusen
+AU  - Hao, Nai
+AU  - Sun, Tongjie
+AU  - Li, Dejian
+AU  - Li, Yingjun
+AU  - Zhang, Mingyuan
+JO  - Engineering Failure Analysis
+VL  - 196
+SP  - 111097
+PY  - 2026
+DA  - 2026/10/01/
+SN  - 1350-6307
+DO  - https://doi.org/10.1016/j.engfailanal.2026.111097
+UR  - https://www.sciencedirect.com/science/article/pii/S1350630726005728
+KW  - Ultrafast time resolution method
+KW  - Digital image correlation (DIC) technology
+KW  - Stress intensity factor (SIF)
+KW  - Machine learning
+AB  - Accurately locating crack tips during rapid brittle fracture is essential for calculating stress intensity factors (SIFs) via digital image correlation (DIC). However, the extreme speed of rock crack propagation exceeds the capabilities of conventional high-speed photography. To overcome this, we propose an integrated framework combining an ultrafast time-resolved method (15 ps resolution), the RUC-Net convolutional neural network, and DIC. The time-resolved technique captures instantaneous crack tip morphology, while RUC-Net performs pixel-level semantic segmentation to pinpoint the tip location, enabling precise SIF determination.Validation involved testing rock samples with pre-existing cracks inclined at 0°, 15°, 30°, 45°, and 60°. Results demonstrate that increasing the inclination angle decreases Mode I SIF and increases Mode II SIF, driving a failure transition from pure tensile to mixed tensile–shear. Mechanically, larger flaw angles rapidly increase sample strain energy but reduce the overall energy release rate. The energy release rate consistently peaks at initiation, drops sharply, recovers during propagation, and releases rapidly at failure. Finally, post-failure 3D laser scanning revealed that higher inclination angles significantly increase fracture energy but lower the ratio of initial energy release rate to total fracture energy.
+ER  - 
+
+TY  - JOUR
+T1  - New chemical engineering provision: Quality in diversity
+AU  - Brown, David J.
+AU  - Campbell, Grant M.
+AU  - Belton, Daniel J.
+AU  - Cox, Philip W.
+AU  - Garcia-Trinanes, Pablo
+AU  - Tizaoui, Chedly
+JO  - Education for Chemical Engineers
+VL  - 28
+SP  - 30
+EP  - 44
+PY  - 2019
+DA  - 2019/07/01/
+SN  - 1749-7728
+DO  - https://doi.org/10.1016/j.ece.2019.02.002
+UR  - https://www.sciencedirect.com/science/article/pii/S1749772817301112
+KW  - Student recruitment
+KW  - Course content
+KW  - Laboratory provision
+KW  - Software tools
+KW  - Design projects
+KW  - Industry engagement
+KW  - Accreditation
+AB  - Recent growth in chemical engineering student numbers has driven an increase in the number of UK universities offering the subject. The implications of this growth are described, along with the different challenges facing new providers in the UK compared with established departments. The approaches taken by the various new entrants are reviewed, with reference to recruitment strategies, infrastructure, the use of external facilities, and the particular flavours of chemical engineering being offered by the new providers. Information about the differentiating features of the large number of chemical engineering degree courses now available is somewhat indistinct: this should be rectified in the interests both of prospective students and of employers. Dilemmas facing new providers include the need to address the fundamentals of the subject as well as moving into more novel research-led areas; enabling students to develop the competencies to sustain them for a whole career as well as meeting immediate employer needs; and providing sufficient industry understanding when academics may lack substantial industrial experience. The central importance of practical provision and of the design project, and the approaches taken by new providers to deliver these components, are reviewed, together with the role of software tools in chemical engineering education, and measures to facilitate industry input into courses. As long as it is not used prescriptively or to inhibit innovation, the accreditation process provides constructive guidance and leverage for universities developing new chemical engineering programmes.
+ER  - 
+
+TY  - CHAP
+T1  - 5.40 - Machine learning in energy management
+AU  - Hussain, Murtaza
+AU  - Mansoor, Asif
+AU  - Hussain Kazmi, S. Mujtaba
+A2  - Dincer, Ibrahim
+BT  - Comprehensive Energy Systems (Second Edition)
+PB  - Elsevier
+CY  - Oxford
+SP  - 650
+EP  - 687
+PY  - 2025
+DA  - 2025/01/01/
+SN  - 978-0-443-34108-3
+DO  - https://doi.org/10.1016/B978-0-44-313219-3.00191-X
+UR  - https://www.sciencedirect.com/science/article/pii/B978044313219300191X
+KW  - Adaptive control
+KW  - Blockchain
+KW  - Cyber-physical systems
+KW  - Digital twins
+KW  - Energy management
+KW  - Machine learning
+KW  - Predictive maintenance
+KW  - Renewable energy
+KW  - Reinforcement learning
+KW  - Smart grids
+KW  - Sustainability
+KW  - Vehicle-to-grid (V2G)
+AB  - The chapter explores the transformative role of machine learning (ML) in modern energy systems, addressing the complexities of decentralized grids, renewable integration, and dynamic demand management. ML methodologies, including supervised, unsupervized, and reinforcement learning, are examined for their ability to enhance predictive accuracy, optimize real-time operations, and improve grid resilience. Case studies illustrate applications such as solar/wind forecasting, smart grid optimization, predictive maintenance, and demand response, highlighting tangible improvements in efficiency and cost reduction. Challenges like data quality, model interpretability, and cybersecurity are critically analyzed. Emerging trends, including hybrid ML models, digital twins, blockchain-enabled markets, and edge computing, are identified as pivotal for future energy systems. The chapter underscores the synergy between ML and sustainable practices, emphasizing its potential to reduce environmental impact while balancing economic and operational objectives. By integrating interdisciplinary perspectives, this work provides actionable insights for stakeholders navigating the digital transformation of energy management.
+ER  - 
+
+TY  - JOUR
+T1  - Evaluation of seismic performance of novel prefabricated metro station roof-to-wall connection nodes
+AU  - Liu, Zhenghao
+AU  - Ma, Xianfeng
+AU  - Wang, Junjie
+AU  - Lu, Linhai
+AU  - Zhang, Haihua
+AU  - Han, Han
+AU  - Zhou, Dingyi
+AU  - Wang, Weida
+JO  - Journal of Building Engineering
+VL  - 105
+SP  - 112508
+PY  - 2025
+DA  - 2025/07/01/
+SN  - 2352-7102
+DO  - https://doi.org/10.1016/j.jobe.2025.112508
+UR  - https://www.sciencedirect.com/science/article/pii/S2352710225007454
+KW  - Prefabricated metro station structures
+KW  - Connection nodes
+KW  - Quasi-static testing
+KW  - Seismic performance
+KW  - Scaled models
+AB  - To further reduce construction time and costs, minimize construction risks, and mitigate the environmental impacts of prefabricated metro stations, this study proposes a novel connection structure for such stations. In this structure, the enclosure is utilized to participate in the load-bearing of the main structure, uniquely retaining temporary internal concrete support as part of the roof. To investigate the seismic performance of this novel node, three groups of scaled quasi-static model tests were conducted. These tests analyzed and compared the effects of three different connection methods (namely, retaining the first concrete support as part of the roof structure, using a cast-in-place roof structure, and employing a prefabricated roof structure) on the seismic performance of the node. The test results indicate that the primary failure mode of the node is localized compressive failure of the concrete at the connection points between the internal nodes. Compared to cast-in-place and prefabricated roof connections, the novel structure exhibits significant advantages in terms of seismic performance. Retaining the first concrete support and incorporating it as part of the roof enhances the overall integrity and ductility of the node area, thereby improving its seismic performance. This result provides a new perspective for the seismic design and construction of prefabricated metro stations, promoting the application of innovative prefabricated structures in such facilities.
+ER  - 
+
+TY  - JOUR
+T1  - How to conduct integrated risk assessment for chemical industrial park cyber-physical system: risk identification, limitations analysis, and future perspectives
+AU  - Zhao, Yimeng
+AU  - Chen, Guohua
+AU  - Reniers, Genserik
+AU  - Cozzani, Valerio
+JO  - Journal of Loss Prevention in the Process Industries
+VL  - 102
+SP  - 105991
+PY  - 2026
+DA  - 2026/08/01/
+SN  - 0950-4230
+DO  - https://doi.org/10.1016/j.jlp.2026.105991
+UR  - https://www.sciencedirect.com/science/article/pii/S095042302600080X
+KW  - Chemical industrial park cyber-physical systems
+KW  - Integrated risk assessment
+KW  - Risk identification
+KW  - Limitation analysis
+AB  - With the advent of the artificial intelligence (AI) era, the chemical industrial park cyber-physical system (CIPCPS) has been widely regarded as an effective strategy for promoting the intelligent upgrading of traditional chemical industrial parks. However, it is accompanied by both opportunities and challenges. Traditional chemical industry risk assessment methods mainly focus on physical space, thereby overlooking the risks arising from the cyber space. To ensure the safety and security of CIPCPS, this study explores the following questions: (i) What emerging risks is CIPCPS currently facing? (ii) Regarding these risks, what are the current research advancements in assessment methods, and what limitations do they have? (iii) How to conduct an integrated risk assessment for CIPCPS? The results show that current research on CIPCPSs has not yet provided a systematic classification of various risk types and specific risk factors. Gaps are identified in the traditional risk assessment methods, including insufficient multi-source data fusion capabilities, limited algorithmic interpretability, and the failure to consider the unique consequence amplification effect of domino accidents in CIPCPSs. To address these issues, this study classifies the specific risk types and factors through historical accident case analysis. On this basis, an integrated risk evolution framework for CIPCPSs is developed, dividing the process into three phases: Disturbance-System induction, System-Accident evolution, and Accident-System feedback. Finally, four recommendations are proposed to guide the conduct of integrated risk assessment, providing a theoretical basis for future risk management of CIPCPSs.
+ER  - 
+
+TY  - JOUR
+T1  - MatNexus: A comprehensive text mining and analysis suite for materials discovery
+AU  - Zhang, Lei
+AU  - Stricker, Markus
+JO  - SoftwareX
+VL  - 26
+SP  - 101654
+PY  - 2024
+DA  - 2024/05/01/
+SN  - 2352-7110
+DO  - https://doi.org/10.1016/j.softx.2024.101654
+UR  - https://www.sciencedirect.com/science/article/pii/S2352711024000256
+KW  - Machine learning
+KW  - Text mining
+KW  - Word embeddings
+KW  - Scientific papers
+KW  - Material science
+KW  - Electrocatalyst
+AB  - In the evolving landscape of materials science, the exponential growth in scientific publications presents both an opportunity and a challenge. Efficiently extracting valuable insights from this vast volume of literature requires specialized tools that go beyond traditional methods. Here, we introduce MatNexus, a software package designed for the automated collection, processing, and analysis of text from scientific articles in the realm of materials science. MatNexus stands out with its integrated suite of modules, which facilitates the retrieval of scientific articles, processes textual data to uncover latent knowledge, generation of vector representations suitable for machine learning applications, and offers advanced visualization capabilities for these word embeddings. Our tool addresses the critical need for effective and reproducable text mining in materials science, an area marked by increasing complexity and data intensity. By making the exploration of materials more efficient and insightful, as exemplified in our case study on electrocatalysts, MatNexus represents a significant advancement in the field. It offers an end-to-end solution for harnessing the wealth of information available in scientific literature, thus aiding the discovery and innovation process in materials science.
+ER  - 
+
+TY  - JOUR
+T1  - watex: machine learning research in water exploration
+AU  - Kouadio, Kouao Laurent
+AU  - Liu, Jianxin
+AU  - Liu, Rong
+JO  - SoftwareX
+VL  - 22
+SP  - 101367
+PY  - 2023
+DA  - 2023/05/01/
+SN  - 2352-7110
+DO  - https://doi.org/10.1016/j.softx.2023.101367
+UR  - https://www.sciencedirect.com/science/article/pii/S2352711023000638
+KW  - Python, machine learning, algorithms, hydro-geophysics, water
+AB  - Water exploration is a scientific domain mostly devoted to the hydro-geophysics field. For instance, geophysical methods such as direct-current, electromagnetic (EM), and logging are primarily used in companionship with pure hydrogeological techniques to propose the right location for drilling operations and determine the permeability coefficient (k) parameter. Unfortunately, despite this combination, unsuccessful, unsustainable boreholes are persisting and the k parameter collection remains difficult and costly thereby creating a huge loss for funders, geophysical and drilling ventures. watex library brings efficient algorithms and smart approaches to solve these issues. Indeed, the recovery of loss EM signals, the automatic location detection for drilling operations, the prediction of flow rate, and the mixture learning strategy using machine learning are some sustainable solutions developed by watex to reduce the numerous losses for future hydro-geophysical engineering projects.
+ER  - 
+
+TY  - JOUR
+T1  - Solar-powered, wireless smart camera network: An IoT solution for outdoor video monitoring
+AU  - Abas, Kevin
+AU  - Obraczka, Katia
+AU  - Miller, Leland
+JO  - Computer Communications
+VL  - 118
+SP  - 217
+EP  - 233
+PY  - 2018
+DA  - 2018/03/01/
+SN  - 0140-3664
+DO  - https://doi.org/10.1016/j.comcom.2018.01.007
+UR  - https://www.sciencedirect.com/science/article/pii/S0140366417305236
+KW  - Wireless camera networks
+KW  - IoT
+KW  - Outdoor video monitoring
+KW  - Solar harvesting
+KW  - Energy efficiency
+AB  - In this paper, we present SlugCam, a solar-powered, wireless smart camera network that can be used in a variety of outdoor applications including video surveillance of public spaces, habitat and environmental monitoring, wildfire prevention and detection, to name a few. SlugCam was designed such that it can be deployed and left unattended for extended periods without requiring regular maintenance, e.g., frequent battery replacement. The system is built with off-the-shelf components which not only keeps it modular and low cost, but also facilitates its prototyping, rapid duplication, and evolution. SlugCam’s on-board processing capability allows computer vision software to run locally and autonomously. Energy efficiency in SlugCam is accomplished both in: (1) hardware by micro-managing low-power components; as well as in (2) software by having the system’s operation duty cycles automatically adapt to the current state of the battery in order to balance the trade-off between application-level requirements and power awareness. For example, SlugCam’s smart camera node changes its monitoring behavior based on how much battery charge remains. Additionally, using its computer vision software, the system only records and transmits information upon event detection which contributes both to the system’s energy efficiency as well as its low network bandwidth requirements. SlugCam’s networking functionality enables camera nodes to transfer video files, as well as collaborate on tasks such as visual processing, event detection, and object tracking. It allows node-to-node, as well as scoped- or full broadcast communication. For point-to-point communication, SlugCam uses on-demand power-aware multi-path routing to transfer video files efficiently. Another important contribution of SlugCam is to provide an open-source wireless camera network that can adapt to address the requirements of future outdoor video monitoring applications. SlugCam also includes a Web-based server where video data is stored as well as a Web-based user interface that allows end users to interact with the system, tag, query and retrieve video files, and manage SlugCam nodes remotely. In addition to a detailed description of SlugCam, this paper presents an extensive power characterization of the system’s operation and showcases its deployment in a lab testbed and a real world scenario.
+ER  - 
+
+TY  - JOUR
+T1  - Renewing the chemical engineering curriculum: A topic-level analysis of current provision, future priorities, and disciplinary identity
+AU  - Rodgers, Thomas L.
+AU  - Cooksey, Emily
+AU  - Malekshahian, Maryam
+AU  - Luberti, Mauro
+JO  - Education for Chemical Engineers
+VL  - 57
+SP  - 100529
+PY  - 2026
+DA  - 2026/10/01/
+SN  - 1749-7728
+DO  - https://doi.org/10.1016/j.ece.2026.100529
+UR  - https://www.sciencedirect.com/science/article/pii/S174977282600031X
+KW  - Chemical engineering education
+KW  - Curriculum mapping
+KW  - Curriculum renewal
+KW  - Accreditation
+KW  - Bachelor degree
+KW  - Digitalisation
+AB  - Chemical engineering curricula must respond to digitalisation, sustainability, artificial intelligence and changing professional expectations while retaining the disciplinary core of the field. This study examines future curriculum priorities through a topic-level comparison of stakeholder views, curriculum design proposals, current international syllabus content and accreditation expectations. Topic priorities were identified through a survey and a structured workshop involving academic and industrial participants. Current provision was mapped using publicly available syllabus information from 40 leading international chemical engineering programmes, with topics coded by year, compulsory or optional status and frequency of appearance. The findings show strong agreement that mathematics, engineering fundamentals, unit operations and process design remain central to chemical engineering education. However, applied process design and safety topics were less consistently explicit in current syllabuses than their perceived importance would suggest, while broader digital, sustainability and sector-specific capabilities remain unevenly represented. These findings indicate that the future chemical engineering curriculum should evolve by making applied design, safety, digital and sustainability capabilities more visible, coherent and assessable across the programme, while allowing specialisation in emerging sectors. Curriculum renewal should therefore augment rather than replace the established chemical engineering core. Whilst transferable skills are noted, they are outside the scope of this paper.
+ER  - 
+
+TY  - JOUR
+T1  - Forcing of slow density waves in the C ring by Saturn's quasi-toroidal normal modes
+AU  - Friedson, A. James
+AU  - Parisi, Marzia
+AU  - Cao, Lyra
+AU  - Pew, Xiaohan Xue
+AU  - Ding, Leon
+AU  - Broad, Katherine
+JO  - Icarus
+VL  - 405
+SP  - 115711
+PY  - 2023
+DA  - 2023/11/15/
+SN  - 0019-1035
+DO  - https://doi.org/10.1016/j.icarus.2023.115711
+UR  - https://www.sciencedirect.com/science/article/pii/S0019103523002889
+KW  - Saturn
+KW  - Ring
+KW  - Seismology
+KW  - Interior
+KW  - Oscillations
+AB  - We calculate Saturn's quasi-toroidal normal modes of azimuthal order three for several candidate models for the interior stratification. We propose that these oscillations are responsible for exciting a class of slowly propagating spiral density waves observed in the C ring, possessing the same azimuthal symmetry and pattern speeds, that cluster near the rotation rate of the planet. Both prograde and retrograde propagation relative to the planetary rotation are observed. We find that we can construct interior models for which the pattern speeds of the normal modes align with those of a majority of the slow density waves. Excitation of the retrograde density waves requires retrograde toroidal modes with matching pattern speeds. We find that in order to support such modes, the interior model must include a layer of positive static stability in the molecular hydrogen envelope. The model that performs best places the peak of the static stability at a fractional radius of 0.85, near the radius of the semi-conductive layer where Saturn's zonal jets are inferred to decay. The properties of the toroidal modes are less sensitive to the stratification in the deep interior, hence our results neither confirm nor contradict the presence of a dilute core. When differential rotation is included in the form of zonal winds based on analysis of Cassini gravity and magnetic field data, we find that several toroidal modes become inertially unstable, raising the possibility that this instability is the principal mechanism for their excitation. However, while we are able to construct interior models that align the pattern speeds of a few unstable retrograde modes with those of prominent density waves in the ring, the same models fail with respect to the unstable prograde modes. Consequently, the significance of the instability mechanism remains an open question. Our results suggest that the interaction of Saturn's quasi-toroidal modes with the C ring provides an important source of new, complementary constraints on the planet's internal stratification and that further study of these modes is warranted.
+ER  - 
+
+TY  - JOUR
+T1  - Texture Analysis of Breast Cancer Cells in Microscopic Images Using Critical Exponent Analysis Method
+AU  - Phinyomark, A.
+AU  - Jitaree, S.
+AU  - Phukpattaranont, P.
+AU  - Boonyapiphat, P.
+JO  - Procedia Engineering
+VL  - 32
+SP  - 232
+EP  - 238
+PY  - 2012
+DA  - 2012/01/01/
+T2  - ISEEC
+SN  - 1877-7058
+DO  - https://doi.org/10.1016/j.proeng.2012.01.1262
+UR  - https://www.sciencedirect.com/science/article/pii/S1877705812012933
+KW  - Breast cancer cells
+KW  - Critical exponent analysis method
+KW  - Image classification
+KW  - Fractal analysis
+KW  - Microscopy
+KW  - Quantitative pathology
+KW  - Texture analysis
+AB  - To explore application of fractal analysis to study texture features of microscopic images, a critical exponent analysis (CEA) method is proposed to improve classification ability of histological structures in microscopic breast cancer images based on one-dimensional (1D) sequences. Fractal analysis is commonly a mathematical tool for handling with a complex system. A method of estimating fractal dimension (FD) has been found to be useful for an analysis of various medical images. The CEA has been established as an important tool for detecting the FD parameter of the self-affine series information. To reduce computational complexity, two-dimensional (2D) images are firstly preprocessed to form two 1D sequences, including horizontal and vertical landscapes, and then their complexity and self-affinity are detected using the CEA. Subsequently, the FDs at different image orientations are analyzed. Results from both horizontal and vertical landscape sequences indicate that a region of stromal cells has the FD value higher than a region of cancer cells and a region of lymphocytes; in contrast, a region of lymphocytes has the FD value lower than other two regions. Results of the p values obtained from analysis-of-variance of FDs from three regions of histological structures indicate that the difference between mean FDs of three regions from vertical landscape is statistically more significant than that of three regions from horizontal landscape. Texture features computed from the CEA method can be useful for solving the classification of breast cancer cell from microscopic images that is difficult to classify if a colour feature and a spatial feature, notably shape, of cells are similar to each other.
+ER  - 
+
+TY  - JOUR
+T1  - Leveraging multisource data in GeoAI frameworks for urban analysis. Challenges, opportunities, and future directions
+AU  - Wambugu, Naftaly
+AU  - Wang, Ruisheng
+AU  - Shi, Tiezhu
+AU  - Chan, Tsz Nam
+AU  - Fei, Jianing
+AU  - Zhang, Yuzhou
+AU  - Zhou, Jiawei
+AU  - Jia, Zhichun
+AU  - Guo, Bo
+JO  - ISPRS Open Journal of Photogrammetry and Remote Sensing
+VL  - 21
+SP  - 100128
+PY  - 2026
+DA  - 2026/08/01/
+SN  - 2667-3932
+DO  - https://doi.org/10.1016/j.ophoto.2026.100128
+UR  - https://www.sciencedirect.com/science/article/pii/S2667393226000141
+KW  - GeoAI
+KW  - Deep learning
+KW  - Urban analysis
+KW  - Human-centric
+KW  - Artificial general intelligence
+KW  - And multimodal
+AB  - Geospatial artificial intelligence (GeoAI) systems leverage multisource big data, including high-resolution spatiotemporal images, textual data, IoT and sensor data streams, social media, crowdsourced data, and geolocated metadata, to accurately capture urban contexts and dynamics. Consequently, the rich, multisource data enable GeoAI inference and support analysis of social patterns, urban form, traffic dynamics, and human activity, thereby enhancing the accuracy and granularity of urban analytics. However, processing heterogeneous data presents significant challenges in GeoAI systems, including data quality and compatibility issues, spatial and temporal alignment, data gaps, provenance management, and biases. Moreover, data from varied sources raises concerns about quality, privacy, ethics, and governance due to the risk of exposing sensitive socio-spatial details. Realizing the potential of multi-sourced data depends on principled, scalable, and ethically grounded research and practice. Practitioners require human-centric approaches that support interpretable and predictive modeling in a safe, transparent, and privacy-preserving manner. This review examines advancements in machine learning for urban geospatial analysis and the methods reshaping the GeoAI discipline. It highlights recent datasets for training GeoAI frameworks and discusses challenges with multi-sourced data. We also review advances in human-centric aspects of GeoAI, covering current trends and exploring future directions in geospatial urban intelligence.
+ER  - 
+
+TY  - JOUR
+T1  - A review of peridynamic theory and nonlocal operators along with their computer implementations
+AU  - Dorduncu, Mehmet
+AU  - Ren, Huilong
+AU  - Zhuang, Xiaoying
+AU  - Silling, Stewart
+AU  - Madenci, Erdogan
+AU  - Rabczuk, Timon
+JO  - Computers & Structures
+VL  - 299
+SP  - 107395
+PY  - 2024
+DA  - 2024/08/01/
+SN  - 0045-7949
+DO  - https://doi.org/10.1016/j.compstruc.2024.107395
+UR  - https://www.sciencedirect.com/science/article/pii/S004579492400124X
+KW  - Peridynamics
+KW  - Peridynamic differential operator
+KW  - Nonlocal operator method
+KW  - Failure analyses
+KW  - Numerical analyses
+AB  - This study presents a comprehensive exploration of Peridynamic (PD) theory, with a specific focus on its theoretical foundations and practical implementations, including various PD formulations and PD operators. The objective is to highlight the unique attributes of each PD formulation and assess their suitability in the framework of material failure simulations by providing an extensive literature review. The research focuses on the bond-based (BB), ordinary state-based (OSB), and non-ordinary state-based (NOSB) PD formulations, offering a thorough understanding of their distinctive characteristics. Moreover, this study presents the importance of the PD operators on the solution of the differential equations. Numerical implementation is a central aspect of this research, providing a detailed flow chart of the computer codes for PD and PD operator models. In order to demonstrate the robustness of the PD formulations, this study presents numerical results, showcasing predictions generated by computer codes that can be accessed online.
+ER  - 
+
+TY  - JOUR
+T1  - Emerging Process Modeling Capabilities for Dry Powder Operations for Inhaled Formulations
+AU  - Lou, Hao
+AU  - Ding, Li
+AU  - Wu, Tian
+AU  - Li, Weikun
+AU  - Khalaf, Ryan
+AU  - Smyth, Hugh D. C.
+AU  - Reid, Darren L.
+JO  - Molecular Pharmaceutics
+VL  - 20
+IS  - 11
+SP  - 5332
+EP  - 5344
+PY  - 2023
+DA  - 2023/11/06/
+SN  - 1543-8392
+DO  - https://doi.org/10.1021/acs.molpharmaceut.3c00557
+UR  - https://www.sciencedirect.com/science/article/pii/S1543839223002866
+KW  - Dry powder inhalation
+KW  - Mechanistic modeling
+KW  - Simulation
+KW  - Dry powder manufacturing
+KW  - Quality by Design (QbD)
+AB  - Dry powder inhaler (DPI) products are commonly formulated as a mixture of micronized drug particles and large carrier particles, with or without additional fine particle excipients, followed by final powder filling into dose containment systems such as capsules, blisters, or reservoirs. DPI product manufacturing consists of a series of unit operations, including particle size reduction, blending, and filling. This review provides an overview of the relevant critical process parameters used for jet milling, high-shear blending, and dosator/drum capsule filling operations across commonly utilized instruments. Further, this review describes the recent achievements regarding the application of empirical and mechanistic models, especially discrete element method (DEM) simulation, in DPI process development. Although to date only limited modeling/simulation work has been accomplished, in the authors’ perspective, process design and development are destined to be more modeling/simulation driven with the emphasis on evaluating the impact of material attributes/process parameters on process performance. The advancement of computational power is expected to enable modeling/simulation approaches to tackle more complex problems with better accuracy when dealing with real-world DPI process operations.
+
+ER  - 
+
+TY  - JOUR
+T1  - Deep-learning based colorectal cancer pathological analysis with hyperspectral light field microscopy
+AU  - Sheng, Hao
+AU  - Zhang, Yingying
+AU  - Cong, Ruixuan
+AU  - Wang, Shuai
+AU  - Yang, Da
+AU  - Cui, Zhenglong
+AU  - Huang, Xuefei
+AU  - Chen, Rongshan
+AU  - Liu, Jiapeng
+AU  - Ke, Wei
+AU  - Lv, Weifeng
+JO  - iScience
+VL  - 28
+IS  - 8
+SP  - 112987
+PY  - 2025
+DA  - 2025/08/15/
+SN  - 2589-0042
+DO  - https://doi.org/10.1016/j.isci.2025.112987
+UR  - https://www.sciencedirect.com/science/article/pii/S2589004225012489
+KW  - Optical imaging
+KW  - Cancer
+KW  - Data engineering
+AB  - Summary
+5D hyperspectral light field (H-LF) integrates multi-angular and multi-spectral observation, offering a comprehensive opportunity to capture more detailed information from biological samples. In this article, we integrate hyperspectral light field microscopy imaging to analyze H&E-stained whole slide images (WSIs) of colorectal cancer (CRC). Specifically, we design a triple separable transformer encoder (HLFTST) that efficiently extracts features by decoupling the 5D H-LF data into lower-dimensional components and applying self-attention for global interaction. We also introduce a text encoder-decoder to align H-LF features with language, enabling automatic cell classification and pathology report generation through a three-stage training pipeline. Experiments show our method outperforms 2D, 3D, and 4D baselines, improving precision by up to 4.88% and F1 score by 4.21% across five CRC cell categories. Additionally, it generates meaningful pathology descriptions, highlighting its potential for enhancing diagnostics and supporting personalized treatment in broader biomedical settings.
+ER  - 
+
+TY  - JOUR
+T1  - A nonlinear procedure for the analysis of RC beams
+AU  - Bernardi, Patrizia
+AU  - Cerioni, Roberto
+AU  - Michelini, Elena
+JO  - Procedia Structural Integrity
+VL  - 2
+SP  - 2873
+EP  - 2880
+PY  - 2016
+DA  - 2016/01/01/
+T2  - 21st European Conference on Fracture, ECF21, 20-24 June 2016, Catania, Italy
+SN  - 2452-3216
+DO  - https://doi.org/10.1016/j.prostr.2016.06.359
+UR  - https://www.sciencedirect.com/science/article/pii/S2452321616303778
+KW  - Reinforced concrete
+KW  - layered beam finite element
+KW  - nonlinear behavior
+KW  - smeared model
+KW  - crack width
+AB  - This work deals with the development of a computational method for the nonlinear analysis of reinforced concrete beams subjected to general loading and constraint conditions, able to catch crack formation and propagation. To this aim, a layered beam finite element is developed. The displacement field along beam axis and height is modelled through polynomial functions, whose number of terms is varied based on the complexity of the considered problem. The mechanical nonlinearity of the material is taken into account by implementing a smeared constitutive model for cracked reinforced concrete elements. The effectiveness of the proposed procedure, which can be applied to the analysis of both new and existing buildings, is proved through comparison with significant experimental data from technical literature, relative to both statically determinate and indeterminate beams.
+ER  - 
+
+TY  - JOUR
+T1  - Perception vs reality: a multi-level framework for analyzing user perceptions of LLM-based chatbots
+AU  - Liu, Yankuan
+AU  - Rau, Pei-Luen Patrick
+JO  - Information Technology & People
+VL  - 39
+IS  - 4
+SP  - 1732
+EP  - 1757
+PY  - 2025
+DA  - 2025/11/06/
+SN  - 0959-3845
+DO  - https://doi.org/10.1108/ITP-03-2024-0403
+UR  - https://www.sciencedirect.com/science/article/pii/S0959384525000478
+KW  - Human–computer interaction (HCI)
+KW  - Information society
+KW  - Information system analysis and design
+KW  - Information management
+KW  - Perception
+KW  - Survey
+AB  - 
+Purpose This study develops a multi-level framework to examine user perceptions of large language models (LLMs). By investigating the relationships among scenario characteristics (irreplaceability, audience and purpose), user perceptions (familiarity, trust and attitudes) and usage contexts (individual, organizational and societal), this study explores how users evaluate LLM-based chatbots in various contexts, addressing a gap in existing research on LLM applications and their user acceptance.
+
+Design/methodology/approach Utilizing a mixed-methods approach, this study crafted eight diverse usage scenarios spanning niche entertainment to significant production support. A questionnaire survey captured users’ familiarity, trust and attitudes, enabling a systematic analysis of user perceptions at individual, organizational and societal levels. Hierarchical clustering and linear regression linked user perceptions with scenario characteristics, forming the basis of the proposed multi-level framework.
+
+Findings Through the developed framework, this study identifies distinct perception patterns that systematically align with individual, organizational and societal levels of application. For instance, personal assistance scenarios receive higher perception scores, while societal-level applications reveal mixed user perceptions. These insights suggest that enhancing system performance and addressing user concerns are crucial for effective adoption.
+
+Originality/value This study introduces a user-centric, multi-level framework for analyzing LLM perceptions across contexts. It highlights the critical role of user perspectives in shaping ethical, reliable and widely accepted LLM applications, offering practical guidance for developers, organizations and policymakers.
+ER  - 
+
+TY  - JOUR
+T1  - ClangOz: Parallel constant evaluation of C++ map and reduce operations
+AU  - Keir, Paul
+AU  - Gozillon, Andrew
+JO  - Journal of Computer Languages
+VL  - 81
+SP  - 101298
+PY  - 2024
+DA  - 2024/11/01/
+SN  - 2590-1184
+DO  - https://doi.org/10.1016/j.cola.2024.101298
+UR  - https://www.sciencedirect.com/science/article/pii/S2590118424000418
+KW  - Compiler
+KW  - Parallelism
+KW  - C++
+KW  - Partial evaluation
+AB  - Interest in metaprogramming, reflection, and compile-time evaluation continues to inspire and foster innovation among the users and designers of the C++ programming language. Regrettably, the impact on compile-times of such features can be significant; and outside of build systems, multi-core parallelism is unable to bring down compilation times of individual translation units. We present ClangOz, a novel Clang-based research compiler that addresses this issue by evaluating annotated constant expressions in parallel, thereby reducing compilation times. Prior benchmarks analyzed parallel map operations, but were unable to consider reduction operations. Thus we also introduce parallel reduction functionality, alongside two additional benchmark programs.
+ER  - 
+
+TY  - JOUR
+T1  - Dense stellar systems as laboratories for fundamental physics
+AU  - Hut, Piet
+JO  - New Astronomy Reviews
+VL  - 54
+IS  - 3
+SP  - 163
+EP  - 172
+PY  - 2010
+DA  - 2010/03/01/
+T2  - Proceedings: A Life With Stars
+SN  - 1387-6473
+DO  - https://doi.org/10.1016/j.newar.2010.09.009
+UR  - https://www.sciencedirect.com/science/article/pii/S1387647310000527
+AB  - Galactic nuclei and globular clusters act as laboratories in which nature experiments with normal stars, neutron stars and black holes, through collisions and through the formation of bound states, in the form of binaries. The main difference with the usual Earth-based laboratories is that we cannot control the experiments. Instead, we have no choice but to create virtual laboratories on Earth, in order to simulate all the relevant physics in large-scale computational experiments. This implies a realistic treatment of stellar dynamics, stellar evolution, and stellar hydrodynamics. Each of these three fields has its own legacy codes, workhorses that are routinely used to simulate star clusters, stars, and stellar collisions, respectively. I outline the main steps that need to be taken in order to embed and where needed transform these legacy codes in order to produce a far more modular and robust environment for modeling dense stellar systems. The time is right to do so: within a few years computers will reach the required speed, in the Petaflops range, to follow a star cluster with a million stars for 10 billion years, while resolving the internal binary and multiple star motions. By that time simulation software will be the main bottleneck in our ability to analyze dense stellar systems. Only through full-scale simulations will we be able to critically test our understanding of the ‘microphysics’ of stellar collisions and their aftermath, in a direct comparison with observations.
+ER  - 
+
+TY  - JOUR
+T1  - A synergistic model-driven approach for persistence modeling with UML
+AU  - Torres, Alexandre
+AU  - Galante, Renata
+AU  - Pimenta, Marcelo S.
+JO  - Journal of Systems and Software
+VL  - 84
+IS  - 6
+SP  - 942
+EP  - 957
+PY  - 2011
+DA  - 2011/06/01/
+SN  - 0164-1212
+DO  - https://doi.org/10.1016/j.jss.2011.01.027
+UR  - https://www.sciencedirect.com/science/article/pii/S0164121211000197
+KW  - Model Driven Development
+KW  - Object-relational mapping
+KW  - Unified Modeling Language profile
+KW  - Model transformation
+KW  - Persistence
+KW  - Java Persistence API
+AB  - The Model Driven Development (MDD) approach proposes that models (and model-to-model transformations) play the main role on system development. However, there is not a consensual notation to model persistence based upon object-relational mapping frameworks: while UML lacks specific resources for persistence modeling, the entity-relationship model does not make reference to the dynamic concepts existing in UML. This paper proposes MD-JPA, a UML profile for persistence modeling based on the well-known Java Persistence API 2 (JPA) standard for object-relational mapping, pursuing the modeling of transient and persistent elements in a more coherent and synergistic way. This paper describes the main characteristics of MD-JPA as well as the way that models that adopt such profile can them be used to generate a Java implementation by the application of the proposed model transformations on a MDD approach. Finally, an open source tool was developed to make the results of this work available to the community.
+ER  - 
+
+TY  - JOUR
+T1  - Preparation of cleared whole-mount urethra and urinary bladder from transcardially perfused mice for immunolabeling and analysis by CLSM
+AU  - Pfeil, Uwe
+AU  - Dettler, Felix
+AU  - Perniss, Alexander
+AU  - Anekal, Praju Vikas
+AU  - Bankova, Lora
+AU  - Montero LIopis, Paula
+AU  - Deckmann, Klaus
+JO  - STAR Protocols
+VL  - 7
+IS  - 2
+SP  - 104542
+PY  - 2026
+DA  - 2026/06/19/
+SN  - 2666-1667
+DO  - https://doi.org/10.1016/j.xpro.2026.104542
+UR  - https://www.sciencedirect.com/science/article/pii/S2666166726001954
+KW  - Cell Biology
+KW  - Microscopy
+AB  - Summary
+The distribution of cells within organs, their involvement in tissue structure, and their organization in three-dimensional networks are important aspects in the analysis and understanding of biological processes. Here, we present a protocol for preparing whole-mount urethra and urinary bladder from transcardially perfused mice for immunolabeling and analysis by confocal laser scanning microscopy. We describe steps for perfusion, preparation, tissue clearing, and analysis using confocal laser scanning microscopy. We then detail procedures for three-dimensional processing of the murine urethra and urinary bladder. For complete details on the use and execution of this protocol, please refer to Schmidt et al.1
+ER  - 
+
+TY  - JOUR
+T1  - Contents
+JO  - Procedia Computer Science
+VL  - 278
+SP  - iii
+EP  - xvii
+PY  - 2026
+DA  - 2026/01/01/
+T2  - CENTERIS - International Conference on ENTERprise Information Systems / ProjMAN - International Conference on Project MANagement / HCist - International Conference on Health and Social Care Information Systems and Technologies
+SN  - 1877-0509
+DO  - https://doi.org/10.1016/S1877-0509(26)00865-3
+UR  - https://www.sciencedirect.com/science/article/pii/S1877050926008653
+ER  - 
+
+TY  - JOUR
+T1  - Strategies for the integration of sustainability in biorefinery process design: A systematic review
+AU  - López Rojas, Luis
+AU  - Urbina Uribe, Mariana
+AU  - Rocha, Dahiana
+AU  - Santamaria, Maria Paula
+AU  - Narváez Rincón, Paulo César
+AU  - Serna, Juliana
+JO  - Environmental and Sustainability Indicators
+VL  - 31
+SP  - 101339
+PY  - 2026
+DA  - 2026/09/01/
+SN  - 2665-9727
+DO  - https://doi.org/10.1016/j.indic.2026.101339
+UR  - https://www.sciencedirect.com/science/article/pii/S266597272600228X
+KW  - Biorefinery
+KW  - Sustainability
+KW  - Process design
+KW  - Methodology
+KW  - Bibliometric analysis
+KW  - Review
+AB  - The design of biorefineries is a complex engineering task, requiring simultaneous consideration of sustainability objectives and operational goals within a specific socio-economical context. Biorefinery design must balance the required technical performance that allows the facility to produce products meeting market specifications with the needs of diverse stakeholders, including investors, regulatory authorities, and local communities. To assess the extent to which sustainability principles are incorporated into current biorefinery design practices, this study conducted a systematic literature review of 103 research publications according to three distinct categories: scope, addressed sustainability dimensions and techniques employed, identifying key challenges and trends in sustainable biorefinery design. It was found that analyzed studies primarily focused on advanced design stages, evaluating defined pathways, scenarios or fully developed processes using mostly optimization techniques. Limited attention is given to early design stages. In relation to sustainability dimensions, studies focus more on economic and environmental criteria, with social aspects being less frequently considered. These findings highlight insights into current biorefinery design methodologies and its limitations, emphasizing the need for an integrated approach to advance the creation of future sustainable biorefineries that produce profitable high-value products with minimal environmental and social impacts.
+ER  - 
+
+TY  - JOUR
+T1  - Translation and rotation invariant method of Renyi dimension estimation
+AU  - Dlask, Martin
+AU  - Kukal, Jaromir
+JO  - Chaos, Solitons & Fractals
+VL  - 114
+SP  - 536
+EP  - 541
+PY  - 2018
+DA  - 2018/09/01/
+SN  - 0960-0779
+DO  - https://doi.org/10.1016/j.chaos.2018.07.030
+UR  - https://www.sciencedirect.com/science/article/pii/S0960077918306933
+KW  - Parzen estimate
+KW  - Renyi entropy
+KW  - Monte carlo
+KW  - Renyi dimension
+AB  - A fractal dimension is a non-integer characteristic that measures the space filling of an arbitrary set. The conventional methods usually provide a biased estimation of the fractal dimension, and therefore it is necessary to develop more complex methods for its estimation. A new characteristic based on the Parzen estimate formula is presented, and for the analysis of correlation dimension, a novel approach that employs the log-linear dependence of a modified Renyi entropy is used. The new formula for the Renyi entropy has been investigated both theoretically and experimentally on selected fractal sets.
+ER  - 
+
+TY  - JOUR
+T1  - Scalability in manufacturing systems design and operation: State-of-the-art and future developments roadmap
+AU  - Putnik, G.
+AU  - Sluga, A.
+AU  - ElMaraghy, H.
+AU  - Teti, R.
+AU  - Koren, Y.
+AU  - Tolio, T.
+AU  - Hon, B.
+JO  - CIRP Annals
+VL  - 62
+IS  - 2
+SP  - 751
+EP  - 774
+PY  - 2013
+DA  - 2013/01/01/
+SN  - 0007-8506
+DO  - https://doi.org/10.1016/j.cirp.2013.05.002
+UR  - https://www.sciencedirect.com/science/article/pii/S0007850613001923
+KW  - Manufacturing system
+KW  - Flexibility
+KW  - Scalability
+AB  - The paper covers the main design, management and operational aspects of scalability in manufacturing systems (MS). It promotes scalability as an area of research of MS theory and practice in order to enhance techniques and methodologies in existing MS paradigms using advanced and emerging design and management approaches and ICT, and meet challenges of emerging MS paradigms and support their promotion and effective and efficient deployment in practice. The paper presents an introduction to scalability, state-of-the art in manufacturing and computer science, and related applications including manufacturing and education and a roadmap for future research and developments.
+ER  - 
+
+TY  - JOUR
+T1  - Game Jams for Learning and Teaching:
+AU  - Meriläinen, Mikko
+AU  - Aurava, Riikka
+AU  - Kultima, Annakaisa
+AU  - Stenros, Jaakko
+JO  - International Journal of Game-Based Learning
+VL  - 10
+IS  - 2
+PY  - 2020
+DA  - 2020/01/01/
+SN  - 2155-6849
+DO  - https://doi.org/10.4018/IJGBL.2020040104
+UR  - https://www.sciencedirect.com/science/article/pii/S2155684920000044
+KW  - Co-Creation
+KW  - Collaborative Learning
+KW  - Design Research
+KW  - Game Creation
+KW  - Game Development
+KW  - Game Studies
+KW  - Multidisciplinary Approach
+KW  - Pedagogy
+KW  - STEAM Skills
+AB  - ABSTRACT
+Game jams are intensive events focusing on creation. Their popularity and visibility have soared in recent years. The phenomenon has attracted the attention of scholars interested in education and learning, and the potential of game jams has been studied in various ways. Increasingly, game jams have come to be viewed as a site for learning. They are seen as activities for developing technical skills needed for digital game development, developing so-called soft skills such as collaboration and communication skills and as a way to teach and learn science, technology, engineering, arts, mathematics (STEAM) skills. In this article, the educational aspects of game jams are explored from multidisciplinary points of view. Combining education science, design research, and game studies, the authors position game jamming at the intersection of these disciplines to explore its various learning dimensions. This positioning provides a starting point for future studies of game jamming in the context of learning and teaching and invites discussion from diverse fields of study.
+ER  - 
+
+TY  - JOUR
+T1  - A multi-agent large language model workflow for analyzing perceived cultural values from social media: A study of 141 Chinese cities
+AU  - Zhao, Xukai
+AU  - Lu, Yuxing
+AU  - Huang, He
+AU  - Li, Guanhong
+AU  - Wang, Chenxi
+JO  - Cities
+VL  - 175
+SP  - 107232
+PY  - 2026
+DA  - 2026/08/01/
+SN  - 0264-2751
+DO  - https://doi.org/10.1016/j.cities.2026.107232
+UR  - https://www.sciencedirect.com/science/article/pii/S0264275126004646
+KW  - Heritage attraction
+KW  - Cultural values
+KW  - Social media data
+KW  - Large language models
+KW  - Multi-agent
+KW  - Knowledge graph
+AB  - Heritage attractions are key urban assets that embody cultural values, shape local identity, and support economic development through tourism. Understanding the values the public perceives in these assets, and the reasons behind these perceptions from a bottom-up, public-centered perspective, is essential for evidence-based urban and heritage policy. Social media data (SMD) presents opportunities for such analysis, yet current methods struggle to scale to national coverage and to convert unstructured text into operational, decision-ready urban knowledge. To address these challenges, we introduce a multi-agent large language model workflow that identifies and quantifies eight cultural values from SMD and extracts supporting evidence to construct Cultural Heritage Perception Graphs (CHPGs), which structure and reveal the underlying reasons. Analyzing 284,030 online comments on 703 heritage attractions across 141 Chinese cities, we map how different cultural values are expressed, co-occur, and vary spatially across cities. The results highlight the prominence of aesthetical and social dimensions in public discourse, alongside more selective and context-dependent expressions of the other value dimensions. At the city level, overall perception scores correlate positively with comment volume, tourism revenue, and GDP per capita, revealing four distinct city profiles that can guide targeted management strategies. In practice, our CHPG-powered retrieval-augmented generation (RAG) system translates unstructured SMD into interactive, evidence-based insights, helping to bridge the gap between public feedback and actionable decision-making and supporting heritage management that is more responsive to public perception.
+ER  - 
+
+TY  - JOUR
+T1  - Table of Contents
+JO  - American Journal of Orthodontics and Dentofacial Orthopedics
+VL  - 150
+IS  - 1
+SP  - A1
+EP  - A10
+PY  - 2016
+DA  - 2016/07/01/
+SN  - 0889-5406
+DO  - https://doi.org/10.1016/S0889-5406(16)30202-5
+UR  - https://www.sciencedirect.com/science/article/pii/S0889540616302025
+ER  - 
+
+TY  - JOUR
+T1  - A personalized recommendation framework based on MOOC system integrating deep learning and big data
+AU  - Li, Bifeng
+AU  - Li, Gangfeng
+AU  - Xu, Jingxiu
+AU  - Li, Xueguang
+AU  - Liu, Xiaoyan
+AU  - Wang, Mei
+AU  - Lv, Jianhui
+JO  - Computers and Electrical Engineering
+VL  - 106
+SP  - 108571
+PY  - 2023
+DA  - 2023/03/01/
+SN  - 0045-7906
+DO  - https://doi.org/10.1016/j.compeleceng.2022.108571
+UR  - https://www.sciencedirect.com/science/article/pii/S0045790622007868
+KW  - Personalized recommendation
+KW  - MOOC system
+KW  - BERT
+KW  - Deep learning
+KW  - Big data
+AB  - Finding the courses that users are interested in quickly in the massive data can make a very important contribution to the accurate dissemination of knowledge. In this paper, we integrate the deep learning and big data technology to investigate a personalized recommendation method based on Massive Open Online Course (MOOC) system. Based on the Bidirectional Encoder Representations from Transformers (BERT) model, we propose some corresponding strategies to improve the accuracy of the recommendation system. First, we introduce the acquisition and preprocessing of the open dataset. Second, we design a recommendation model framework by taking advantage of the BERT model and incorporating a self-attention mechanism. Finally, to obtain deep feature information between course texts, we design a domain feature difference learning strategy to improve the model's recommendation performance. The results of our experiments prove that the proposed model in this paper performs good recommendation results compared with other methods.
+ER  - 

@@ -1,0 +1,658 @@
+TY  - JOUR
+AU  - L. A. Pérez-Domínguez
+AU  - M. Callejas-Cuervo
+AU  - F. Garcia-Luna
+TI  - Intuitionistic Fuzzy Dimensional Analysis in Multi-Criteria Decision-Making: A Computational Approach
+T2  - IEEE Access
+PY  - 2024
+VL  - 12
+SP  - 193254
+EP  - 193262
+SN  - 2169-3536
+DO  - 10.1109/ACCESS.2024.3506993
+UR  - https://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=10769452
+AB  - Cloud computing is a trending topic that has raised attention to attack complicated problems. Likewise, the multi-criteria decision-making methods present extensive interest in decision-analysis situations. As a result, scientific research has shown a notable development in multi-criteria decision-making techniques. Nevertheless, sufficient software is still needed to drive the data produced by multi-criteria analysis. At the same time, in order to present a solution from a homogeneous point of view, the MCDM problems require the use of multiple data sets. In this way, the study for creating software that incorporates dimensional analysis using the intuitionistic fuzzy method is presented in this article. Lastly, the construction of a software package that incorporates the IFDA technique into an interface is the focus of this study. Furthermore, the software’s primary feature makes it easier to manipulate data utilizing a fuzzy set approach for the assessment of multi-criteria decision-making problems. The outcomes showed that our suggestion, which makes use of intuitionistic fuzzy sets, is a powerful tool for solving MCMD problems.
+KW  - Computing support
+KW  - software development
+KW  - data analysis
+KW  - IFDA
+KW  - Software
+KW  - Decision making
+KW  - Fuzzy sets
+KW  - Software algorithms
+KW  - Mathematical models
+KW  - MCDM
+KW  - Linguistics
+KW  - Solid modeling
+KW  - Software reliability
+KW  - Resource management
+ER  - 
+
+TY  - JOUR
+AU  - S. Ontiveros
+AU  - Y. Baez-Lopez
+AU  - J. I. Aguilar-Duque
+AU  - J. Limon-Romero
+TI  - A Dimensional Comparative by Computed Tomography of Path Printed Fabrication Algorithms of a Multi-Geometric Piece
+T2  - IEEE Access
+PY  - 2023
+VL  - 11
+SP  - 94392
+EP  - 94401
+SN  - 2169-3536
+DO  - 10.1109/ACCESS.2023.3307436
+UR  - https://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=10226208
+AB  - The use and advancement of manufacturing technologies related to additive manufacturing significantly increased in the final decade of the 20th century. Technology progressions have led to the creation of methods for streamlining the printing process, emphasizing cutting down on manufacturing time, including the use of Genetic Algorithms (GA). The effect produced by changing the path pattern is interesting for two reasons: a) dimensional accuracy focused on preserving the component’s dimensions and b) the structural composition and strength that the printing process itself can produce. The objective of this article is to compare the effect of modifying the path (GA) versus the manufacturer algorithm (MA) of the 3d printed in two ways, one of them focused on the accuracy dimension of the geometries and the second from the structural point of view through the comparison by using Computed Tomography. Twenty-three geometrical pieces were employed in a template printed using FFF technology and PLA as the foundation material. The total process time needed to print the component was reduced by 11% due to the findings. Regarding the dimensional analysis, the average deviation produced by the GA path is less than that produced by the manufacturer’s suggestion. Regarding the porosity analysis, the GA shows a more significant void percentage but less void dispersion; ironically, the porosity concentrates based on the suggested materials. These results are crucial for product conceptualization and deposition printing planning.
+KW  - Computed tomography
+KW  - dimensional analysis
+KW  - fused filament fabrication
+KW  - impression path
+KW  - Production
+KW  - Genetic algorithms
+KW  - Three-dimensional printing
+KW  - Field-flow fractionation
+KW  - Optimization
+KW  - Fabrication
+ER  - 
+
+TY  - JOUR
+AU  - C. Srisa-An
+AU  - J. Lapwattanaworakul
+TI  - E-IMPO: A Reversible and GPU-Scalable Privacy Framework for High-Dimensional Mobility Data Publishing
+T2  - IEEE Access
+PY  - 2026
+VL  - 14
+SP  - 105564
+EP  - 105581
+SN  - 2169-3536
+DO  - 10.1109/ACCESS.2026.3711963
+UR  - https://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=11603330
+AB  - This paper presents E-IMPO, a scalable and reversible extension of the In-Memory Perturbation Optimizer (IMPO) for privacy-preserving mobility data publishing. Existing approaches, including the original IMPO framework, face significant limitations in handling high-dimensional quasi-identifier (QI) spaces due to computational complexity, scalability constraints, and challenges in balancing privacy protection with data utility preservation. To address these limitations, E-IMPO introduces a Spatio-Temporal Discretization Layer (STDL) that transforms continuous mobility data into structured QI representations, combined with high-dimensional frequency analysis and reversible cell-key perturbation to provide controlled privacy protection and authorized data recovery. GPU-based parallel computation is employed as an enabling mechanism to support efficient large-scale analysis. Experimental evaluation using large-scale NYC taxi trajectory data demonstrates that E-IMPO enables efficient full-dimensional privacy-risk analysis while maintaining high analytical utility and controlled recoverability. Additional validation experiments, including ablation analysis, discretization sensitivity evaluation, simulated linkage and re-identification attack assessment, differential privacy baseline comparison, and recovery-overhead assessment, further confirm the effectiveness of the proposed framework across scalability, utility preservation, privacy protection, disclosure-risk reduction, and reversibility dimensions. The results demonstrate that the integration of spatio-temporal discretization, selective perturbation, and trajectory-aware reversible protection provides a balanced approach to high-dimensional mobility data publishing while supporting practical deployment requirements. These findings demonstrate that scalable privacy-preserving mobility data publishing can be achieved without sacrificing analytical utility or authorized recoverability. The proposed framework provides a foundation for next-generation privacy-preserving data infrastructures supporting smart mobility analytics, regulatory compliance, and data-driven decision-making environments.
+KW  - Privacy-preserving data publishing
+KW  - spatio-temporal data
+KW  - mobility data analytics
+KW  - cell-key perturbation
+KW  - GPU computing
+KW  - high-dimensional analysis
+KW  - quasi-identifiers
+KW  - parallel data processing
+KW  - Graphics processing units
+KW  - Licenses
+KW  - Nuclear facility regulation
+KW  - Privacy
+KW  - Recording
+KW  - Modeling
+KW  - Trajectory
+KW  - Frequency
+KW  - Memory
+KW  - Protection
+ER  - 
+
+TY  - JOUR
+AU  - R. Li
+AU  - D. Xu
+TI  - Distribution of Landscape Architecture Based on 3D Images and Virtual Reality Rationality Study
+T2  - IEEE Access
+PY  - 2020
+VL  - 8
+SP  - 140161
+EP  - 140170
+SN  - 2169-3536
+DO  - 10.1109/ACCESS.2020.3010097
+UR  - https://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=9143081
+AB  - In order to ensure the rationality of landscape design, it is of great practical significance to simulate the planning effect. Aiming at the problems of traditional garden landscape distribution simulation technology, this paper designs a new garden landscape distribution rationality simulation technology based on three-dimensional image and virtual reality technology. Firstly, a rational analysis method for landscape garden distribution based on three-dimensional images is proposed. Based on the correlation between different coordinate systems under a specific angle of view, a camera pose matrix is constructed, and SURF feature point detection is performed on the landscape garden image and the above feature points are clustered and matched. Secondly, the three-dimensional image reconstruction of the landscape garden image is realized based on the registered image feature points. Based on the three-dimensional image reconstruction results and virtual reality technology, the three-dimensional image analysis of the rationality of landscape distribution is completed. Finally, the case analysis and performance test results illustrate the superiority of the realized landscape garden distribution rationality technology. This method can provide scientific reference and basis for the modern landscape gardening industry to adopt three-dimensional images and other technologies.
+KW  - Landscape distribution
+KW  - 3D images
+KW  - virtual reality
+KW  - cluster matching
+KW  - Solid modeling
+KW  - Three-dimensional displays
+KW  - Virtual reality
+KW  - Visualization
+KW  - Image analysis
+KW  - Planning
+KW  - Computer architecture
+ER  - 
+
+TY  - JOUR
+AU  - Q. Meng
+AU  - K. Wang
+AU  - X. He
+AU  - M. Guo
+TI  - QoE-driven big data management in pervasive edge computing environment
+T2  - Big Data Mining and Analytics
+PY  - 2018
+VL  - 1
+IS  - 3
+SP  - 222
+EP  - 233
+SN  - 2097-406X
+DO  - 10.26599/BDMA.2018.9020020
+UR  - https://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=8361574
+AB  - In the age of big data, services in the pervasive edge environment are expected to offer end-users better Quality-of-Experience (QoE) than that in a normal edge environment. However, the combined impact of the storage, delivery, and sensors used in various types of edge devices in this environment is producing volumes of high-dimensional big data that are increasingly pervasive and redundant. Therefore, enhancing the QoE has become a major challenge in high-dimensional big data in the pervasive edge computing environment. In this paper, to achieve high QoE, we propose a QoE model for evaluating the qualities of services in the pervasive edge computing environment. The QoE is related to the accuracy of high-dimensional big data and the transmission rate of this accurate data. To realize high accuracy of high-dimensional big data and the transmission of accurate data through out the pervasive edge computing environment, in this study we focused on the following two aspects. First, we formulate the issue as a high-dimensional big data management problem and test different transmission rates to acquire the best QoE. Then, with respect to accuracy, we propose a Tensor-Fast Convolutional Neural Network (TF-CNN) algorithm based on deep learning, which is suitable for high-dimensional big data analysis in the pervasive edge computing environment. Our simulation results reveal that our proposed algorithm can achieve high QoE performance.
+KW  - Quality-of-Experience (QoE)
+KW  - high-dimensional big data management
+KW  - deep learning
+KW  - pervasive edge
+KW  - Big Data
+KW  - Quality of experience
+KW  - Edge computing
+KW  - Quality of service
+KW  - Computational modeling
+KW  - Training
+KW  - Streaming media
+ER  - 
+
+TY  - JOUR
+AU  - Y. Kubo
+AU  - M. Yonezawa
+AU  - H. Shima
+AU  - Y. Naitoh
+AU  - H. Akinaga
+AU  - T. Nokami
+AU  - T. Itoh
+AU  - K. Kinoshita
+TI  - Quantitative Relationship Between Data Dimensionality and Information Processing Capability Revealed via Principal Component Analysis for Non-Linear Current Waveforms With Non-Ideality Derived From Ionic Liquid-Based Physical Reservoir Device
+T2  - IEEE Access
+PY  - 2024
+VL  - 12
+SP  - 153809
+EP  - 153821
+SN  - 2169-3536
+DO  - 10.1109/ACCESS.2024.3474695
+UR  - https://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=10706246
+AB  - Physical reservoir computing (PRC) is attracting considerable attention as a low-power, high-performance, edge artificial intelligence-friendly information technology. A physical reservoir device (PRD), which is key to PRC, converts input signals into higher-dimensional signals. In this study, we perform dimensionality analysis using principal component analysis (PCA) to investigate the data characteristics of output signals from an ionic liquid-based PRD (IL-PRD) from the viewpoint of its impact on the signal waveform and machine learning (ML) capability. More specifically, the data analysis algorism consisting of a low-rank approximation and data reconstruction is applied to the signal waveform derived from the electrochemical reactions in IL-PRD. Results show that nonlinear output signals, such as faradaic currents, increase the data dimension, thus improving the ML capability of PRC. When the data dimension increases from 1 to 9 owing to the faradaic currents, a short-term memory capacity, which is one of the indispensable performance indexes for PRC, improves by 15 times. In addition, we find that non-ideal electrical properties, such as cycle-to-cycle current variations, are included in the high-rank component of the data matrix obtained via PCA. Such non-ideality is essential for processing the raw data produced in real space because it includes the information of the input signal history as an intrinsic variability. Quantitative data dimensionality analysis, conducted using PCA, successfully explains the relationship between the ML capability of PRC and the output current waveform of the IL-PRD. These results provide guidelines for learning data selection in constructing optimal ML models.
+KW  - Reservoir computing
+KW  - ionic liquid
+KW  - electrochemical reaction
+KW  - faradaic current
+KW  - principal component analysis
+KW  - Reservoirs
+KW  - Principal component analysis
+KW  - Information processing
+KW  - Computational modeling
+KW  - Benchmark testing
+KW  - Performance evaluation
+KW  - Electrodes
+KW  - Magnetic liquids
+KW  - Feature extraction
+ER  - 
+
+TY  - JOUR
+AU  - D. Bhowmik
+AU  - M. Oakes
+AU  - C. Abhayaratne
+TI  - Visual Attention-Based Image Watermarking
+T2  - IEEE Access
+PY  - 2016
+VL  - 4
+SP  - 8002
+EP  - 8018
+SN  - 2169-3536
+DO  - 10.1109/ACCESS.2016.2627241
+UR  - https://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=7740049
+AB  - Imperceptibility and robustness are two complementary but fundamental requirements of any watermarking algorithm. Low strength watermarking yields high imperceptibility but exhibits poor robustness. High strength watermarking schemes achieve good robustness but often infuse distortions resulting in poor visual quality in host media. If distortion due to high strength watermarking can avoid visually attentive regions, such distortions are unlikely to be noticeable to any viewer. In this paper, we exploit this concept and propose a novel visual attention-based highly robust image watermarking methodology by embedding lower and higher strength watermarks in visually salient and non-salient regions, respectively. A new low complexity wavelet domain visual attention model is proposed that allows us to design new robust watermarking algorithms. The proposed new saliency model outperforms the state-of-the-art method in joint saliency detection and low computational complexity performances. In evaluating watermarking performances, the proposed blind and non-blind algorithms exhibit increased robustness to various natural image processing and filtering attacks with minimal or no effect on image quality, as verified by both subjective and objective visual quality evaluation. Up to 25% and 40% improvement against JPEG2000 compression and common filtering attacks, respectively, are reported against the existing algorithms that do not use a visual attention model.
+KW  - Visual saliency
+KW  - wavelet
+KW  - watermarking
+KW  - robustness
+KW  - subjective test
+KW  - Watermarking
+KW  - Visualization
+KW  - Image processing
+KW  - Computational modeling
+KW  - Multiresolution analysis
+KW  - Distortion
+KW  - Wavelet transforms
+ER  - 
+
+TY  - JOUR
+AU  - D. Ali
+AU  - A. Asaad
+AU  - M. -J. Jimenez
+AU  - V. Nanda
+AU  - E. Paluzo-Hidalgo
+AU  - M. Soriano-Trigueros
+TI  - A Survey of Vectorization Methods in Topological Data Analysis
+T2  - IEEE Transactions on Pattern Analysis and Machine Intelligence
+PY  - 2023
+VL  - 45
+IS  - 12
+SP  - 14069
+EP  - 14080
+SN  - 1939-3539
+DO  - 10.1109/TPAMI.2023.3308391
+UR  - https://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=10235748
+AB  - Attempts to incorporate topological information in supervised learning tasks have resulted in the creation of several techniques for vectorizing persistent homology barcodes. In this paper, we study thirteen such methods. Besides describing an organizational framework for these methods, we comprehensively benchmark them against three well-known classification tasks. Surprisingly, we discover that the best-performing method is a simple vectorization, which consists only of a few elementary summary statistics. Finally, we provide a convenient web application which has been designed to facilitate exploration and experimentation with various vectorization methods.
+KW  - Barcodes
+KW  - persistent homology
+KW  - topological data analysis
+KW  - vectorization methods
+KW  - Measurement
+KW  - Data analysis
+KW  - Filtration
+KW  - Machine learning
+KW  - Benchmark testing
+KW  - Task analysis
+KW  - Electronic mail
+ER  - 
+
+TY  - JOUR
+AU  - X. Chen
+AU  - T. T. Khoei
+AU  - A. Singh
+TI  - Exploring Public Converse on AI via Reddit: A Topic Modeling and Sentiment Analysis Approach
+T2  - Journal of Social Computing
+PY  - 2026
+VL  - 7
+IS  - 1
+SP  - 94
+EP  - 109
+SN  - 2688-5255
+DO  - 10.23919/JSC.2026.0002
+UR  - https://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=11456894
+AB  - The 21st Century is a compressed century, where Artificial Intelligence (AI) plays a crucial role in the new phase of digital transformation, disrupting various aspects of society, including art, education, and healthcare. Throughout this process, the public has responded with multifarious perspectives. Understanding these viewpoints can help foster responsible AI development by analyzing both its benefits and challenges. While many current studies focus solely on products from OpenAI, such as ChatGPT, this study takes a more comprehensive approach. Data were collected via Application Programming Interface (API) from AI-related subreddits on Reddit, one of the largest social platforms in the United States. This dataset was used to train three topic modeling algorithms: Latent Dirichlet Allocation (LDA), Non-negative Matrix Factorization (NMF), and Bertopic. After comparing these models based on various metrics, topic representation was fine-tuned using a semi-AI approach. Subsequently, a high-dimensional analysis was conducted through techniques such as sankey diagrams, dynamic topic modeling, and sentiment analysis. The results reveal online concerns regarding AI and this study further analyzes users' behaviors and discusses broader implications.
+KW  - artificial intelligence
+KW  - natural language processing
+KW  - topic modeling
+KW  - sentiment analysis
+KW  - Bertopic
+KW  - Reddit
+KW  - Sentiment analysis
+KW  - Analytical models
+KW  - Social computing
+KW  - Social networking (online)
+KW  - Statistical analysis
+KW  - Education
+KW  - Data models
+KW  - Resource management
+KW  - Artificial intelligence
+KW  - Application programming interfaces
+ER  - 
+
+TY  - JOUR
+AU  - L. Souto
+AU  - P. Eisenkraemer
+AU  - R. Shrestha
+AU  - M. Chamana
+AU  - O. Adeyanju
+AU  - S. Bayne
+TI  - Moving Target Defense in Software-Defined Networks: A Systematic Review
+T2  - IEEE Access
+PY  - 2026
+VL  - 14
+SP  - 32252
+EP  - 32272
+SN  - 2169-3536
+DO  - 10.1109/ACCESS.2026.3668537
+UR  - https://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=11414228
+AB  - Software-Defined Networking (SDN) enables centralized control and programmability, creating opportunities for adaptive and proactive security mechanisms. Among these, Moving Target Defense (MTD) has emerged as a promising strategy to enhance network resilience through dynamic reconfiguration. However, the implementation patterns, evaluation practices, and empirical maturity of MTD in SDN remain fragmented across the literature. This paper presents a systematic literature review (SLR) of MTD research in SDN from 2015 to 2025, conducted in accordance with PRISMA guidelines. From 302 retrieved records, 97 peer-reviewed studies were included for qualitative synthesis. A structured taxonomy is developed to classify MTD strategies, SDN controllers, evaluation environments, attack scenarios, and performance metrics, enabling cross-dimensional analysis. The findings reveal that over 60% of studies focus on DoS/DDoS flooding and reconnaissance attacks, while stealthy link-flooding, malware propagation, and multi-stage threats remain significantly under-explored. Controller adoption is unevenly distributed, with Ryu (29.9%), ONOS (17.5%), and OpenDaylight (10.3%) emerging as the most frequently used platforms. Evaluation practices also show notable imbalance: only 27% of studies assess latency, 15% measure throughput, and fewer than 8% consider resource overhead, limiting comprehensive performance–security trade-off analysis. Moreover, most experiments rely on simulation or Mininet-based emulation, with limited adoption of realistic testbeds, standardized benchmarks, or deployment-oriented validation. By consolidating a decade of empirical research, this review provides the first quantitative cross-mapping of MTD techniques, attack models, controllers, environments, and evaluation metrics in SDN. The results expose methodological gaps and highlight the need for scalable orchestration frameworks, standardized benchmarking, and integration with Cyber-Physical Systems (CPS) to advance MTD from experimental validation toward real-world deployment.
+KW  - Cybersecurity
+KW  - moving target defense
+KW  - software-defined networking
+KW  - systematic literature review
+KW  - Surveys
+KW  - Security
+KW  - Systematic literature review
+KW  - Software defined networking
+KW  - Measurement
+KW  - Taxonomy
+KW  - Network topology
+KW  - Topology
+KW  - Reconnaissance
+KW  - Computer security
+ER  - 
+
+TY  - JOUR
+AU  - R. Schurch
+AU  - S. M. Rowland
+AU  - R. S. Bradley
+AU  - P. J. Withers
+TI  - Comparison and combination of imaging techniques for three dimensional analysis of electrical trees
+T2  - IEEE Transactions on Dielectrics and Electrical Insulation
+PY  - 2015
+VL  - 22
+IS  - 2
+SP  - 709
+EP  - 719
+SN  - 1558-4135
+DO  - 10.1109/TDEI.2014.004730
+UR  - https://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=7076766
+AB  - Imaging of electrical trees has been an important tool for studying the phenomenon. The authors have previously shown that electrical trees can be three-dimensionally (3D) imaged and virtual replicas generated using X-ray Computed Tomography (XCT) or Serial Block-Face Scanning Electron Microscopy (SBFSEM). Here these techniques are evaluated and compared for 3D analysis of electrical trees along with conventional optical methods. A number of types of laboratory created trees showing range of morphologies were grown and examined to delineate the capabilities of each technique. Cross-sectional images and virtual replicas of the electrical trees from XCT and SBFSEM techniques were compared both qualitatively and quantitatively. SBFSEM provides greater detail than XCT, evidenced by imaging smaller sub-branches and when comparing parameters such as the number of tree channels, tree length or tree volume captured. On average, SBFSEM captures almost double the number of tree channels per slice than XCT, and virtual replicas in most of the cases have larger volumes. However, SBFSEM is a destructive technique, which makes the imaging process less reliable than XCT and not suitable for multi-stage of tree growth experiments. For full analysis, a combination of imaging techniques is proposed. Optical methods are used first to monitor tree growth. Then, micro-XCT which provides pixel size down to ~0.4 μm with a field of view of around 1 mm x 1 mm, can be used to reveal the overall 3D structure of a normal/mature electrical tree. Nano-XCT can be used to explore in more detail regions of interest, with a pixel size of ~65 nm, but a limited field of view of 65 μm. Finally, sections of the tree can be analyzed in even greater detail using SBFSEM, which can provide resolutions below 50 nm. Using this approach, a deeper and more complete analysis of the structure of electrical trees can be achieved.
+KW  - Electrical trees
+KW  - Three-dimensional
+KW  - 3D
+KW  - Imaging
+KW  - Optical
+KW  - X-ray
+KW  - XCT
+KW  - SEM
+KW  - SBFSEM.
+KW  - X-ray imaging
+KW  - Optical imaging
+KW  - Scanning electron microscopy
+KW  - Three-dimensional displays
+KW  - Laboratories
+KW  - Materials
+ER  - 
+
+TY  - JOUR
+AU  - D. V. Cuong
+AU  - V. M. Ngo
+AU  - P. Cappellari
+AU  - M. Roantree
+TI  - Analyzing Shared Bike Usage Through Graph-Based Spatio-Temporal Modeling
+T2  - IEEE Open Journal of Intelligent Transportation Systems
+PY  - 2024
+VL  - 5
+SP  - 115
+EP  - 131
+SN  - 2687-7813
+DO  - 10.1109/OJITS.2024.3350213
+UR  - https://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=10382155
+AB  - Bike sharing schemes can be used both to improve mobility around busy city routes but also to contribute to the fight against climate change. Optimization of the network in terms of station locations and routes is a focus for researchers, where usage can highlight the precise times at which bike availability is high in some areas and low in others. Locations for new stations are important for the expansion of the network, but spatio-temporal pattern analysis is required to accurately identify those locations. In other words, one cannot rely on spatial information nor temporal information in isolation, when making interpretations for the purpose of optimizing or expanding the network. In this research, a solution based on graph networks was developed to model activity in transport networks by exploiting properties and functions specific to graph databases. This generic approach adopts a broad series of analyses, comprising different levels of granularity and complexity, to enable better interpretation of network dynamics at a suitably granular level to help the optimization of transport networks. A large dataset provided by an electric bike company is used to address key research questions in both interpreting activity patterns and supporting network optimization.
+KW  - Spatio-temporal graph analysis
+KW  - smart city
+KW  - transport networks
+KW  - Shared transport
+KW  - Urban areas
+KW  - Measurement
+KW  - Optimization
+KW  - Complex networks
+KW  - Correlation
+KW  - Analytical models
+KW  - Climate change
+KW  - Spatiotemporal phenomena
+KW  - Graphical models
+KW  - Smart cities
+ER  - 
+
+TY  - JOUR
+AU  - F. J. Alves
+AU  - E. A. De Carvalho
+AU  - J. Aguilar
+AU  - L. L. De Brito
+AU  - G. S. Bastos
+TI  - Applied Behavior Analysis for the Treatment of Autism: A Systematic Review of Assistive Technologies
+T2  - IEEE Access
+PY  - 2020
+VL  - 8
+SP  - 118664
+EP  - 118672
+SN  - 2169-3536
+DO  - 10.1109/ACCESS.2020.3005296
+UR  - https://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=9127441
+AB  - Autism Spectrum Disorder (ASD) is a neurodevelopmental disorder that may lead to significant impairment in social communication, repetitive patterns of behavior, and possible fixed and restricted interests. Applied Behavior Analysis (ABA) is a well-supported and evidence-based treatment for the delays attributed to ASD. Assistive technologies, such as gamification, software apps, computer-based training (Web), and robotics; provide a standardized method of implementing ABA techniques. This review provides a synthesis of the main characteristics of these technologies. The assessed proposals focused on technologies such as Distributed Systems, Image Processing, Gamification, and Robotics. The primary objectives of these tools sought to improve social behavior, attention, communication, and reading skills. Some common limitations found in the literature was a failure to accurately define their target audience, and a failure to comply with the dimensions of ABA as defined by Baer, Wolf, and Risley in 1968.
+KW  - Autism spectrum disorder
+KW  - applied behavior analysis
+KW  - assistive technologies
+KW  - Assistive technology
+KW  - Autism
+KW  - Systematics
+KW  - Databases
+KW  - Robots
+KW  - Proposals
+KW  - Variable speed drives
+ER  - 
+
+TY  - JOUR
+AU  - Y. Zhang
+AU  - B. Wu
+AU  - J. Chen
+AU  - Y. Chen
+AU  - M. Yu
+AU  - L. Zhang
+AU  - Z. Tang
+TI  - Product Family Formal Design Based on Brand DNA Extraction by AIGC Technology
+T2  - IEEE Access
+PY  - 2025
+VL  - 13
+SP  - 113557
+EP  - 113572
+SN  - 2169-3536
+DO  - 10.1109/ACCESS.2025.3584655
+UR  - https://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=11059926
+AB  - Contemporary brands increasingly emphasize the unification of design elements to enhance brand image consistency. With the advancement of artificial intelligence, AIGC (Artificial Intelligence Generated Content) technology has been widely applied in the modern design industry. Although existing studies acknowledge the capability of AIGC technology in capturing and preserving brand characteristics, current research has two limitations. Most models rely on machine annotation, and little research addresses how design DNA transfers across different product categories within the same brand using this technology. This study proposes an AIGC-assisted approach for brand product family formal design, aiming to improve the design efficiency and innovation of brand products while maintaining brand consistency across multiple product categories. Through multi-dimensional analysis, design matrix analysis, and fuzzy evaluation methods, this research refines the design DNA of brand product families, providing a theoretical foundation for the subsequent AIGC model training and application. Additionally, based on the Stable Diffusion platform, this study conducts a comparative analysis of LoRA models trained with manual annotations versus CLIP-based machine annotations in inheriting design DNA of brand product families. Research findings suggest that AIGC technology effectively enhances the inheritance of brand attributes across product categories. While both annotation methods demonstrate effectiveness in preserving brand design coherence within ControlNet constraints, the manually labeled LoRA model outperforms its machine-labeled counterpart in representing design elements. This research establishes an innovative approach to brand product design, demonstrating AIGC technology’s practical value in maintaining brand consistency while fostering design innovation.
+KW  - Artificial intelligence generated content (AIGC)
+KW  - product family design DNA
+KW  - intelligent design
+KW  - stable diffusion
+KW  - the LoRA model
+KW  - DNA
+KW  - Artificial intelligence
+KW  - Technological innovation
+KW  - Image color analysis
+KW  - Cultural differences
+KW  - Annotations
+KW  - Visualization
+KW  - Systematics
+KW  - Feature extraction
+KW  - Training
+ER  - 
+
+TY  - BOOK
+AU  - V. C. Prantil
+AU  - C. Papadopoulos
+AU  - P. D. Gessler
+TI  - Lying by Approximation: The Truth about Finite Element Analysis
+T2  - Lying by Approximation: The Truth about Finite Element Analysis
+PY  - 2013
+UR  - https://ieeexplore.ieee.org/xpl/ebooks/bookPdfWithBanner.jsp?fileName=6813427.pdf&bkn=6813427&pdfType=book
+AB  - In teaching an introduction to the finite element method at the undergraduate level, a prudent mix of theory and applications is often sought. In many cases, analysts use the finite element method to perform parametric studies on potential designs to size parts, weed out less desirable design scenarios, and predict system behavior under load. In this book, we discuss common pitfalls encountered by many finite element analysts, in particular, students encountering the method for the first time. We present a variety of simple problems in axial, bending, torsion, and shear loading that combine the students' knowledge of theoretical mechanics, numerical methods, and approximations particular to the finite element method itself. We also present case studies in which analyses are coupled with experiments to emphasize validation, illustrate where interpretations of numerical results can be misleading, and what can be done to allay such tendencies. Challenges in presenting the necessary mix of theory and applications in a typical undergraduate course are discussed. We also discuss a list of tips and rules of thumb for applying the method in practice. Table of Contents: Preface / Acknowledgments / Guilty Until Proven Innocent / Let's Get Started / Where We Begin to Go Wrong / It's Only a Model / Wisdom Is Doing It / Summary / Afterword / Bibliography / Authors' Biographies
+KW  - finite element method
+KW  - finite element analysis
+KW  - numerical methods
+KW  - computational analysis
+KW  - engineering mechanics
+KW  - mathematical modeling
+KW  - modeling approximation
+ER  - 
+
+TY  - JOUR
+AU  - M. Aoyama
+AU  - J. Deng
+TI  - Visualization and quantitative evaluation of eddy current loss in bar-wound type permanent magnet synchronous motor for mild-hybrid vehicles
+T2  - CES Transactions on Electrical Machines and Systems
+PY  - 2019
+VL  - 3
+IS  - 3
+SP  - 269
+EP  - 278
+SN  - 2096-3564
+DO  - 10.30941/CESTEMS.2019.00035
+UR  - https://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=8858075
+AB  - This paper describes the conductor eddy current loss that occurs in a permanent magnet type synchronous motor with a distributed winding stator using a rectangular copper wire designed for mild hybrid system applications for small vehicles. Compared with the conventional round wire inserter method, the space factor can be improved and the coil-end length can be shortened by applying a so-called hairpin windings using a pre-formed into hairpin shape of bar conductor, and as a result, DC current resistance of the armature winding can be reduced. However, since the conductor cross-sectional area tends to increases, the conductor eddy current loss generated by the space harmonics linkage becomes too large to ignore. In order to study the reduction of the conductor eddy current loss, it is important to visualize the spatial leakage flux distribution which causes loss and finely analyze how the magnetic path is formed. Therefore, analysis of the conductor eddy current loss distribution generated in the bar-wound conductor is performed using the CAE model that faithfully reproduces the coil-end shape of the actual machine. Furthermore, it was qualitatively clarified what ratio of conductor eddy current loss at various driving points. Finally, the results of preliminary study on reduction of conductor eddy current loss are reported.
+KW  - Conductor eddy current loss
+KW  - hairpin windings type permanent magnet synchronous motor
+KW  - leakage magnetic flux
+KW  - Conductors
+KW  - Windings
+KW  - Eddy currents
+KW  - Permanent magnet motors
+KW  - Torque
+KW  - Synchronous motors
+KW  - Copper
+ER  - 
+
+TY  - JOUR
+AU  - Y. Sei
+AU  - J. A. Onesimu
+AU  - H. Okumura
+AU  - A. Ohsuga
+TI  - Privacy-Preserving Collaborative Data Collection and Analysis With Many Missing Values
+T2  - IEEE Transactions on Dependable and Secure Computing
+PY  - 2023
+VL  - 20
+IS  - 3
+SP  - 2158
+EP  - 2173
+SN  - 1941-0018
+DO  - 10.1109/TDSC.2022.3174887
+UR  - https://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=9774940
+AB  - Privacy-preserving data mining techniques are useful for analyzing various information, such as Internet of Things data and COVID-19-related patient data. However, collecting a large amount of sensitive personal information is a challenging task. In addition, this information may have missing values, which are not considered in the existing methods for collecting personal information while ensuring data privacy. Failure to account for missing values reduces the accuracy of the data analysis. In this article, we propose a method for privacy-preserving data collection that considers many missing values. The patient data are anonymized and sent to a data collection server. The data collection server creates a generative model and a contingency table suitable for multi-attribute analysis based on expectation–maximization and Gaussian copula methods. Using differential privacy (the de facto standard) as a privacy metric, we conduct experiments on synthetic and real data, including COVID-19-related data. The results are 50–80% more accurate than those of existing methods that do not consider missing values.
+KW  - COVID-19
+KW  - differential privacy
+KW  - missing values
+KW  - multi-dimensional analysis
+KW  - privacy-preserving data collection
+KW  - Data collection
+KW  - Servers
+KW  - Differential privacy
+KW  - Data models
+KW  - Privacy
+KW  - Hospitals
+ER  - 
+
+TY  - JOUR
+AU  - A. Alkuhayli
+TI  - Calculation of Performance Indicators in Hybrid Excitation Synchronous Machine as Well as Torque Ripple Minimization
+T2  - IEEE Access
+PY  - 2025
+VL  - 13
+SP  - 170935
+EP  - 170942
+SN  - 2169-3536
+DO  - 10.1109/ACCESS.2025.3613050
+UR  - https://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=11175388
+AB  - Smooth and distortion-free torque is one of the most important characteristics of instantaneous torque in the hybrid vehicle. In this paper, the instantaneous torque is firstly calculated by solving Maxwell’s equations which are partial differential equations. The general solution is determined by a separate variable method. They include two variables in radial and tangential directions. Consequently, they require two types of boundary and interface conditions in mentioned directions for assigning integral constants. Then, the impact of the pole arc to pole pitch ratio, slot-opening size, air gap radius and the integral and fractional slot structures are separately examined to reduce torque ripple. Additionally, magnetization pattern plays an important role in the magnetic field and instantaneous torque. Three magnetization patterns including radial, parallel and 9-segment magnetization patterns are introduced and assessed. Next, considering the effect of the aforementioned factors, an optimal structure that has the least distortion will be proposed so that the torque fluctuations are in acceptable range. After that, cogging, reluctance, electromagnetic and instantaneous torque are calculated. It is also important to remember that, Back-EMF (based on flux path in teeth for two types winding consist of alternate-teeth and all-teeth non-overlapping winding) and Torque-Speed characteristics are computed for the presented hybrid vehicle. Finally, the impact of the temperature on the all torque component, induced voltage magnitude as well as Torque-speed chart of hybrid vehicles based on the response of Maxwell’s equations are determined. The model computations have been performed with Matlab software.
+KW  - Back-EMF
+KW  - Maxwell’s equations
+KW  - hybrid vehicle
+KW  - torque ripple
+KW  - magnetization patterns
+KW  - torque-speed characteristic
+KW  - Torque
+KW  - Magnetization
+KW  - Windings
+KW  - Rotors
+KW  - Torque measurement
+KW  - Mathematical models
+KW  - Maxwell equations
+KW  - Magnetic separation
+KW  - Stator windings
+KW  - Forging
+ER  - 
+
+TY  - JOUR
+AU  - Y. Zhao
+AU  - F. Peng
+AU  - L. Ren
+AU  - G. Lin
+AU  - J. Xu
+TI  - A Levitation Condition Awareness Architecture for Low-Speed Maglev Train Based on Data-Driven Random Matrix Analysis
+T2  - IEEE Access
+PY  - 2020
+VL  - 8
+SP  - 176575
+EP  - 176587
+SN  - 2169-3536
+DO  - 10.1109/ACCESS.2020.3025968
+UR  - https://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=9203809
+AB  - Modern low-speed maglev trains typically use multi-node decentralized levitation control modules, which results in a complex levitation control system with coupling interaction. Conducting systematic levitation condition awareness of the levitation control system is still a promising challenge. In this paper, under the hypothesis of levitation residuals following normal distribution, a levitation condition awareness architecture for the levitation control system is proposed based on data-driven random matrix analysis. The proposed architecture consists of an engineering procedure followed by a cascaded mathematical procedure. In the decentralized engineering procedure, the data-driven modeling for individual levitation control modules is achieved by nonlinear autoregressive modeling with an exogenous input neural network, and the unknown parameters are identified by a modified combinatorial genetic algorithm. On this basis, high-dimensional analysis of streaming residual random matrices for the levitation control system is conducted aided by large-dimensional random matrix theory, and the control limits of the constructed indicators are well-designed using the theorical distributions. Based on the comparative analysis of the experimental datasets, the proposed awareness architecture is verified to show the effectiveness of the systematic condition evaluation of the levitation system, and incipient train-guideway interaction vibration abnormalities can be detected in a timely manner.
+KW  - Low-speed maglev train
+KW  - levitation control modeling
+KW  - levitation condition awareness
+KW  - random matrix analysis
+KW  - Levitation
+KW  - Correlation
+KW  - Vibrations
+KW  - Acceleration
+KW  - Control systems
+KW  - Couplings
+KW  - Automobiles
+ER  - 
+
+TY  - JOUR
+AU  - M. Almarwani
+TI  - A Generalization-Aware Framework for Decision-Oriented Prioritization of Access Control Findings Under Distribution Shift
+T2  - IEEE Access
+PY  - 2026
+VL  - 14
+SP  - 114034
+EP  - 114051
+SN  - 2169-3536
+DO  - 10.1109/ACCESS.2026.3715585
+UR  - https://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=11615219
+AB  - Access control analysis plays a critical role in identifying security risks in modern computing environments. While prior work has largely focused on detecting policy misconfigurations, the practical challenge of prioritizing findings under constrained remediation resources remains insufficiently addressed. Moreover, most existing approaches are evaluated under in-distribution settings, limiting their reliability in dynamic and heterogeneous environments. In this paper, we revisit access control prioritization from a robustness and generalization perspective and introduce the notion of generalization-aware prioritization. Rather than focusing solely on predictive accuracy, we systematically examine how different prioritization strategies behave under realistic conditions, including cross-environment evaluation (LODO), noisy inputs, partial observability, and adversarial perturbations. We present a context-aware and interpretable prioritization framework that integrates structural evidence, sensitivity, behavioral deviation, and contextual exposure into a unified risk scoring mechanism. The proposed approach is training-independent and can be deployed as a lightweight decision-support framework for prioritizing security findings in real-world operational environments. The design emphasizes stability, interpretability, and reduced reliance on environment-specific patterns. The evaluation is conducted on real-world IAM policy datasets (over 20,000 policy-action instances) and extended with large-scale heterogeneous log datasets exceeding 600,000 entries. The experimental analysis includes in-distribution evaluation, robustness testing, and cross-environment generalization using LODO. The results show that learning-based models achieve strong performance under controlled conditions but exhibit noticeable degradation under distribution shift and adversarial scenarios. In contrast, the proposed framework maintains relatively consistent and stable prioritization behavior across the evaluated robustness and cross-environment settings. Hybrid approaches partially mitigate performance degradation but do not fully address generalization limitations. These findings provide quantitative evidence of an important trade-off between predictive accuracy and operational reliability. While learning-based models excel under ideal conditions, they may be sensitive to perturbations and environmental variability. The proposed approach, although simpler, provides more consistent and stable prioritization behavior under the evaluated conditions, making it a practical and generalization-aware alternative for real-world security operations under dynamic conditions.
+KW  - Access control prioritization
+KW  - security findings triage
+KW  - decision-oriented security analysis
+KW  - generalization-aware evaluation
+KW  - distribution shift
+KW  - robustness analysis
+KW  - risk-based prioritization
+KW  - interpretable security models
+KW  - Modeling
+KW  - Ranking (statistics)
+KW  - Labeling
+KW  - Access control
+KW  - Security
+KW  - Robustness
+KW  - Learning (artificial intelligence)
+KW  - Stability
+KW  - Conferences
+KW  - Design methodology
+ER  - 
+
+TY  - JOUR
+AU  - C. Zhou
+AU  - Z. Du
+AU  - L. Gao
+AU  - W. Ming
+AU  - J. Ouyang
+AU  - X. Wang
+AU  - Z. Zhang
+AU  - Z. Liu
+TI  - Key Technologies of a Large-Scale Urban Geological Information Management System Based on a Browser/Server Structure
+T2  - IEEE Access
+PY  - 2019
+VL  - 7
+SP  - 135582
+EP  - 135594
+SN  - 2169-3536
+DO  - 10.1109/ACCESS.2019.2941348
+UR  - https://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=8836489
+AB  - Urban geological information management systems based on a B/S structures are an inevitable trend in the development of smart geology and big data. Such systems are important platforms for promoting the sharing of data and services among different city entities. It is necessary to overcome the limitations of C/S or partial B/S structures and establish an urban geological information management system based on a comprehensive B/S structure, which is currently rare. According to the above questions, this paper focuses on three types of technical tasks to construct an urban geological information management system based on a B/S structure. In terms of data management, we leave many functions to the server, and group data by type. In terms of data application and sharing, we quickly query and graphically display the data from massive data sets, and perform collaborative analyses of different professional data. In terms of 3D geological modelling and analysis, in order to efficiently provide large-scale 3D geological model analysis in the browser, we explore a new data structure and algorithm for optimization modelling to reduce the amount of model and the number of calculations. Using the above technical methods, we develop a geological information management system for a city in eastern China. The system realizes the “One Map” function for land and resources, creates a platform for the sharing of geological data and services among different entities, and provides technical support for the construction of “smart cities”.
+KW  - B/S structure
+KW  - large-scale geological data management
+KW  - data sharing
+KW  - 3D geological modelling and analysis
+KW  - urban geological information management system
+KW  - Geology
+KW  - Information management
+KW  - Browsers
+KW  - Solid modeling
+KW  - Data models
+KW  - Three-dimensional displays
+KW  - Servers
+ER  - 
+
+TY  - JOUR
+AU  - D. Placido
+AU  - N. Riva
+AU  - E. Salazar
+AU  - Z. Hartwig
+AU  - L. Savoldi
+TI  - Modeling Thermal-Fluid-Dynamic Transients in VIPER Cables With OpenSc2
+T2  - IEEE Transactions on Applied Superconductivity
+PY  - 2024
+VL  - 34
+IS  - 5
+SP  - 1
+EP  - 5
+SN  - 1558-2515
+DO  - 10.1109/TASC.2024.3387880
+UR  - https://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=10508328
+AB  - In this work, OpenSc2, a new open-source python-based software for one-dimensional analysis of thermal-hydraulic and electromagnetic transients of superconducting cables is applied to the analysis of thermal-hydraulic transients in a VIPER cable. This is a HTS twisted-stacked cable-in-conduit conductor for fusion machines, and samples were tested at the SULTAN facility in 2019. The OpenSc2 is calibrated and validated against experiments accounting for the twisting of the tape stacks under the jacket, which is a peculiar feature that needs to be accounted for to properly reproduce the experimental data. The computed results well reproduce the experimental temperature traces in the heated region, paving the way to the use of the same numerical model in the case of winding packs wound with VIPER cables.
+KW  - Code validation
+KW  - HTS stacked-tapes conductors
+KW  - nuclear fusion
+KW  - thermal-hydraulic modeling
+KW  - Cables
+KW  - Heating systems
+KW  - High-temperature superconductors
+KW  - Temperature sensors
+KW  - Legged locomotion
+KW  - Copper
+KW  - Conductors
+ER  - 
